@@ -55,6 +55,8 @@ historie/
   epizody/       – opowiadania, sceny, anegdoty (szablon historia.md)
   skrawki/       – banalne fakty i odpryski wątków; jeden skrawek = jeden krótki plik (szablon skrawek.md)
 artefakty/       – dokumenty ze świata (prompty, rozmowy, maile, posty), w podkatalogach według właściciela
+inspiracje/
+  przeglady/     – przeglądy prawdziwej debaty o AI i jej skutkach (RRRR-MM-DD.md); materiał poza światem, prawdziwi ludzie nie są w nim postaciami
 kanon/
   os-czasu.md    – chronologia (rok, wydarzenie, link)
   slownik.md     – pojęcia i nazwy własne, alfabetycznie
