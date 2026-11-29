@@ -20,6 +20,7 @@ Sercem dzielnicy jest duże targowisko. Z czasem postawiono przy nim hale. Targo
 - [Ida Jarosz](../postacie/ida-jarosz.md) – mieszka z rodzicami.
 - [Grzegorz Pietrzak](../postacie/grzegorz-pietrzak.md) – hydraulik, mieszka w kamienicy po rodzicach, majsterkuje w garażu w podwórku.
 - [Leon Kubacki](../postacie/leon-kubacki.md) – emerytowany dyspozytor sieci ciepłowniczej, mieszka sam w kamienicy; codziennie chodzi na targowisko.
+- [Klaudia Mróz](../postacie/klaudia-mroz.md) – operatorka wsparcia zdalnego robotów Servo, mieszka z matką i młodszym bratem; matka handluje na targowisku.
 
 ## Szczeliny
 (do uzupełnienia)

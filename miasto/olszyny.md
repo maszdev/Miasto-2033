@@ -23,6 +23,7 @@ Mieszka tu aspirująca klasa średnia: ludzie zarabiający powyżej średniej, z
 - **[Servo](../frakcje/servo.md) w standardzie.** Mieszkania sprzedaje się z pełnym pakietem urządzeń. Abonament jest wliczony w pierwszy rok, potem trzeba za niego płacić.
 - **Próg [Kredo](../frakcje/kredo.md).** Żeby kupić albo wynająć mieszkanie, trzeba mieć wystarczająco wysoki wynik. Mieszkańcy pilnują go nerwowo, bo od niego zależy, czy tu zostaną.
 - **Szkoły z „lepszą licencją” [Mentory](../frakcje/mentora.md).** Prywatne szkoły osiedla reklamują się droższym pakietem, w którym AI-tutor „rozwija potencjał”, a nie tylko go prognozuje.
+- **Roboty dostawcze z ukrytym człowiekiem.** Roboty Servo jeżdżą po Nowych Sadach same, dopóki coś ich nie zatrzyma. Wtedy sterowanie przejmuje zdalnie operator z centrum w [Kowalach Południe](../miasto/kowale-poludnie.md), np. [Klaudia Mróz](../postacie/klaudia-mroz.md). Mieszkańcy o tym nie wiedzą. (szkic)
 
 ## Kto tu żyje / bywa
 - Aspirujące rodziny i młodzi specjaliści, dla których adres na Nowych Sadach jest dowodem sukcesu.

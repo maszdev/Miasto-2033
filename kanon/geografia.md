@@ -37,6 +37,7 @@ Schematyczna mapa: [mapa.svg](mapa.svg). Kształty dzielnic i punkty postaci są
 | [Ida Jarosz](../postacie/ida-jarosz.md) | Kowale Północ | |
 | [Grzegorz Pietrzak](../postacie/grzegorz-pietrzak.md) | Kowale Północ | kamienica, garaż |
 | [Leon Kubacki](../postacie/leon-kubacki.md) | Kowale Północ | mieszkanie w kamienicy |
+| [Klaudia Mróz](../postacie/klaudia-mroz.md) | Kowale Północ | z matką i młodszym bratem |
 | [Adam Korecki](../postacie/adam-korecki.md) | Olszyny | zamknięty zespół w Nowych Sadach |
 | [Adrianna Zawadzka](../postacie/adrianna-zawadzka.md) | Olszyny | duże mieszkanie w Nowych Sadach |
 | [Robert Zawadzki](../postacie/robert-zawadzki.md) | Olszyny | mieszkanie w Nowych Sadach; „u siebie” w Kowalach Południe |
@@ -48,3 +49,4 @@ Schematyczna mapa: [mapa.svg](mapa.svg). Kształty dzielnic i punkty postaci są
 | [Adam Korecki](../postacie/adam-korecki.md) | [Uniwersytet](../instytucje/uniwersytet.md) | do ustalenia |
 | [Adrianna Zawadzka](../postacie/adrianna-zawadzka.md) | [Continuum](../frakcje/continuum.md) | do ustalenia |
 | [Robert Zawadzki](../postacie/robert-zawadzki.md) | sklepy z alkoholem | Kowale Południe; dwie Żabki – do ustalenia |
+| [Klaudia Mróz](../postacie/klaudia-mroz.md) | centrum wsparcia zdalnego [Servo](../frakcje/servo.md) | Kowale Południe, dawna hala (szkic) |
