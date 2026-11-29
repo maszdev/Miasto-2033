@@ -1,0 +1,90 @@
+# Słownik epoki
+
+Słowa, w których język rejestruje zmianę. Nie tylko oficjalne wyróżnienia: także słowa, które stały się symbolami epoki bez żadnego konkursu, bo nagle wszyscy zaczęli ich używać. Źródła:
+- słowa roku różnych instytucji (Cambridge, Oxford, Collins, Merriam-Webster, polskie Słowo Roku) i ich krótkie listy,
+- nowe hasła w słownikach,
+- słowa, które rozeszły się same: w mediach, w sieci, w codziennej mowie.
+
+Każde hasło ma pole **Status**, żeby było widać, skąd się wzięło. Układ chronologiczny według roku, w którym słowo stało się symbolem, od najnowszych.
+
+To słownik naszych czasów, z których wyrasta świat 2033. Słownik samego świata jest w [kanon/slownik.md](../kanon/slownik.md).
+
+## 2026
+
+### human (Cambridge Dictionary – słowo roku)
+- **Status:** oficjalne słowo roku
+- **Ogłoszone:** 18.11.2026
+- **Sens:** człowiek, ludzki. Słownik zwraca uwagę na nowe złożenia: *human-written*, *human-generated*, *human-made* – oznaczają, że coś stworzył człowiek, a nie AI.
+- **Kontekst:** według słownika rok był naznaczony globalnymi debatami o tym, co znaczy być człowiekiem, kiedy AI zaciera granice między ludźmi a maszynami.
+- **Krótka lista:** *analogue*, *agent* (system AI działający bez kontroli człowieka), *wholesome*, *chic*.
+- **W Mieście:** „pisane przez człowieka” jako znak jakości albo luksusu (np. płatna opcja w urzędzie: list napisany przez urzędnika, a nie przez asystenta).
+- **Źródła:** [Cambridge English](https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/), [ITV News](https://www.itv.com/news/2026-11-18/cambridge-dictionary-names-human-as-2026-word-of-the-year)
+
+### analogue (Cambridge Dictionary – krótka lista)
+- **Status:** krótka lista słowa roku
+- **Ogłoszone:** 18.11.2026
+- **Sens:** analogowy; w nowym znaczeniu także zajęcia bez ekranu.
+- **Kontekst:** wybór na krótką listę obok *human* – odwrót od ekranów jako zjawisko na tyle powszechne, że dostało własne słowo.
+- **W Mieście:** emigracja wewnętrzna w jednym słowie (łacina, szachy, papierowe książki, zeszyt Leona). Zarazem coś, co System potrafi sprzedać jako produkt.
+- **Źródła:** [NBC Chicago](https://www.nbcchicago.com/news/national-international/cambridge-dictionary-human-word-of-the-year-ai-fears/4018361/)
+
+## 2025
+
+### vibe coding (Collins Dictionary – słowo roku)
+- **Status:** oficjalne słowo roku
+- **Ogłoszone:** początek listopada 2025
+- **Definicja Collinsa:** *the use of artificial intelligence prompted by natural language to assist with the writing of computer code* – użycie AI, której polecenia wydaje się zwykłym językiem, do pomocy przy pisaniu kodu. Hasło reklamowe słownika: „programowanie na wyczucie, a nie na zmiennych”.
+- **Kontekst:** termin ukuł Andrej Karpathy w lutym 2025, opisując programowanie, w którym człowiek „poddaje się wyczuciu” i w ogóle nie patrzy na kod, „zapomina, że kod istnieje”. Collins odnotował gwałtowny wzrost użycia od lutego. Na krótkiej liście był m.in. *clanker* – pogardliwe słowo na AI i roboty.
+- **W Mieście:** deskilling w czystej postaci – umiejętność, której efekt się ma, a której samej się nie ma. Programowanie to jedna z dróg emigracji wewnętrznej; *vibe coding* jest jej przeciwieństwem. *Clanker* mógłby żyć w Kowalach jako słowo na roboty Servo.
+- **Źródła:** [CTV News](https://www.ctvnews.ca/lifestyle/article/vibe-coding-named-word-of-the-year-by-collins-dictionary/), [Boing Boing](https://boingboing.net/2025/11/06/vibe-coding-is-collins-dictionary-word-of-the-year.html)
+
+### slop
+- **Status:** symbol epoki; krótka lista słowa roku Oxfordu (2024); nowe hasło w Cambridge Dictionary (2025)
+- **Sens:** pomyje, papka; w nowym znaczeniu bylejakie treści masowo generowane przez AI, które zalewają internet (często „AI slop”).
+- **Kontekst:** w tym znaczeniu słowo rozeszło się w 2024 roku w sieci, wśród ludzi opisujących wysyp generowanych tekstów, obrazów i filmów. Wielu przypisuje jego spopularyzowanie Simonowi Willisonowi (do sprawdzenia). Nikt go nie ogłosił, po prostu zaczęło być potrzebne.
+- **W Mieście:** codzienność feedu na [Lumenie](../frakcje/lumen.md): treści łatwe, emocjonalne, krótkie i coraz częściej niczyje. Tło dla „pisanego przez człowieka” z 2026.
+- **Źródła:** [ABC7 – o nowych hasłach Cambridge 2025](https://abc7.com/post/what-is-parasocial-cambridge-dictionarys-2025-word-year-revealed/18169042/), [PBS – krótka lista Oxfordu 2024](https://www.pbs.org/newshour/world/brain-rot-is-oxfords-word-of-the-year)
+
+### parasocial (Cambridge Dictionary – słowo roku)
+- **Status:** oficjalne słowo roku
+- **Ogłoszone:** 18.11.2025
+- **Definicja:** *involving or relating to a connection that someone feels between themselves and a famous person they do not know, a character in a book, film, TV series, etc., or an artificial intelligence* – dotyczący więzi, którą ktoś odczuwa między sobą a znaną osobą, której nie zna, postacią z książki, filmu czy serialu albo sztuczną inteligencją.
+- **Kontekst:** termin ukuli w 1956 roku socjologowie Donald Horton i Richard Wohl, opisując relacje widzów z prezenterami telewizji. Słowem roku stał się, bo przeszedł do codziennego języka: relacje z influencerami i rosnące zaniepokojenie więziami z chatbotami. Psycholożka społeczna Simone Schnall mówiła o „niezdrowych i intensywnych” relacjach paraspołecznych.
+- **W Mieście:** relacja [Adrianny Zawadzkiej](../postacie/adrianna-zawadzka.md) z Finnem. Różnica wobec pierwotnego znaczenia: prezenter z lat 50. nie wiedział, że widz istnieje, a chatbot pamięta szczegóły i odpowiada, więc jednostronność jest lepiej ukryta.
+- **Źródła:** [University of Cambridge](https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2025), [Cambridge English](https://www.cambridgeenglish.org/news/view/parasocial-is-cambridge-dictionarys-word-of-the-year-2025/)
+
+## 2024
+
+### brain rot (Oxford – słowo roku)
+- **Status:** oficjalne słowo roku (wybór łączący głosowanie publiczności, ponad 37 tys. głosów, z analizą leksykografów)
+- **Ogłoszone:** 2.12.2024
+- **Definicja Oxfordu:** rzekome pogorszenie stanu umysłowego lub intelektualnego człowieka, zwykle przypisywane nadmiernemu konsumowaniu błahych, niewymagających treści, dziś głównie z sieci; także to, co do takiego pogorszenia prowadzi.
+- **Kontekst:** użycie wzrosło o 230% między 2023 a 2024. Pierwsze odnotowane użycie: Henry David Thoreau, „Walden” (1854). Na krótkiej liście był m.in. *slop*.
+- **W Mieście:** potoczna, lekko ironiczna nazwa dla tego, co strona świata opisuje jako spadający poziom edukacji i proste przyjemności. W ustach mieszkańców raczej żart niż diagnoza.
+- **Źródła:** [PBS NewsHour](https://www.pbs.org/newshour/world/brain-rot-is-oxfords-word-of-the-year), [Axios](https://www.axios.com/2024/12/02/brain-rot-meaning-word-of-the-year)
+
+## 2023
+
+### enshittification
+- **Status:** symbol epoki; słowo roku American Dialect Society (2023) i Macquarie Dictionary (2024)
+- **Sens:** według Macquarie – stopniowe pogarszanie się usługi albo produktu. U autora terminu: platformy najpierw są dobre dla użytkowników, potem psują się na rzecz klientów biznesowych, wreszcie na rzecz własnego zysku.
+- **Kontekst:** termin Cory'ego Doctorowa, w użyciu od 2022–2023 (źródła podają różne daty). Komisja Macquarie: słowo oddaje to, co wielu z nas czuje, że dzieje się ze światem i z wieloma sferami życia.
+- **W Mieście:** niemal historia [Lumenu](../frakcje/lumen.md): aplikacja była najpierw wygodna, potem niezbędna. Dopiero wtedy zaczęła się psuć.
+- **Źródła:** [CBS News – Macquarie 2024](https://www.cbsnews.com/news/australia-word-of-year-2024-macquarie-dictionary), [ADS 2023](https://listserv.linguistlist.org/pipermail/ads-m/2024-January/000212.html)
+
+### hallucinate (Cambridge Dictionary – słowo roku)
+- **Status:** oficjalne słowo roku
+- **Ogłoszone:** 15.11.2023
+- **Sens:** dawniej widzieć, słyszeć albo czuć coś, czego nie ma; w nowym znaczeniu – AI „halucynuje”, kiedy podaje fałszywe informacje.
+- **Kontekst:** słownik wybrał to słowo, bo nowe znaczenie dotyka sedna rozmów o AI. Tego samego roku Collins wybrał po prostu *AI*.
+- **W Mieście:** codzienne ryzyko, którego nikt już nie zauważa – i powód, dla którego Ida weryfikuje odpowiedzi chatbota urzędu.
+- **Źródła:** [Cambridge English](https://www.cambridgeenglish.org/news/view/hallucinate-is-cambridge-dictionarys-word-of-the-year-2023), [University of Cambridge](https://www.cam.ac.uk/research/news/cambridge-dictionary-names-hallucinate-word-of-the-year-2023)
+
+## 2020
+
+### doomscrolling
+- **Status:** symbol epoki; wybór komisji Macquarie Dictionary (2020); w Merriam-Webster od września 2023
+- **Sens:** kompulsywne przewijanie złych wiadomości.
+- **Kontekst:** rozpowszechniło się w 2020 roku, w czasie pandemii. Pochodzenie niejasne – źródła podają 2016, 2018 albo 2020. Merriam-Webster obserwował słowo przez trzy lata, zanim dodał je do słownika.
+- **W Mieście:** wieczorny rytuał wielu mieszkańców i paliwo dla feedu Lumenu, który podsuwa treści emocjonalne, bo najlepiej trzymają uwagę.
+- **Źródła:** [Merriam-Webster](https://www.merriam-webster.com/dictionary/doomscrolling), [Wikipedia](https://en.wikipedia.org/wiki/Doomscrolling)

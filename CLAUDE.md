@@ -57,6 +57,7 @@ historie/
 artefakty/       – dokumenty ze świata (prompty, rozmowy, maile, posty), w podkatalogach według właściciela
 inspiracje/
   przeglady/     – przeglądy prawdziwej debaty o AI i jej skutkach (RRRR-MM-DD.md); materiał poza światem, prawdziwi ludzie nie są w nim postaciami
+  slownik-epoki.md – słowa, które stały się symbolami naszych czasów (słowa roku i nie tylko), z kontekstem i odniesieniem do Miasta
 kanon/
   os-czasu.md    – chronologia (rok, wydarzenie, link)
   slownik.md     – pojęcia i nazwy własne, alfabetycznie
