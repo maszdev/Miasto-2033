@@ -18,6 +18,8 @@ Servo to nie humanoidalni służący, tylko zestaw wyspecjalizowanych urządzeń
 ## Struktura i członkowie
 Sieć punktów serwisowych w Mieście i flota techników, coraz częściej zastępowanych zdalną diagnostyką. Opiekunowie klientów pracują głównie przez czat.
 
+Roboty dostawcze nie są w pełni autonomiczne, choć tak je nazywa reklama. Kiedy utkną, sterowanie przejmują operatorzy wsparcia zdalnego z centrum w [Kowalach Południe](../miasto/kowale-poludnie.md). Jeden operator odpowiada za kilkadziesiąt robotów, a w raportach każda dostawa liczy się jako autonomiczna.
+
 ## Metody działania
 - Urządzenia przejmują codzienne czynności. Roboty sprzątają. Automatyczna kuchnia, czyli coś w rodzaju bardzo rozbudowanego multicookera, przygotowuje posiłki z porcjowanych składników dostarczanych w ramach abonamentu, według przepisów z chmury. Dozownik wydaje leki i pilnuje, czy zostały wzięte.
 - Gdy coś się psuje, system sam diagnozuje usterkę i wzywa technika Servo. Domownik nie musi nawet wiedzieć, co się zepsuło.
@@ -32,7 +34,7 @@ Sieć punktów serwisowych w Mieście i flota techników, coraz częściej zast�
 - [Civitas Systems](../frakcje/civitas-systems.md) – roboty dostawcze Servo, które dowożą składniki i części, poruszają się po Mieście w oparciu o jego infrastrukturę.
 
 ## Znane postacie
-- (brak – do uzupełnienia)
+- [Klaudia Mróz](../postacie/klaudia-mroz.md) – operatorka wsparcia zdalnego robotów dostawczych
 
 ## Historia frakcji
 Pierwsze urządzenia Servo były drogim gadżetem. Opieka nad starszymi zmieniła wszystko: dzieci, które nie mogły lub nie chciały opiekować się rodzicami, wykupywały abonament z czujnikami upadku, dozownikiem leków i asystentem do rozmowy, a system naprawdę pomagał. Za opieką przyszły kolejne pakiety i kolejne domy. Wiele rodzin uważa Servo za błogosławieństwo i trudno im się dziwić.
