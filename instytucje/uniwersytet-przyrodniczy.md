@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../instytucje/uniwersytet.md]
+powiazania: [../instytucje/uniwersytet.md, ../instytucje/politechnika.md]
 rodzaj: uczelnia
 wlasnosc: publiczna
 ---

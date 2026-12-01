@@ -18,7 +18,7 @@ Schematyczna mapa: [mapa.svg](mapa.svg). Kształty dzielnic i punkty postaci są
 - Kowale leżą we wschodniej części Miasta, od strony obwodnicy i magazynu Continuum. Olszyny leżą po przeciwnej stronie, na zachodnim obrzeżu. Dwa światy po dwóch stronach centrum.
 - [Kowale Północ](../miasto/kowale-polnoc.md) leżą poza centrum, na północ od [Kowali Południe](../miasto/kowale-poludnie.md). Razem tworzyły kiedyś jedną robotniczo-przemysłową całość.
 - [Olszyny](../miasto/olszyny.md) to dawna podmiejska wieś, dziś dzielnica na zachodnim obrzeżu Miasta, prawie w całości zajęta przez osiedle Nowe Sady.
-- Do ustalenia: położenie [Uniwersytetu](../instytucje/uniwersytet.md), [Uniwersytetu Przyrodniczego](../instytucje/uniwersytet-przyrodniczy.md) i urzędu miasta.
+- Do ustalenia: położenie [Uniwersytetu](../instytucje/uniwersytet.md), [Uniwersytetu Przyrodniczego](../instytucje/uniwersytet-przyrodniczy.md), [Politechniki](../instytucje/politechnika.md) i urzędu miasta.
 
 ## Dzielnice w szczegółach
 ### Kowale Północ
