@@ -18,7 +18,7 @@ Servo to nie humanoidalni służący, tylko zestaw wyspecjalizowanych urządzeń
 ## Struktura i członkowie
 Sieć punktów serwisowych w Mieście i flota techników, coraz częściej zastępowanych zdalną diagnostyką. Opiekunowie klientów pracują głównie przez czat.
 
-Roboty dostawcze nie są w pełni autonomiczne, choć tak je nazywa reklama. Kiedy utkną, sterowanie przejmują operatorzy wsparcia zdalnego z centrum w [Kowalach Południe](../miasto/kowale-poludnie.md). Jeden operator odpowiada za kilkadziesiąt robotów, a w raportach każda dostawa liczy się jako autonomiczna.
+Roboty dostawcze nie są w pełni autonomiczne, choć tak je nazywa reklama. Kiedy utkną, sterowanie przejmują operatorzy wsparcia zdalnego z centrum w [Kowalach Południe](../miasto/kowale-poludnie.md). Proste przypadki obsługują operatorzy za granicą, a do Kowali trafiają te, które wymagają znajomości miejsca. Jeden operator odpowiada za kilkadziesiąt robotów, a w raportach każda dostawa liczy się jako autonomiczna.
 
 ## Metody działania
 - Urządzenia przejmują codzienne czynności. Roboty sprzątają. Automatyczna kuchnia, czyli coś w rodzaju bardzo rozbudowanego multicookera, przygotowuje posiłki z porcjowanych składników dostarczanych w ramach abonamentu, według przepisów z chmury. Dozownik wydaje leki i pilnuje, czy zostały wzięte.

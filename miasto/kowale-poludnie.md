@@ -17,7 +17,7 @@ Dzielnica jest przez to niejednorodna. Kawiarnie, pracownie i sklepy z rowerami 
 
 ## Jak System jest tu obecny
 - **Zautomatyzowane centra logistyczne.** Część czynnych zakładów to dziś magazyny i centra dystrybucyjne, w dużej mierze należące do [Continuum](../frakcje/continuum.md). Towar przenoszą roboty magazynowe, a ludzi jest tam niewielu. Grafiki zmian układa AI. Granice tego, co wolno jej zaplanować, wyznaczają krajowe przepisy wywalczone przez związki zawodowe.
-- **Centrum wsparcia zdalnego Servo.** W jednej z dawnych hal pracują na zmiany operatorzy, którzy przejmują sterowanie robotami dostawczymi Servo, gdy te utkną. Reklamy nazywają roboty „w pełni autonomicznymi”, a w raportach każda dostawa liczy się jako autonomiczna. (szkic)
+- **Centrum wsparcia zdalnego Servo.** W jednej z dawnych hal pracują na zmiany operatorzy, którzy przejmują sterowanie robotami dostawczymi Servo, gdy te utkną. Proste przypadki trafiają do operatorów za granicą, tu zostają te, do których trzeba znać Miasto. Reklamy nazywają roboty „w pełni autonomicznymi”, a w raportach każda dostawa liczy się jako autonomiczna. (szkic)
 - **Lofty z „inteligentnym” wnętrzem.** W surowych, ceglanych murach dawnych hal montuje się czujniki, sterowane oświetlenie i urządzenia [Servo](../frakcje/servo.md). Wygląd jest postindustrialny, a wyposażenie takie samo jak w nowych osiedlach.
 
 ## Kto tu żyje / bywa
