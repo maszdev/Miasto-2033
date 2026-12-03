@@ -58,6 +58,7 @@ artefakty/       – dokumenty ze świata (prompty, rozmowy, maile, posty), w po
 inspiracje/
   przeglady/     – przeglądy prawdziwej debaty o AI i jej skutkach (RRRR-MM-DD.md); materiał poza światem, prawdziwi ludzie nie są w nim postaciami
   slownik-epoki.md – słowa, które stały się symbolami naszych czasów (słowa roku i nie tylko), z kontekstem i odniesieniem do Miasta
+scenariusze/     – scenariusze „co by było, gdyby”: jedno założenie i jego skutki w Mieście, na postaciach; poza kanonem (części robocze: kandydaci do kanonu, luki, pomysły na historie – w robocze/scenariusze/)
 kanon/
   os-czasu.md    – chronologia (rok, wydarzenie, link)
   slownik.md     – pojęcia i nazwy własne, alfabetycznie
@@ -92,8 +93,8 @@ robocze/         – notatki robocze Autora, poza gitem (.gitignore); czytaj tyl
 5. Na końcu pokaż: listę zmienionych plików i „Nowe fakty do zatwierdzenia”.
 6. Nie rób commitów bez prośby Autora.
 
-### Fakty z historii i artefaktów
-- Historia albo artefakt mogą być źródłem faktu, ale fakt musi trafić tam, gdzie się go szuka. Przy zatwierdzaniu wypisz, na które strony trafią nowe fakty (postacie, miejsca, frakcje, słownik, oś czasu, geografia). Po zatwierdzeniu przenieś je tam, także na strony kanoniczne: zatwierdzenie historii obejmuje te zmiany.
+### Fakty z historii, artefaktów i scenariuszy
+- Historia, artefakt albo scenariusz mogą być źródłem faktu, ale fakt musi trafić tam, gdzie się go szuka. Przy zatwierdzaniu wypisz, na które strony trafią nowe fakty (postacie, miejsca, frakcje, słownik, oś czasu, geografia). Po zatwierdzeniu przenieś je tam, także na strony kanoniczne: zatwierdzenie historii obejmuje te zmiany.
 - Historie (`epizody/`, `znaki-czasu/`) mają we frontmatterze pole `streszczenie`: dwa–trzy zdania (kto, gdzie, co się dzieje, czym się kończy). Pisze je i aktualizuje Claude.
 - Na początku sesji sprawdź w gicie (`git log`, `git status`), które historie zmieniły się od commita zapisanego w `robocze/stan.md`. Porównaj je ze streszczeniami i stronami, na które trafiły ich fakty; rozbieżności zgłoś Autorowi. Potem zaktualizuj commit w `robocze/stan.md`.
 
