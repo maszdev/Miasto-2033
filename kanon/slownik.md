@@ -19,6 +19,7 @@ status: kanon
 - **Miasto** – celowo bezimienne miasto, w którym rozgrywa się akcja; uniwersalne *smart city*. Zawsze wielką literą, bez prawdziwych toponimów. Dzielnice i ulice mają własne, wymyślone nazwy, niekojarzone z dzielnicami dużych polskich miast. → [README](../README.md)
 - **Nowe Sady** – wielkie osiedle, „miasto w mieście”, zajmujące prawie całe Olszyny; dom aspirującej klasy średniej. (szkic) → [Olszyny](../miasto/olszyny.md)
 - **Olszyny** – dzielnica na miejscu dawnej podmiejskiej wsi, dziś prawie w całości zajęta przez osiedle Nowe Sady. (szkic) → [Olszyny](../miasto/olszyny.md)
+- **Pieczątka** – potoczne, lekko pogardliwe określenie osoby pełniącej funkcję czynnika ludzkiego, która w praktyce tylko zatwierdza pracę AI. (szkic) → [Czynnik ludzki](../swiat/czynnik-ludzki.md)
 - **Politechnika** – uczelnia techniczna Miasta; współpraca z biznesem, powrót do twardych umiejętności jako ostatniej linii obrony przed AI. → [Politechnika](../instytucje/politechnika.md)
 - **Servo** – dostawca inteligentnych urządzeń i robotów domowych w abonamencie (bez humanoidów). → [Servo](../frakcje/servo.md)
 - **Smart city** – miasto oplecione IoT, kamerami i czujnikami, zarządzane przez AI. → [README](../README.md)

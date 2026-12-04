@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../instytucje/uniwersytet.md, ../instytucje/uniwersytet-przyrodniczy.md, ../frakcje/continuum.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md]
+powiazania: [../instytucje/uniwersytet.md, ../instytucje/uniwersytet-przyrodniczy.md, ../frakcje/continuum.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../swiat/czynnik-ludzki.md]
 rodzaj: uczelnia
 wlasnosc: publiczna
 ---

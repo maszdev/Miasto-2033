@@ -1,7 +1,7 @@
 ---
 typ: postac
 status: szkic
-powiazania: [../miasto/kowale-polnoc.md, ../miasto/kowale-poludnie.md, ../miasto/olszyny.md, ../frakcje/servo.md, ../frakcje/continuum.md, ../frakcje/lumen.md, ../frakcje/kredo.md]
+powiazania: [../miasto/kowale-polnoc.md, ../miasto/kowale-poludnie.md, ../miasto/olszyny.md, ../frakcje/servo.md, ../frakcje/continuum.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../swiat/czynnik-ludzki.md]
 ---
 
 # Klaudia Mróz

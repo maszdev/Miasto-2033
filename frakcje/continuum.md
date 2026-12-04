@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: szkic
-powiazania: [../frakcje/servo.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../miasto/kowale-poludnie.md, ../postacie/adrianna-zawadzka.md, ../postacie/adam-korecki.md]
+powiazania: [../frakcje/servo.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../miasto/kowale-poludnie.md, ../postacie/adrianna-zawadzka.md, ../postacie/adam-korecki.md, ../swiat/czynnik-ludzki.md]
 rodzaj: korporacja
 legalnosc: legalna
 ---
@@ -27,7 +27,7 @@ Właśnie w tym tkwi sedno. Skoro dostawa jest zawsze, nikt nie trzyma zapasów:
 ## Metody działania
 - AI planuje zapasy, trasy i grafiki na podstawie prognoz. Jej funkcją celu są koszty i zysk. Bez ograniczeń układałaby ludziom zmiany co kilka godzin, w różnych końcach Miasta i z jednodniowym wyprzedzeniem.
 - Ograniczenia wywalczyły związki zawodowe na poziomie kraju. To przepisy krajowe, które obowiązują wszystkie firmy, nie tylko Continuum. Dotyczą czasu (przerwy między zmianami, wyprzedzenie, z jakim trzeba ogłosić grafik) i przestrzeni (jak daleko od domu można kogoś skierować). AI szuka w nich każdej luki, więc związki pilnują każdego przecinka.
-- Częścią tych przepisów jest „czynnik ludzki”: człowiek, który zatwierdza grafiki i ponosi za nie odpowiedzialność. Bez jego podpisu plan nie może wejść w życie.
+- Częścią tych przepisów jest [„czynnik ludzki”](../swiat/czynnik-ludzki.md): człowiek, który zatwierdza grafiki i ponosi za nie odpowiedzialność. Bez jego podpisu plan nie może wejść w życie.
 - Konsekwencje: życie pracowników w dużej mierze toczy się według algorytmu, który działa na granicy tego, co dozwolone. Miasto przyzwyczaiło się do ciągłości, którą zapewnia jedna firma. Straciło przy tym nawyk robienia zapasów.
 
 ## Stosunek do Systemu i innych frakcji

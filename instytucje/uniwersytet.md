@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md]
+powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md]
 rodzaj: uczelnia
 wlasnosc: publiczna
 ---
