@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: kanon
-powiazania: [../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../frakcje/krok-wstecz.md, ../frakcje/zgromadzenie-ciszy.md]
+powiazania: [../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../frakcje/krok-wstecz.md, ../frakcje/zgromadzenie-ciszy.md, ../swiat/czynnik-ludzki.md]
 rodzaj: korporacja
 legalnosc: legalna
 ---
@@ -20,7 +20,7 @@ Centrala i zespoły inżynierskie są poza Miastem. Lokalne biuro jest niewielki
 - Personalizowany *feed*, który podsuwa treści łatwe, emocjonalne i krótkie, bo te najlepiej utrzymują uwagę.
 - Konto weryfikowane tożsamością. Bez niego nie da się umówić wizyty w urzędzie, odebrać przesyłki ani zapisać dziecka do szkoły.
 - Kontakt z urzędami i firmami przez czat w aplikacji. Inne kanały formalnie istnieją, ale są wolne i niewygodne.
-- Konsekwencje: blokada konta oznacza odcięcie od urzędów, części płatności i znajomych. Odwołanie rozpatruje najpierw automat.
+- Konsekwencje: blokada konta oznacza odcięcie od urzędów, części płatności i znajomych. Odwołanie rozpatruje najpierw automat, a człowiek widzi tylko to, co automat mu przekaże (zob. [czynnik ludzki](../swiat/czynnik-ludzki.md)).
 
 ## Stosunek do Systemu i innych frakcji
 - [Kredo](../frakcje/kredo.md) – główny odbiorca danych o zachowaniach użytkowników.

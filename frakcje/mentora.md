@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: kanon
-powiazania: [../frakcje/lumen.md, ../frakcje/kredo.md]
+powiazania: [../frakcje/lumen.md, ../frakcje/kredo.md, ../swiat/czynnik-ludzki.md]
 rodzaj: korporacja
 legalnosc: legalna
 ---
@@ -14,7 +14,7 @@ legalnosc: legalna
 Mentora głosi „edukację skrojoną na miarę”: każdy uczeń uczy się we własnym tempie, nikt nie jest przeciążony ani zawstydzony. W praktyce system szybko prognozuje, do czego uczeń „ma predyspozycje”, i dopasowuje do tego materiał. Wymagania rzadko rosną; częściej obniżają się, by uczeń nie tracił motywacji.
 
 ## Struktura i członkowie
-Szkoły kupują licencje. Dawni nauczyciele zostali „opiekunami grup”: pilnują porządku, rozwiązują konflikty i pomagają przy sprzęcie. Treści przygotowuje AI, a zespół Mentory nadzoruje je wyrywkowo.
+Szkoły kupują licencje. Dawni nauczyciele zostali „opiekunami grup”: pilnują porządku, rozwiązują konflikty i pomagają przy sprzęcie. Treści przygotowuje AI, a zespół Mentory nadzoruje je wyrywkowo (zob. [czynnik ludzki](../swiat/czynnik-ludzki.md)).
 
 ## Metody działania
 - Indywidualne ścieżki nauki z natychmiastową informacją zwrotną i nagrodami za aktywność.

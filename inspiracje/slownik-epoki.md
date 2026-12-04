@@ -62,6 +62,13 @@ To słownik naszych czasów, z których wyrasta świat 2033. Słownik samego św
 
 ## 2024
 
+### automation bias (skłonność do ufania automatyzacji)
+- **Status:** termin naukowy; od 2024 także w prawie – unijny AI Act wymienia go wprost
+- **Sens:** skłonność ludzi do przyjmowania wyników automatu bez sprawdzenia, także wtedy, gdy automat się myli. Druga strona tej skłonności to przeoczanie tego, czego automat nie zasygnalizował.
+- **Kontekst:** pojęcie z badań nad automatyzacją w lotnictwie i medycynie z lat 90. Klasycznym tłem jest esej Lisanne Bainbridge „Ironies of Automation” (1983): im lepszy automat, tym gorzej człowiek go nadzoruje. AI Act w przepisie o nadzorze człowieka nad systemami wysokiego ryzyka (art. 14) każe, żeby nadzorujący był świadomy tej skłonności. Słowo z laboratorium trafiło do rozporządzenia.
+- **W Mieście:** codzienność [czynnika ludzkiego](../swiat/czynnik-ludzki.md) – zgoda kosztuje kliknięcie, sprzeciw uzasadnienie. Ida, która poprawia „za często”, jest wyjątkiem widocznym w statystykach.
+- **Źródła:** [AI Act, rozporządzenie (UE) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), [Bainbridge, „Ironies of Automation” – Wikipedia](https://en.wikipedia.org/wiki/Ironies_of_Automation)
+
 ### brain rot (Oxford – słowo roku)
 - **Status:** oficjalne słowo roku (wybór łączący głosowanie publiczności, ponad 37 tys. głosów, z analizą leksykografów)
 - **Ogłoszone:** 2.12.2024
@@ -95,3 +102,12 @@ To słownik naszych czasów, z których wyrasta świat 2033. Słownik samego św
 - **Kontekst:** rozpowszechniło się w 2020 roku, w czasie pandemii. Pochodzenie niejasne – źródła podają 2016, 2018 albo 2020. Merriam-Webster obserwował słowo przez trzy lata, zanim dodał je do słownika.
 - **W Mieście:** wieczorny rytuał wielu mieszkańców i paliwo dla feedu Lumenu, który podsuwa treści emocjonalne, bo najlepiej trzymają uwagę.
 - **Źródła:** [Merriam-Webster](https://www.merriam-webster.com/dictionary/doomscrolling), [Wikipedia](https://en.wikipedia.org/wiki/Doomscrolling)
+
+## 2019
+
+### moral crumple zone (moralna strefa zgniotu)
+- **Status:** termin naukowy w obiegu debaty o AI
+- **Sens:** człowiek w systemie zautomatyzowanym, który – jak strefa zgniotu w samochodzie – pochłania odpowiedzialność za błąd systemu, choć miał nad nim niewielką kontrolę. Strefa zgniotu chroni samochód, moralna strefa zgniotu chroni system.
+- **Kontekst:** termin Madeleine Clare Elish (artykuł z 2019, wcześniejsza wersja robocza 2016). Przykłady: katastrofa lotu Air France 447, w której winą obarczono pilotów zaskoczonych przez autopilota, oraz śmiertelny wypadek autonomicznego samochodu Ubera (2018), po którym zarzuty usłyszała kierowczyni bezpieczeństwa, a nie firma.
+- **W Mieście:** druga twarz [czynnika ludzkiego](../swiat/czynnik-ludzki.md) i [pieczątki](../kanon/slownik.md): kiedy grafik Continuum albo odpowiedź urzędu okaże się błędna, odpowiada ten, kto podpisał. Dostawca oprogramowania pozostaje poza zasięgiem.
+- **Źródła:** [Elish, „Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction”, ESTS 2019](https://estsjournal.org/index.php/ests/article/view/260)
