@@ -28,6 +28,13 @@ To słownik naszych czasów, z których wyrasta świat 2033. Słownik samego św
 - **W Mieście:** emigracja wewnętrzna w jednym słowie (łacina, szachy, papierowe książki, zeszyt Leona). Zarazem coś, co System potrafi sprzedać jako produkt.
 - **Źródła:** [NBC Chicago](https://www.nbcchicago.com/news/national-international/cambridge-dictionary-human-word-of-the-year-ai-fears/4018361/)
 
+### vibe-nauka (*vibe science*, *vibe research*)
+- **Status:** symbol epoki w obiegu; bez oficjalnego wyróżnienia
+- **Sens:** działalność, która udaje naukę: badacz zleca AI prowadzenie „badań”, pisanie tekstów naukowych albo recenzji i podpisuje wynik jako własny. Odprysk *vibe coding*: efekt się ma, umiejętności i zrozumienia – nie.
+- **Kontekst:** po angielsku krąży głównie *vibe research* (od 2025), czasem w neutralnym znaczeniu: człowiek prowadzi, AI wykonuje. Po polsku słowo upowszechnia się jako krytyczne. Statystyk Andrzej Porębski pisze, że vibe-nauka „nie wytwarza wiedzy, chociaż udaje, że wytwarza jej bardzo dużo”, bo wiedza nie istnieje bez człowieka, który ją przemyślał. Tło: lawinowy wzrost liczby zgłoszeń na konferencje, a wśród zgłoszeń na ICLR 2027 prace z pozostawionymi miejscami na „wyniki do uzupełnienia”.
+- **W Mieście:** [Uniwersytet](../instytucje/uniwersytet.md), na którym AI „generuje dowody”, a liczba publikacji rośnie szybciej niż liczba ludzi, którzy je rozumieją. Kontrapunktem jest *Trust the process* na [Politechnice](../instytucje/politechnika.md). Ta sama pętla co w sądzie ze [scenariusza](../scenariusze/ai-orzeka.md): AI pisze, AI ocenia, człowiek podpisuje.
+- **Źródła:** Andrzej Porębski, LinkedIn: [część 1 (27.10.2026)](https://www.linkedin.com/posts/poreand_rozrost-vibe-nauki-trwa-i-czyni-przyrost-share-7520690387074826240-gRT6/), [część 2 (3.12.2026)](https://www.linkedin.com/feed/update/urn:li:activity:7534165029827371009/), [Vibe Research – AI Econ Wiki](https://velikov-mihail.github.io/ai-econ-wiki/concepts/vibe-research), [arXiv 2604.00945](https://arxiv.org/abs/2604.00945), [IEEE Spectrum](https://spectrum.ieee.org/ai-generated-scientific-papers), [Times Higher Education – ICLR 2027](https://www.timeshighereducation.com/node/745948)
+
 ## 2025
 
 ### vibe coding (Collins Dictionary – słowo roku)
