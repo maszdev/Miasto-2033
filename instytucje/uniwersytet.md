@@ -36,6 +36,8 @@ Ten bilans zysków i strat nie jest stały. Zmienia się z każdą nową wersją
 
 Partnerzy z biznesu są obecni na całym Uniwersytecie. Zespół [Adama Koreckiego](../postacie/adam-korecki.md) z wydziału matematyczno-informatycznego współpracuje z [Civitas Systems](../frakcje/civitas-systems.md) przy modelach ruchu ulicznego i z [Lumenem](../frakcje/lumen.md) przy analizie grafu znajomości użytkowników. Wydział ma pełnomocnika do spraw współpracy z biznesem. Inne wydziały chciałyby mieć takiego samego.
 
+**Asystent Jakości Kształcenia.** Po każdej sesji system dydaktyki wysyła prowadzącym podsumowanie: zdawalność, czas egzaminu i oceny z ankiet na tle średniej wydziału oraz wpływ przedmiotu na Indeks Dobrostanu Studenta, liczony z ankiet i danych z aplikacji studenckiej. Do tego rekomendacje, m.in. AI-asystenta egzaminacyjnego, który prowadzi egzamin razem z prowadzącym i proponuje ocenę. Rekomendacje nie są obowiązkowe, a wyniki trafiają do okresowej oceny pracownika. Na wydziale filozoficznym zdawalność w pierwszym terminie sesji zimowej 2032/2033 wyniosła średnio 94%. (szkic)
+
 ## Napięcia i opór
 Uniwersytet jest polem walki idei i różnych stronnictw:
 - **biznes:** partnerzy, granty, staże, obietnica dobrej pracy po studiach,
@@ -51,6 +53,10 @@ Granice między tymi stronnictwami nie są ostre. Ten sam profesor może prowadz
 ## Znane postacie
 - [Adam Korecki](../postacie/adam-korecki.md) – profesor matematyki, pełnomocnik wydziału do spraw współpracy z biznesem
 - [Ida Jarosz](../postacie/ida-jarosz.md) – absolwentka socjologii; pracę dyplomową pisała o komentarzach mieszkańców na Lumenie
+- Witold Rymkiewicz – profesor logiki w Instytucie Filozofii; egzaminuje ustnie, ma najniższą zdawalność na wydziale (szkic; strona postaci do zrobienia)
+
+## Artefakty
+- [Podsumowanie sesji zimowej – rekomendacje](../artefakty/witold-rymkiewicz/podsumowanie-sesji-zimowej.md) – automatyczny mail z Asystenta Jakości Kształcenia do prof. Rymkiewicza (2033-02)
 
 ## Historia
 Uniwersytet jest starszy niż wszystkie korporacje, z którymi dziś współpracuje. Zmieniał się powoli: najpierw pojedyncze kursy online, potem systemy antyplagiatowe, później narzędzia AI w dydaktyce i badaniach, wreszcie partnerzy z biznesu w radach programowych. Żadna z tych zmian nie budziła większego sprzeciwu.

@@ -5,11 +5,13 @@ status: kanon
 
 # Słownik
 
+- **Asystent Jakości Kształcenia** – system dydaktyki Uniwersytetu; po sesji wysyła prowadzącym podsumowania wskaźników i rekomendacje. (szkic) → [Uniwersytet](../instytucje/uniwersytet.md)
 - **Civitas Systems** – operator miejskiej AI; na mocy kontraktu z ratuszem zarządza kamerami, czujnikami, ruchem i energią w Mieście. → [Civitas Systems](../frakcje/civitas-systems.md)
 - **Continuum** – operator logistyczny („Zawsze w ruchu”); dzięki niemu w Mieście nic nie przestaje płynąć, więc nikt nie trzyma zapasów. (szkic) → [Continuum](../frakcje/continuum.md)
 - **Czynnik ludzki** – człowiek, który z mocy prawa nadzoruje pracę systemu AI i ponosi odpowiedzialność za jej skutki, choć samej pracy już nie wykonuje. → [Czynnik ludzki](../swiat/czynnik-ludzki.md), [Adam Korecki](../postacie/adam-korecki.md)
 - **Deskilling** – zanik umiejętności wskutek przekazania większości czynności AI i robotom. → [README](../README.md)
 - **Emigracja wewnętrzna** – ucieczka w naukę rzeczy „nieprzydatnych” (łacina, matematyka, programowanie, szachy) jako forma obrony. → [README](../README.md)
+- **Indeks Dobrostanu Studenta** – wskaźnik Uniwersytetu liczony z ankiet i danych z aplikacji studenckiej; pokazuje „wpływ przedmiotu” na samopoczucie studentów. (szkic) → [Uniwersytet](../instytucje/uniwersytet.md)
 - **Kowale Południe** – dawna dzielnica przemysłowa: czynne fabryki, lofty w starych halach, nowe osiedla i bloki z wielkiej płyty. (szkic) → [Kowale Południe](../miasto/kowale-poludnie.md)
 - **Kowale Północ** – stara robotnicza dzielnica poza centrum: kamienice z szopami na podwórkach, niskie bloki z XX wieku i duże targowisko z halami. → [Kowale Północ](../miasto/kowale-polnoc.md)
 - **Kredo** – prywatna firma *social scoringu*; jej wynik decyduje o dostępie do kredytu, mieszkania i pracy. → [Kredo](../frakcje/kredo.md)
