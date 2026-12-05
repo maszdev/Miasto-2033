@@ -11,6 +11,30 @@ To słownik naszych czasów, z których wyrasta świat 2033. Słownik samego św
 
 ## 2026
 
+### slopaganda (Oxford – słowo roku)
+- **Status:** oficjalne słowo roku
+- **Ogłoszone:** 1.12.2026
+- **Sens:** połączenie *slop* i *propaganda*: bylejakie treści generowane przez AI, które w odróżnieniu od zwykłego slopu mają cel, np. memy polityczne mające wpływać na opinie.
+- **Kontekst:** względna częstość wzrosła w ciągu roku o 1300%. Wybór łączył dane językowe z głosowaniem publiczności. Na krótkiej liście: *post-literate*, *doomerism*, *microdrama*.
+- **W Mieście:** feed [Lumenu](../frakcje/lumen.md) w czasie kampanii: treści, których nikt nie napisał, a każdy widział. Odbiorca nie odróżnia papki od papki zamówionej.
+- **Źródła:** [Digital Trends](https://www.digitaltrends.com/computing/oxford-word-of-the-year-2026-slopaganda), [Oxford University Press](https://corp.oup.com/?p=4524)
+
+### post-literate (Oxford – krótka lista)
+- **Status:** krótka lista słowa roku
+- **Ogłoszone:** 1.12.2026
+- **Sens:** o okresie albo społeczeństwie, w którym umiejętność czytania i znaczenie słowa pisanego wyraźnie słabną; ludzie umieją czytać i pisać, ale głównym źródłem informacji staje się wideo, obraz i dźwięk.
+- **Kontekst:** Oxford wiąże słowo z obawami o upadek czytania wypieranego przez krótkie wideo i treści generowane przez AI. Po polsku tę samą diagnozę stawia Jacek Dukaj w „Po piśmie”.
+- **W Mieście:** punkt wyjścia świata. [Ida Jarosz](../postacie/ida-jarosz.md) wycina zdania ze starych gazet, a zdanie złożone zanika z odpowiedzi urzędu.
+- **Źródła:** [Madhyamam – krótka lista Oxfordu](https://madhyamamonline.com/culture/oxford-word-of-the-year-2026-shortlist-features-four-terms-linked-to-ai-reading-and-entertainment-1574187), [Newsweek](https://newsweek.com/oxford-word-of-the-year-2026-12771061)
+
+### ghost job (Collins – krótka lista)
+- **Status:** krótka lista słowa roku (Collins wybrał *mogging*)
+- **Ogłoszone:** 3.11.2026
+- **Sens:** ogłoszenie o pracy, której nie ma: stanowisko już obsadzone, wstrzymane albo nigdy nieplanowane, a ogłoszenie wisi, bo firma chce wyglądać na rozwijającą się albo zbiera zgłoszenia „na zapas”.
+- **Kontekst:** słowo opisuje rynek, na którym młodzi wysyłają dziesiątki zgłoszeń i dostają automatyczne odpowiedzi. Tło: dane o spadku zatrudnienia najmłodszych w zawodach narażonych na AI (Stanford AI Index 2026, Brynjolfsson).
+- **W Mieście:** [Klaudia Mróz](../postacie/klaudia-mroz.md) zgłosiła się do Continuum na młodszą planistkę, dostała odpowiedź, że rekrutacja została wstrzymana, a rok później ogłoszenie zniknęło.
+- **Źródła:** [KRDO – Collins 2026](https://krdo.com/news/2026/11/03/mogging-is-collins-word-of-the-year-but-what-does-it-mean/)
+
 ### human (Cambridge Dictionary – słowo roku)
 - **Status:** oficjalne słowo roku
 - **Ogłoszone:** 18.11.2026
