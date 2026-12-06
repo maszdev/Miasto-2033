@@ -38,6 +38,7 @@ Schematyczna mapa: [mapa.svg](mapa.svg). Kształty dzielnic i punkty postaci są
 | [Grzegorz Pietrzak](../postacie/grzegorz-pietrzak.md) | Kowale Północ | kamienica, garaż |
 | [Leon Kubacki](../postacie/leon-kubacki.md) | Kowale Północ | mieszkanie w kamienicy |
 | [Klaudia Mróz](../postacie/klaudia-mroz.md) | Kowale Północ | z matką i młodszym bratem |
+| [Monika Sikora](../postacie/monika-sikora.md) | Kowale Południe | z rodzicami, nowe osiedle w miejscu wyburzonej fabryki (szkic) |
 | [Adam Korecki](../postacie/adam-korecki.md) | Olszyny | zamknięty zespół w Nowych Sadach |
 | [Adrianna Zawadzka](../postacie/adrianna-zawadzka.md) | Olszyny | duże mieszkanie w Nowych Sadach |
 | [Robert Zawadzki](../postacie/robert-zawadzki.md) | Olszyny | mieszkanie w Nowych Sadach; „u siebie” w Kowalach Południe |

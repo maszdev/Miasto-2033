@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../miasto/kowale-polnoc.md, ../frakcje/continuum.md, ../postacie/robert-zawadzki.md]
+powiazania: [../miasto/kowale-polnoc.md, ../frakcje/continuum.md, ../postacie/robert-zawadzki.md, ../postacie/monika-sikora.md]
 ---
 
 # Kowale Południe
@@ -24,6 +24,7 @@ Dzielnica jest przez to niejednorodna. Kawiarnie, pracownie i sklepy z rowerami 
 - Rodzina Zawadzkich – właściciele sieci sklepów z alkoholem; znają dzielnicę, jej klimat i lokalnych urzędników. Tu są u siebie.
 - [Robert Zawadzki](../postacie/robert-zawadzki.md) – mieszka w Nowych Sadach, ale interesy i rodzinę ma tutaj.
 - [Klaudia Mróz](../postacie/klaudia-mroz.md) – pracuje w centrum wsparcia zdalnego Servo.
+- [Monika Sikora](../postacie/monika-sikora.md) – szesnastolatka z nowego osiedla w miejscu wyburzonej fabryki; Mentora, Lumen, marzenie o byciu influencerką.
 
 ## Szczeliny
 (do uzupełnienia)
