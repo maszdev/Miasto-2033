@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../miasto/kowale-polnoc.md, ../frakcje/continuum.md, ../postacie/robert-zawadzki.md, ../postacie/monika-sikora.md]
+powiazania: [../miasto/kowale-polnoc.md, ../frakcje/continuum.md, ../postacie/robert-zawadzki.md, ../artefakty/robert-zawadzki/pakiet-sasiedzki.md, ../postacie/monika-sikora.md]
 ---
 
 # Kowale Południe
@@ -19,6 +19,7 @@ Dzielnica jest przez to niejednorodna. Kawiarnie, pracownie i sklepy z rowerami 
 - **Zautomatyzowane centra logistyczne.** Część czynnych zakładów to dziś magazyny i centra dystrybucyjne, w dużej mierze należące do [Continuum](../frakcje/continuum.md). Towar przenoszą roboty magazynowe, a ludzi jest tam niewielu. Grafiki zmian układa AI. Granice tego, co wolno jej zaplanować, wyznaczają krajowe przepisy wywalczone przez związki zawodowe.
 - **Centrum wsparcia zdalnego Servo.** W jednej z dawnych hal pracują na zmiany operatorzy, którzy przejmują sterowanie robotami dostawczymi Servo, gdy te utkną. Proste przypadki trafiają do operatorów za granicą, tu zostają te, do których trzeba znać Miasto. Reklamy nazywają roboty „w pełni autonomicznymi”, a w raportach każda dostawa liczy się jako autonomiczna. (szkic)
 - **Lofty z „inteligentnym” wnętrzem.** W surowych, ceglanych murach dawnych hal montuje się czujniki, sterowane oświetlenie i urządzenia [Servo](../frakcje/servo.md). Wygląd jest postindustrialny, a wyposażenie takie samo jak w nowych osiedlach.
+- **Konsultacje na Lumenie.** Wiosną 2033 Miasto konsultuje zakaz nocnej sprzedaży alkoholu (22:00–6:00) w dzielnicy. Część głosów pod ogłoszeniem pochodzi z kampanii zamówionych w firmach takich jak Echo, które sprzedają „głosy społeczności” generowane przez AI i publikowane z kont prawdziwych mieszkańców. ([artefakt](../artefakty/robert-zawadzki/pakiet-sasiedzki.md), [skrawek](../historie/skrawki/piwo-po-pracy.md)) (szkic)
 
 ## Kto tu żyje / bywa
 - Rodzina Zawadzkich – właściciele sieci sklepów z alkoholem; znają dzielnicę, jej klimat i lokalnych urzędników. Tu są u siebie.

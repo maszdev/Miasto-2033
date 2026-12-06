@@ -1,7 +1,7 @@
 ---
 typ: postac
 status: kanon
-powiazania: [../miasto/kowale-poludnie.md, ../miasto/olszyny.md, ../postacie/adrianna-zawadzka.md, ../postacie/adam-korecki.md, ../frakcje/kredo.md]
+powiazania: [../miasto/kowale-poludnie.md, ../miasto/olszyny.md, ../postacie/adrianna-zawadzka.md, ../postacie/adam-korecki.md, ../frakcje/kredo.md, ../artefakty/robert-zawadzki/pakiet-sasiedzki.md]
 ---
 
 # Robert Zawadzki
@@ -70,6 +70,9 @@ Wkład własny na mieszkanie w Nowych Sadach pochodził w części z pieniędzy,
 - Siostra – w rodzinnym biznesie
 - Starszy brat – skazany na osiemnaście miesięcy za sprawy podatkowe, wyszedł po roku
 - [Adam Korecki](../postacie/adam-korecki.md) – znajomość, którą warto utrzymywać i którą Robert traktuje czysto użytkowo; prywatnie go nie lubi
+
+## Artefakty
+- [Pakiet Sąsiedzki – podsumowanie zamówienia](../artefakty/robert-zawadzki/pakiet-sasiedzki.md) – kampania „głosów mieszkańców” przeciw zakazowi nocnej sprzedaży alkoholu w Kowalach Południe, zamówiona w Echo z konta rodzinnej spółki (2033-04)
 
 ## Występuje w
 - (jeszcze nigdzie)

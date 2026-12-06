@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: kanon
-powiazania: [../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../frakcje/krok-wstecz.md, ../frakcje/zgromadzenie-ciszy.md, ../swiat/czynnik-ludzki.md]
+powiazania: [../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../frakcje/krok-wstecz.md, ../frakcje/zgromadzenie-ciszy.md, ../swiat/czynnik-ludzki.md, ../artefakty/robert-zawadzki/pakiet-sasiedzki.md]
 rodzaj: korporacja
 legalnosc: legalna
 ---
@@ -20,6 +20,7 @@ Centrala i zespoły inżynierskie są poza Miastem. Lokalne biuro jest niewielki
 - Personalizowany *feed*, który podsuwa treści łatwe, emocjonalne i krótkie, bo te najlepiej utrzymują uwagę.
 - Konto weryfikowane tożsamością. Bez niego nie da się umówić wizyty w urzędzie, odebrać przesyłki ani zapisać dziecka do szkoły.
 - Kontakt z urzędami i firmami przez czat w aplikacji. Inne kanały formalnie istnieją, ale są wolne i niewygodne.
+- Konsultacje społeczne Miasta odbywają się na Lumenie: ogłoszenie, komentarze, głosowanie. Regulamin wymaga oznaczania treści „wspartych przez AI”, ale oznaczenie jest zapisane tylko w metadanych i użytkownik go nie widzi. Z tej luki korzystają firmy sprzedające „głosy społeczności”, np. Echo ([przykład](../artefakty/robert-zawadzki/pakiet-sasiedzki.md)).
 - Konsekwencje: blokada konta oznacza odcięcie od urzędów, części płatności i znajomych. Odwołanie rozpatruje najpierw automat, a człowiek widzi tylko to, co automat mu przekaże (zob. [czynnik ludzki](../swiat/czynnik-ludzki.md)).
 
 ## Stosunek do Systemu i innych frakcji
