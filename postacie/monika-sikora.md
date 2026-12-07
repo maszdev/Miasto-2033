@@ -1,7 +1,7 @@
 ---
 typ: postac
 status: szkic
-powiazania: [../miasto/kowale-poludnie.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/kredo.md]
+powiazania: [../miasto/kowale-poludnie.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../artefakty/monika-sikora/notatka.md]
 ---
 
 # Monika Sikora
@@ -44,12 +44,15 @@ Nie ma poczucia sensu. Właściwie nie ma wiary w nic: w przyszłość, w siebie
 ## Sekret
 Za pieniądze z urodzin od dziadków kupiła 1500 obserwujących. Prawdziwych ma 212 i wie dokładnie, którzy to. Kiedy ktoś chwali ją za „prawie dwa tysiące”, uśmiecha się i nic nie mówi.
 
-Ma też w telefonie notatkę, której nikomu nie pokazała. Pisze w niej czasem w nocy, pełnymi zdaniami, bez emotek. Jest w niej więcej zdań, niż napisała w całym ostatnim roku w szkole.
+Ma też w telefonie [notatkę „nic”](../artefakty/monika-sikora/notatka.md), której nikomu nie pokazała. Zaczęła ją w lutym 2033, po lekcji, na której korepetytorka powiedziała jej, że nie umie ułamków. Pisze w niej czasem w nocy, pełnymi zdaniami, bez emotek. Jest w niej więcej zdań, niż napisała w całym ostatnim roku w szkole.
 
 ## Relacje
 - Ojciec – sprzedawca w salonie samochodowym; zmęczony, żartuje z córki, że „siedzi w telefonie”, ale sam robi dokładnie to samo
 - Matka – księgowa; czyta codzienne raporty z Mentory i jest spokojna, bo raporty są dobre
 - Korepetytorka online – zna Monikę tylko z kamerki; jako jedyna mówi jej wprost, że nie umie ułamków
+
+## Artefakty
+- [Notatka „nic”](../artefakty/monika-sikora/notatka.md) – nocne wpisy w telefonie, luty–marzec 2033
 
 ## Występuje w
 - (jeszcze nigdzie)
