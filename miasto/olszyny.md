@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/kredo.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../miasto/kowale-polnoc.md, ../postacie/adam-korecki.md, ../postacie/adrianna-zawadzka.md, ../postacie/robert-zawadzki.md]
+powiazania: [../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/kredo.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../miasto/kowale-polnoc.md, ../postacie/adam-korecki.md, ../postacie/adrianna-zawadzka.md, ../postacie/robert-zawadzki.md, ../miasto/skarpa.md]
 ---
 
 # Olszyny
@@ -9,7 +9,7 @@ powiazania: [../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/kred
 > Dzielnica, którą prawie w całości zajmuje wielkie osiedle Nowe Sady: czyste, nowe, stylizowane na stare i zbudowane dla ludzi, którzy chcą żyć lepiej, niż mogą sobie na to pozwolić.
 
 ## Położenie i charakter
-Olszyny to dawna podmiejska wieś, nazwana od olszowych zagajników, po których nie został żaden ślad. Dziś dzielnicę zajmuje prawie w całości osiedle Nowe Sady. Jest tak duże, że działa jak miasto w mieście: ma własny „rynek”, szkoły, przychodnie, kawiarnie i deptak. Nazwa dzielnicy przetrwała na mapach i w urzędowych adresach, ale wszyscy mówią „mieszkam na Nowych Sadach”. Starej nazwy używają już głównie dawni mieszkańcy.
+Olszyny to dawna podmiejska wieś na północnym obrzeżu Miasta, w rogu między [Skarpą](../miasto/skarpa.md) a [Kowalami Północ](../miasto/kowale-polnoc.md), od których oddzielają ją tory (szkic), nazwana od olszowych zagajników, po których nie został żaden ślad. Dziś dzielnicę zajmuje prawie w całości osiedle Nowe Sady. Jest tak duże, że działa jak miasto w mieście: ma własny „rynek”, szkoły, przychodnie, kawiarnie i deptak. Nazwa dzielnicy przetrwała na mapach i w urzędowych adresach, ale wszyscy mówią „mieszkam na Nowych Sadach”. Starej nazwy używają już głównie dawni mieszkańcy. Dzielnica jest niewielka i ma mało połączeń z resztą Miasta. Dojeżdża się Aleją Wiśniową (nazwa od dewelopera) albo Aleją Wojska Polskiego, którą zbudowano, gdy rosły Nowe Sady. Oficjalnie miała odciążyć centrum, w praktyce pozwala dojechać do Olszyn i na Skarpę z obwodnicy z pominięciem Kowali. Do przystanku kolejowego Olszyny jest kilka minut pieszo. Mieszkańcy wyremontowali go na koszt osiedla, z kolumienkami, a deweloperzy reklamują „10 minut koleją do centrum”. (szkic)
 
 Nowe Sady są za duże, żeby je ogrodzić. Ulice, deptak i rynek są otwarte dla wszystkich. Osiedle składa się z wielu mniejszych zespołów budynków, budowanych etapami przez różnych deweloperów. Każdy zespół ma własną nazwę, własny dziedziniec i własną wspólnotę, a część z nich jest zamknięta.
 

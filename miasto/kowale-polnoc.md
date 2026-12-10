@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md]
+powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md, ../miasto/srodmiescie.md]
 ---
 
 # Kowale Północ
@@ -9,9 +9,9 @@ powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../mia
 > Stara robotnicza dzielnica poza centrum, w której kamienice, szopy na podwórkach i niskie bloki stoją obok siebie, a największy ruch jest na targowisku.
 
 ## Położenie i charakter
-Dzielnica leży poza centrum Miasta, na północ od [Kowali Południe](../miasto/kowale-poludnie.md). Ma robotniczy rodowód. Zabudowa jest niejednorodna. Starsza część to kamienice z podwórkami, na których stoją stare szopy, a trawniki są rozdeptane na skróty. Obok stoją niskie, czteropiętrowe bloki z dużymi odstępami między nimi, tak jak budowano w XX wieku.
+Dzielnica leży poza centrum Miasta, na północ od [Kowali Południe](../miasto/kowale-poludnie.md). Od zachodu sąsiaduje z [Olszynami](../miasto/olszyny.md) i osiedlem Nowe Sady, od których oddzielają ją tory, a od południowego zachodu ze [Śródmieściem](../miasto/srodmiescie.md). Najstarsza część dzielnicy, dawne przedmieście z najstarszymi kamienicami, wcina się klinem w Śródmieście aż do łuku torów i ulicy Granicznej. Pod torami prowadzi Tunel do przystanku kolejowego Kowale. Od strony klina naciskają inwestorzy, dla których to „prawie centrum”. Na północ od dzielnicy, za Aleją Wojska Polskiego, zaczynają się pola; od strony alei ciągną się ekrany akustyczne. Ulicą Reymonta, na granicy z Kowalami Południe, biegnie główny wjazd do centrum od obwodnicy. (szkic) Ma robotniczy rodowód. Zabudowa jest niejednorodna. Starsza część to kamienice z podwórkami, na których stoją stare szopy, a trawniki są rozdeptane na skróty. Obok stoją niskie, czteropiętrowe bloki z dużymi odstępami między nimi, tak jak budowano w XX wieku.
 
-Sercem dzielnicy jest duże targowisko. Z czasem postawiono przy nim hale. Targowisko wciąż wygrywa ceną ze sklepami w eleganckich galeriach handlowych.
+Sercem dzielnicy jest duże targowisko. Z czasem postawiono przy nim hale. Targowisko leży blisko Tunelu i przystanku Kowale, a od niego na południe biegnie ulica Kilińskiego, oś obu Kowali. (szkic) Targowisko wciąż wygrywa ceną ze sklepami w eleganckich galeriach handlowych.
 
 ## Jak System jest tu obecny
 - **Systemy zarządzania budynkami.** Nawet stare kamienice mają czujniki temperatury w mieszkaniach i w węzłach cieplnych, a zarządca widzi je w aplikacji jako zielone kropki na schemacie. Schematy obejmują tylko to, co ma czujniki. Starsze instalacje, zawory i przeróbki sprzed lat w nich nie istnieją. Zob. [Pół obrotu w lewo](../historie/epizody/pol-obrotu-w-lewo.md).

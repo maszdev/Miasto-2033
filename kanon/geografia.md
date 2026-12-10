@@ -10,26 +10,96 @@ Rejestr faktów przestrzennych: gdzie co leży i kto gdzie mieszka. Od wielkiej 
 Schematyczna mapa: [mapa.svg](mapa.svg). Kształty dzielnic i punkty postaci są umowne; wiążące jest tylko to, co zapisano w tym pliku.
 
 ## Kraj i okolice Miasta
-- Na wschód od Miasta biegnie z północy na południe autostrada. Nie zaczyna się w Mieście, tylko je mija. Na północ prowadzi do Stolicy. (szkic)
-- Wschodnia obwodnica Miasta to dwujezdniowa droga miejska. Z autostradą łączy ją krótki łącznik: przy obwodnicy duże rondo, przy autostradzie węzeł typu „trąbka”, ze ślimakiem. (szkic)
-- Tuż za Miastem, niedaleko węzła wschodniej obwodnicy z autostradą, stoi największy magazyn [Continuum](../frakcje/continuum.md). Wjeżdża się do niego z łącznika. W szczycie na rondzie przy obwodnicy stoją w korku ciężarówki. (szkic)
+- Stolica leży na południe od Miasta, morze na północ. (szkic)
+- Na wschód od Miasta biegnie z północy na południe autostrada. Nie zaczyna się w Mieście, tylko je mija. Na południe prowadzi do Stolicy, na północ nad morze. (szkic)
+- Przez Miasto przechodzi ze wschodu na zachód droga krajowa. Ze wschodu dochodzi do autostrady na Węźle Kowale Północ, dalej biegnie wschodnią obwodnicą, potem obwodnicą południową pod Radowicami, przez rzekę Mostem Wierzbickim i dalej na zachód. (szkic)
+- Dawniej droga krajowa szła przez środek Miasta: Alejami Kościuszki, przez dawną przeprawę w Śródmieściu i dalej na zachód drogą na nasypie. Ta droga jest dziś lokalna: prowadzi do wsi na wysoczyźnie, ruch na niej jest niewielki. (szkic)
+- Wschodnia obwodnica Miasta to dwujezdniowa droga miejska, dziś część drogi krajowej. Z autostradą łączy ją dodatkowo krótki łącznik: przy obwodnicy duże rondo, przy autostradzie węzeł typu „trąbka”, ze ślimakiem – Węzeł Kowale Południe. Łącznik prowadzi do Continuum i do Miasta. (szkic)
+- Tuż za Miastem, niedaleko Węzła Kowale Południe, stoi największy magazyn [Continuum](../frakcje/continuum.md). Wjeżdża się do niego z łącznika. W szczycie na rondzie przy obwodnicy stoją w korku ciężarówki, mieszkańcy i tranzyt. (szkic)
+- Obwodnica południowa biegnie pod Radowicami i wyznacza granicę ich wzrostu. Krzyżuje się z Radowicką (wiadukt, ekrany akustyczne od strony nowych osiedli), przechodzi wiaduktem nad główną linią kolejową przy przystanku Radowice Południe. Na zachodzie, za Mostem Wierzbickim i estakadą przez dolinę, kończy się Węzłem Wierzbica na wysoczyźnie. Na wschodzie płynnie przechodzi w obwodnicę wschodnią. (szkic)
+- Na wysoczyźnie po zachodniej stronie doliny leżą wsie i małe miejscowości, m.in. Wierzbica. Miasto „patrzy” na wschód: za rzeką są dla mieszkańców łąki, komary i droga na działkę albo do rodziny na wsi. (szkic)
+- Na północ od Miasta, za Kowalami Północ i Olszynami, zaczynają się pola. (szkic)
+
+## Rzeka
+Szczegółowy opis doliny: [Rzeka](../miasto/rzeka.md).
+- Rzeka nie ma nazwy; dla mieszkańców to po prostu „rzeka”. Płynie z południa na północ, do morza. (szkic)
+- Miasto leży prawie w całości na prawym brzegu, który jest wyższy. Rzeka zamyka Miasto od zachodu. (szkic)
+- Lewy brzeg to dolina kilka kilometrów szeroka: niżej położone łąki i pola, co kilka–kilkanaście lat zalewane. Za nią krawędź doliny i wysoczyzna. (szkic)
+- Na wysokości Skarpy rzeka robi zakole wybrzuszone na wschód, w Skarpę, a potem wraca na północ i opuszcza Miasto. Skarpa leży po zewnętrznej stronie zakola, Krzaki po wewnętrznej, naprzeciw. Wewnątrz zakola jest największe rozlewisko doliny. (szkic)
+- Wał przeciwpowodziowy biegnie prawym brzegiem pod Śródmieściem i Radowicami. Skarpa nie potrzebuje wału. Lewy brzeg przy powodzi przyjmuje wodę. (szkic)
+- Ujęcie wody dla Miasta (pole studni) leży na łąkach w rozlewisku, kilkaset metrów od zabudowy Krzaków. Woda płynie do Miasta rurociągiem pod rzeką, na stronę Skarpy. (szkic)
+
+## Mosty
+Z północy na południe. (szkic)
+- **Most do Krzaków** – jedyny most do Krzaków, ze Skarpy (ulica Przewoźna); dojazd na nasypie przez łachę. Codziennie zakorkowany.
+- **[Most Flisaków](../miasto/rzeka.md)** („Nowy Most”) – w Śródmieściu, na końcu Alei Kościuszki; dalej dawna droga krajowa na nasypie na zachód.
+- **Kładka Zimorodków** – pieszo-rowerowa, z Radowic, na wysokości stadionu, na łąki lewego brzegu.
+- **Most Wierzbicki** – na obwodnicy południowej, z estakadą przez dolinę.
+
+Przez rzekę nie prowadzi żaden most kolejowy.
+
+## Kolej
+- Główna linia biegnie z południa (od Stolicy) na północ (nad morze). Z południa wchodzi do Miasta wzdłuż granicy Radowic i Kowali Południe; przez pewien czas tory są tą granicą. (szkic)
+- Potem tory się rozdzielają. Główna linia skręca w Radowice, do Dworca Głównego (przelotowego), na północnym skraju dzielnicy, przy Śródmieściu. Linia towarowa biegnie na wschód, w głąb Kowali Południe, do Dworca Fabrycznego i stacji towarowej z bocznicami do hal, a dalej bocznicą do największego magazynu Continuum. (szkic)
+- Za Dworcem Głównym główna linia biegnie łukiem na północ, skrajem Śródmieścia, między nim a klinem Kowali Północ. Dalej biegnie między Olszynami a Kowalami Północ i wychodzi z Miasta w pola. (szkic)
+- Przystanki kolei podmiejskiej (z południa): Radowice Południe, Dworzec Główny, Kowale (przy granicy Śródmieścia i klina, blisko targowiska; pod torami Tunel), Olszyny (przy Nowych Sadach). Na linii towarowej: Dworzec Fabryczny i przystanek Continuum przy magazynie. (szkic)
 
 ## Układ Miasta
-- Kowale leżą we wschodniej części Miasta, od strony obwodnicy i magazynu Continuum. Olszyny leżą po przeciwnej stronie, na zachodnim obrzeżu. Dwa światy po dwóch stronach centrum.
-- [Kowale Północ](../miasto/kowale-polnoc.md) leżą poza centrum, na północ od [Kowali Południe](../miasto/kowale-poludnie.md). Razem tworzyły kiedyś jedną robotniczo-przemysłową całość.
-- [Olszyny](../miasto/olszyny.md) to dawna podmiejska wieś, dziś dzielnica na zachodnim obrzeżu Miasta, prawie w całości zajęta przez osiedle Nowe Sady.
-- Do ustalenia: położenie [Uniwersytetu](../instytucje/uniwersytet.md), [Uniwersytetu Przyrodniczego](../instytucje/uniwersytet-przyrodniczy.md), [Politechniki](../instytucje/politechnika.md) i urzędu miasta.
+- Zachodnią część Miasta, wzdłuż rzeki, tworzą z południa na północ: [Radowice](../miasto/radowice.md), [Śródmieście](../miasto/srodmiescie.md) i [Skarpa](../miasto/skarpa.md). (szkic)
+- Kowale leżą we wschodniej części Miasta, od strony obwodnicy i magazynu Continuum. Główna linia kolejowa oddziela je od Śródmieścia i Olszyn: Kowale są „za torami”. (szkic)
+- [Kowale Północ](../miasto/kowale-polnoc.md) leżą na północ od [Kowali Południe](../miasto/kowale-poludnie.md). Razem tworzyły kiedyś jedną robotniczo-przemysłową całość. Kowale Północ są zwarte; ich najstarsza część, klin dawnego przedmieścia, wcina się w Śródmieście aż do łuku torów. (szkic)
+- Kowale Południe są wyraźnie większe od Kowali Północ, ale słabiej zaludnione: hale, tory, place, centra dystrybucyjne. Sięgają na południe wzdłuż torów, ale nie tak daleko jak Radowice. (szkic)
+- [Olszyny](../miasto/olszyny.md) to dawna podmiejska wieś, dziś mała dzielnica na północnym obrzeżu Miasta, między Skarpą a Kowalami Północ (od Kowali oddzielona torami), prawie w całości zajęta przez osiedle Nowe Sady. Nie stykają się z rzeką. (szkic)
+- Radowice to największa dzielnica, ok. półtora raza większa od Kowali Południe. Są sklejone z Kowalami Południe i wystają za nie na południe. Od zachodu opierają się o rzekę, od północy o Śródmieście, więc rosną tylko na południe – aż do obwodnicy południowej. (szkic)
+- Śródmieście leży na północ od Radowic i styka się z rzeką. Od wschodu ogranicza je łuk torów. (szkic)
+- Skarpa leży na północ od Śródmieścia, po zewnętrznej stronie zakola rzeki. Od wschodu graniczy z Olszynami. (szkic)
+- [Krzaki](../miasto/krzaki.md) to jedyna dzielnica na lewym brzegu: kępa na wydmie wewnątrz zakola, naprzeciw Skarpy. (szkic)
+- Ratusz i główne urzędy są w Śródmieściu. (szkic)
+- Uczelnie: [Uniwersytet](../instytucje/uniwersytet.md) – gmach główny w Śródmieściu, część instytutów (m.in. Instytut Filozofii) w starych willach na Skarpie; [Politechnika](../instytucje/politechnika.md) – w dawnych halach w Kowalach Południe; [Uniwersytet Przyrodniczy](../instytucje/uniwersytet-przyrodniczy.md) – pola doświadczalne na łąkach lewego brzegu, ogrody doświadczalne w Radowicach. (szkic)
+- Do ustalenia: siedziba Uniwersytetu Przyrodniczego; czy Wydział Kontaktu z Mieszkańcami, w którym pracuje Ida, mieści się w ratuszu.
+
+## Główne ulice
+(szkic)
+- **Stara oś wschód–zachód** (dawna droga krajowa): od ronda przy Węźle Kowale Południe ulicą Reymonta, granicą obu Kowali, wiaduktem nad torami, potem Alejami Kościuszki przez Śródmieście na Most Flisaków.
+- **Graniczna** – wzdłuż torów po stronie Śródmieścia, na granicy z klinem Kowali Północ. Pod torami Tunel z przystanku Kowale do targowiska.
+- **Oś północ–południe**: Słowackiego (Skarpa), Mickiewicza (Śródmieście, obok ratusza), Radowicka (Radowice, do obwodnicy południowej).
+- **Kilińskiego** – oś Kowali: od targowiska przez Kowale Południe, obok Politechniki i Dworca Fabrycznego, do centrów Continuum.
+- **Przewoźna** – przez Skarpę do mostu do Krzaków.
+- **Aleja Wojska Polskiego** – północnym skrajem Miasta, od skrzyżowania obwodnicy z drogą krajową, między Kowalami Północ a polami, do Olszyn i Słowackiego.
+- **Aleja Wiśniowa** – w Olszynach, dojazd do Nowych Sadów.
+- **Aleja Solidarności** – szeroka aleja przez Radowice, z pasem zieleni.
+- **Bulwar Flisaków** – na wale w Śródmieściu.
+
+Wjazdy z obwodnicy do centrum: główny – z ronda przy Węźle Kowale Południe Reymonta i Alejami Kościuszki; północny – Aleją Wojska Polskiego do Olszyn i na Skarpę; południowy – z obwodnicy południowej Radowicką. (szkic)
 
 ## Dzielnice w szczegółach
 ### Kowale Północ
-- Serce dzielnicy: duże targowisko z halami.
-- Zabudowa: kamienice z podwórkami i niskie, czteropiętrowe bloki.
+- Serce dzielnicy: duże targowisko z halami, blisko przystanku Kowale i Tunelu.
+- Zabudowa: kamienice z podwórkami i niskie, czteropiętrowe bloki. Najstarsze kamienice w klinie przy Śródmieściu. (szkic)
 
 ### Kowale Południe
-- Dawne hale i tereny poprzemysłowe; centra dystrybucyjne [Continuum](../frakcje/continuum.md), lofty.
+- Dawne hale i tereny poprzemysłowe; centra dystrybucyjne [Continuum](../frakcje/continuum.md), lofty, nowe osiedla, Politechnika.
+- Dworzec Fabryczny ze stacją towarową i bocznicami. (szkic)
 
 ### Olszyny
-- Nowe Sady: rynek, deptak, wiele zespołów budynków różnych deweloperów, część zamknięta.
+- Nowe Sady: rynek, deptak, wiele zespołów budynków różnych deweloperów, część zamknięta. Przystanek Olszyny.
+
+### [Radowice](../miasto/radowice.md) (szkic)
+- Największa dzielnica Miasta: duże osiedla, stadion miejski, zoo, Dworzec Główny, ogrody doświadczalne Uniwersytetu Przyrodniczego, Kładka Zimorodków.
+
+### [Śródmieście](../miasto/srodmiescie.md) (szkic)
+- Zabytkowe budynki i kamienice, ratusz, główne urzędy, Uniwersytet, centrum biznesowe. Najwyższe ceny mieszkań za metr kwadratowy.
+
+### [Skarpa](../miasto/skarpa.md) (szkic)
+- Dzielnica z tradycjami: stare, ale eleganckie bloki, osiedla willowe, dużo zieleni, instytuty Uniwersytetu.
+- Elegancja i sznyt, ale stare budownictwo trudno przebudować ze względu na ochronę zabytków i ryzyko osuwisk na krawędzi nad rzeką.
+
+### [Krzaki](../miasto/krzaki.md) (szkic)
+- Kępa na wydmie, kilka metrów nad doliną; z trzech stron rozlewisko, od strony rzeki łacha z dziką plażą.
+- Trzy wyjazdy: most do Krzaków (jedyny oficjalny i jedyny przy powodzi), droga techniczna wodociągów na zachód (ze szlabanem), drogi polne (latem).
+- Teren niepewny (piasek wydmy, wysokie wody gruntowe) i strefa ochronna ujęcia wody: trudno o duże nowe osiedla.
+- Domy wielorodzinne różnej wielkości, trochę bloków, stare wille i pensjonaty. Duma dzielnicy: dzika plaża.
+- System jest tu słabiej obecny – z wyjątkiem ujęcia wody.
 
 ## Kto gdzie mieszka
 | Postać | Dzielnica | Szczegóły |
@@ -47,7 +117,7 @@ Schematyczna mapa: [mapa.svg](mapa.svg). Kształty dzielnic i punkty postaci są
 | Postać | Miejsce pracy | Położenie |
 |--------|---------------|-----------|
 | [Ida Jarosz](../postacie/ida-jarosz.md) | Wydział Kontaktu z Mieszkańcami | do ustalenia |
-| [Adam Korecki](../postacie/adam-korecki.md) | [Uniwersytet](../instytucje/uniwersytet.md) | do ustalenia |
+| [Adam Korecki](../postacie/adam-korecki.md) | [Uniwersytet](../instytucje/uniwersytet.md) | Śródmieście (gmach główny) albo instytut na Skarpie – do ustalenia |
 | [Adrianna Zawadzka](../postacie/adrianna-zawadzka.md) | [Continuum](../frakcje/continuum.md) | do ustalenia |
 | [Robert Zawadzki](../postacie/robert-zawadzki.md) | sklepy z alkoholem | Kowale Południe; dwie Żabki – do ustalenia |
 | [Klaudia Mróz](../postacie/klaudia-mroz.md) | centrum wsparcia zdalnego [Servo](../frakcje/servo.md) | Kowale Południe, dawna hala (szkic) |

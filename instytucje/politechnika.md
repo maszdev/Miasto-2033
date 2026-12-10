@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../instytucje/uniwersytet.md, ../instytucje/uniwersytet-przyrodniczy.md, ../frakcje/continuum.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../swiat/czynnik-ludzki.md]
+powiazania: [../instytucje/uniwersytet.md, ../instytucje/uniwersytet-przyrodniczy.md, ../frakcje/continuum.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../swiat/czynnik-ludzki.md, ../miasto/kowale-poludnie.md]
 rodzaj: uczelnia
 wlasnosc: publiczna
 ---
@@ -48,7 +48,7 @@ Umiejętność sprawnego używania AI jest na plus, tak jak Excel w XX wieku. Cz
 Paradoks polega na tym, że biznes, który chwali twarde umiejętności absolwentów, sam przyspiesza deskilling wszystkich pozostałych. Potrzebuje garstki ludzi, którzy rozumieją system, oraz wielu takich, którzy rozumieć go nie muszą.
 
 ## Gdzie się znajduje
-(do ustalenia)
+W przebudowanych dawnych halach w [Kowalach Południe](../miasto/kowale-poludnie.md), przy ulicy Kilińskiego, niedaleko Dworca Fabrycznego i centrów [Continuum](../frakcje/continuum.md). (szkic)
 
 ## Znane postacie
 - (jeszcze nikt)

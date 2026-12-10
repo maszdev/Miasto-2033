@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md]
+powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md, ../miasto/srodmiescie.md, ../miasto/skarpa.md]
 rodzaj: uczelnia
 wlasnosc: publiczna
 ---
@@ -48,7 +48,7 @@ Uniwersytet jest polem walki idei i różnych stronnictw:
 Granice między tymi stronnictwami nie są ostre. Ten sam profesor może prowadzić projekt z Lumenem i jednocześnie wymagać od studentów pisania wypracowań ręcznie.
 
 ## Gdzie się znajduje
-(do ustalenia)
+Gmach główny i większość wydziałów są w [Śródmieściu](../miasto/srodmiescie.md). Część instytutów, m.in. Instytut Filozofii, mieści się w starych willach na [Skarpie](../miasto/skarpa.md). (szkic)
 
 ## Znane postacie
 - [Adam Korecki](../postacie/adam-korecki.md) – profesor matematyki, pełnomocnik wydziału do spraw współpracy z biznesem
