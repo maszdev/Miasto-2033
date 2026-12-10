@@ -48,7 +48,7 @@ Umiejętność sprawnego używania AI jest na plus, tak jak Excel w XX wieku. Cz
 Paradoks polega na tym, że biznes, który chwali twarde umiejętności absolwentów, sam przyspiesza deskilling wszystkich pozostałych. Potrzebuje garstki ludzi, którzy rozumieją system, oraz wielu takich, którzy rozumieć go nie muszą.
 
 ## Gdzie się znajduje
-W przebudowanych dawnych halach w [Kowalach Południe](../miasto/kowale-poludnie.md), przy ulicy Kilińskiego, niedaleko Dworca Fabrycznego i centrów [Continuum](../frakcje/continuum.md). (szkic)
+W przebudowanych dawnych halach w [Kowalach Południe](../miasto/kowale-poludnie.md), przy ulicy Kilińskiego, niedaleko Dworca Fabrycznego i centrów [Continuum](../frakcje/continuum.md).
 
 ## Znane postacie
 - (jeszcze nikt)

@@ -1,6 +1,6 @@
 ---
 typ: miejsce
-status: szkic
+status: kanon
 powiazania: [../miasto/rzeka.md, ../miasto/skarpa.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/lumen.md]
 ---
 
@@ -32,20 +32,20 @@ Rowerem latem można dojechać do Krzaków trasą po lewym brzegu, od Kładki Zi
 
 ## Jak System jest tu obecny
 System jest tu słabiej obecny niż w reszcie Miasta. Nie dlatego, że Krzaków nie zauważył, tylko dlatego, że uznał je za mało ważne. Z jednym wyjątkiem. Jedni to sobie chwalą, inni wręcz przeciwnie.
-- **Ujęcie wody.** Całe Miasto pije wodę z pola studni na łąkach obok Krzaków. Ujęcie jest ogrodzone, ma kamery, czujniki i patrole. Pięćset metrów dalej, na osiedlu, jest kilka kamer przy szkole i przy moście, a na dzikiej plaży prawie nic. Kamery patrzą na płot, a nie na ulice. (szkic)
-- **Dostawy przez most.** Roboty [Servo](../frakcje/servo.md) stoją w tym samym korku co samochody. Dostawa do Krzaków trwa dłużej i kosztuje więcej. Część firm w ogóle tu nie dowozi. (szkic)
-- **„Optymalizacja”.** [Civitas](../frakcje/civitas-systems.md) planuje usługi według danych, a z Krzaków danych jest mniej. Autobus jeździ rzadziej, a latarnie gasną wcześniej. Mieszkańcy, którzy narzekają, słyszą, że to „optymalizacja na podstawie danych”. Wiedzą, że całe Miasto pije ich wodę. (szkic)
+- **Ujęcie wody.** Całe Miasto pije wodę z pola studni na łąkach obok Krzaków. Ujęcie jest ogrodzone, ma kamery, czujniki i patrole. Pięćset metrów dalej, na osiedlu, jest kilka kamer przy szkole i przy moście, a na dzikiej plaży prawie nic. Kamery patrzą na płot, a nie na ulice.
+- **Dostawy przez most.** Roboty [Servo](../frakcje/servo.md) stoją w tym samym korku co samochody. Dostawa do Krzaków trwa dłużej i kosztuje więcej. Część firm w ogóle tu nie dowozi.
+- **„Optymalizacja”.** [Civitas](../frakcje/civitas-systems.md) planuje usługi według danych, a z Krzaków danych jest mniej. Autobus jeździ rzadziej, a latarnie gasną wcześniej. Mieszkańcy, którzy narzekają, słyszą, że to „optymalizacja na podstawie danych”. Wiedzą, że całe Miasto pije ich wodę.
 
 ## Kto tu żyje / bywa
 - Większość to zwykli ludzie, którzy mieszkają tu od zawsze albo przenieśli się dla spokoju. Wolniejsze dostawy i rzadszy autobus to dla jednych cena za ciszę, dla drugich zwykły koszt.
 - Codzienność: szkoła podstawowa, przychodnia, apteka, kilka małych sklepów, przystań, knajpy przy plaży. Liceum i większość urzędów są za mostem. Nastolatki z Krzaków codziennie stoją w korku albo przejeżdżają przez most rowerem, wąskim chodnikiem obok stojących samochodów.
 - Tu wciąż trochę więcej rzeczy robi się samemu. Nie z ideologii, tylko dlatego, że roboty stoją na moście. Kupuje się na zapas, pożycza od sąsiadów, naprawia na miejscu.
-- Hipsterskie community: ludzie, którzy chcą żyć „trochę obok” – warsztaty rowerowe i stolarskie, kawiarnia bez Wi-Fi, ogród społeczny, kooperatywa spożywcza. Przyciąga ich to, na co narzekają starzy mieszkańcy. Dla jednych pożyczanie od sąsiada to konieczność, dla drugich styl życia, o którym piszą na [Lumenie](../frakcje/lumen.md). (szkic)
-- Latem całe Miasto, które przyjeżdża na dziką plażę. Coraz częściej także influencerzy kręcący „autentyczne” filmiki o życiu off-grid. (szkic)
+- Hipsterskie community: ludzie, którzy chcą żyć „trochę obok” – warsztaty rowerowe i stolarskie, kawiarnia bez Wi-Fi, ogród społeczny, kooperatywa spożywcza. Przyciąga ich to, na co narzekają starzy mieszkańcy. Dla jednych pożyczanie od sąsiada to konieczność, dla drugich styl życia, o którym piszą na [Lumenie](../frakcje/lumen.md).
+- Latem całe Miasto, które przyjeżdża na dziką plażę. Coraz częściej także influencerzy kręcący „autentyczne” filmiki o życiu off-grid.
 
 ## Szczeliny
-- **Dzika plaża.** Miejsce, w którym kontrola słabnie najbardziej. Dla jednych to po prostu plaża. Dla innych to jedno z niewielu miejsc w Mieście, gdzie można porozmawiać bez poczucia, że ktoś słucha. (szkic)
-- **Letni skrót przez pola.** Droga, której nie ma w aplikacji. Mały triumf ludzkiej wiedzy nad mapą. (szkic)
+- **Dzika plaża.** Miejsce, w którym kontrola słabnie najbardziej. Dla jednych to po prostu plaża. Dla innych to jedno z niewielu miejsc w Mieście, gdzie można porozmawiać bez poczucia, że ktoś słucha.
+- **Letni skrót przez pola.** Droga, której nie ma w aplikacji. Mały triumf ludzkiej wiedzy nad mapą.
 
 ## Postacie i historie
 - (jeszcze nikt)

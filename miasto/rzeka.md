@@ -1,6 +1,6 @@
 ---
 typ: miejsce
-status: szkic
+status: kanon
 powiazania: [../miasto/krzaki.md, ../miasto/skarpa.md, ../miasto/srodmiescie.md, ../miasto/radowice.md, ../instytucje/uniwersytet-przyrodniczy.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/lumen.md]
 ---
 

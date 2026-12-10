@@ -1,6 +1,6 @@
 ---
 typ: miejsce
-status: szkic
+status: kanon
 powiazania: [../miasto/rzeka.md, ../miasto/srodmiescie.md, ../miasto/olszyny.md, ../miasto/krzaki.md, ../frakcje/civitas-systems.md, ../instytucje/uniwersytet.md]
 ---
 
@@ -18,9 +18,9 @@ Ma też drugą stronę: stare budownictwo trudno przebudować. Większość dzie
 Przez dzielnicę biegnie ulica Słowackiego, główna oś z północy, od Alei Wojska Polskiego w stronę Śródmieścia. Ulica Przewoźna prowadzi do mostu do Krzaków. Nazwa pochodzi od dawnego przewozu przez rzekę, z czasów, gdy nie było mostów. Pod Skarpą przechodzi rurociąg z ujęcia wody w Krzakach, w przewiercie pod rzeką.
 
 ## Jak System jest tu obecny
-- **Ochrona zabytków jako hamulec.** Każdą kamerę, czujnik czy skrzynkę na elewacji musi zatwierdzić konserwator. Dlatego System jest tu obecny dyskretnie: w latarniach, w słupkach, w telefonach mieszkańców. (szkic)
-- **Most do Krzaków.** Rano i po południu na Przewoźnej stoi korek. Ulica jest wąska, ma wille po obu stronach i nie da się jej poszerzyć. [Civitas](../frakcje/civitas-systems.md) steruje światłami tak, żeby korek nie blokował reszty Skarpy, więc stoją głównie ci, którzy jadą do Krzaków albo z nich wracają. (szkic)
-- **Czujniki osuwisk.** Krawędź nad rzeką jest stale monitorowana. Mieszkańcy domów przy krawędzi dostają raporty o „stabilności skarpy” w aplikacji. Nikt nie wie, co właściwie znaczą te liczby. (szkic)
+- **Ochrona zabytków jako hamulec.** Każdą kamerę, czujnik czy skrzynkę na elewacji musi zatwierdzić konserwator. Dlatego System jest tu obecny dyskretnie: w latarniach, w słupkach, w telefonach mieszkańców.
+- **Most do Krzaków.** Rano i po południu na Przewoźnej stoi korek. Ulica jest wąska, ma wille po obu stronach i nie da się jej poszerzyć. [Civitas](../frakcje/civitas-systems.md) steruje światłami tak, żeby korek nie blokował reszty Skarpy, więc stoją głównie ci, którzy jadą do Krzaków albo z nich wracają.
+- **Czujniki osuwisk.** Krawędź nad rzeką jest stale monitorowana. Mieszkańcy domów przy krawędzi dostają raporty o „stabilności skarpy” w aplikacji. Nikt nie wie, co właściwie znaczą te liczby.
 
 ## Kto tu żyje / bywa
 - Stare rodziny, mieszkające tu od pokoleń. Obok nich nowi, którzy kupują tu nie mieszkanie, tylko adres.

@@ -48,7 +48,7 @@ Uniwersytet jest polem walki idei i różnych stronnictw:
 Granice między tymi stronnictwami nie są ostre. Ten sam profesor może prowadzić projekt z Lumenem i jednocześnie wymagać od studentów pisania wypracowań ręcznie.
 
 ## Gdzie się znajduje
-Gmach główny i większość wydziałów są w [Śródmieściu](../miasto/srodmiescie.md). Część instytutów, m.in. Instytut Filozofii, mieści się w starych willach na [Skarpie](../miasto/skarpa.md). (szkic)
+Gmach główny i większość wydziałów są w [Śródmieściu](../miasto/srodmiescie.md). Część instytutów, m.in. Instytut Filozofii, mieści się w starych willach na [Skarpie](../miasto/skarpa.md).
 
 ## Znane postacie
 - [Adam Korecki](../postacie/adam-korecki.md) – profesor matematyki, pełnomocnik wydziału do spraw współpracy z biznesem

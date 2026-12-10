@@ -43,7 +43,7 @@ Na uczelni jest wielu ludzi świadomych zagrożeń i po prostu kochających przy
 Paradoks jest wpisany w samą uczelnię. Kierunki uczące niezależności od przemysłu działają w budynkach wyremontowanych przez przemysł i za pieniądze od przemysłu. Jedni widzą w tym zdrową równowagę. Inni widzą w tym coś, co System robi zawsze: zarabia także na buncie przeciw sobie.
 
 ## Gdzie się znajduje
-Pola doświadczalne leżą na łąkach lewego brzegu [rzeki](../miasto/rzeka.md), w dolinie, co kilka lat zalewanej. Studenci dojeżdżają na nie rowerem przez Kładkę Zimorodków. Ogrody doświadczalne są w [Radowicach](../miasto/radowice.md). Siedziba uczelni – do ustalenia. (szkic)
+Pola doświadczalne leżą na łąkach lewego brzegu [rzeki](../miasto/rzeka.md), w dolinie, co kilka lat zalewanej. Studenci dojeżdżają na nie rowerem przez Kładkę Zimorodków. Ogrody doświadczalne są w [Radowicach](../miasto/radowice.md). Siedziba uczelni – do ustalenia.
 
 ## Znane postacie
 - (jeszcze nikt)
