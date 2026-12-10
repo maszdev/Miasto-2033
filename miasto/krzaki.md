@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../miasto/rzeka.md, ../miasto/skarpa.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/kredo.md, ../frakcje/lumen.md]
+powiazania: [../miasto/rzeka.md, ../miasto/skarpa.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/lumen.md]
 ---
 
 # Krzaki
@@ -22,17 +22,17 @@ Zabudowa jest różnorodna: domy wielorodzinne różnej wielkości, trochę nisk
 Dumą dzielnicy jest dzika plaża na łasze. Postawiono na naturalność. Kilka udogodnień jest, ale nikt nie zrobił z plaży kąpieliska z aplikacją. W suche lata plaża z roku na rok się powiększa.
 
 ### Wyjazdy
-Krzaki mają trzy wyjazdy o różnym statusie:
+Krzaki mają dwa wyjazdy:
 - **Most do Krzaków** na Skarpę – jedyny oficjalny i jedyny czynny przy każdej wodzie, bo dojazd biegnie wysokim nasypem przez łachę. Codziennie zakorkowany. Przez most biegną też wodociąg, prąd i kanalizacja dla dzielnicy, więc każda awaria trwa dłużej: serwis stoi w tym samym korku.
-- **Droga techniczna wodociągów** – od ujęcia wody na zachód, na niskim nasypie, aż na wysoczyznę. Najszybsza droga z Krzaków, ale formalnie zamknięta: szlaban, tabliczka „Wjazd tylko dla pojazdów służbowych” i kamera.
 - **Drogi polne** – latem i przy suszy przejezdne, wiosną nie. Miejscowi znają skrót przez pola do drogi zachodniej, którym omijają korek na moście. Aplikacja nawigacyjna go nie pokazuje.
+
+Z wysoczyzny do ujęcia wody prowadzi porządna droga techniczna wodociągów, przejezdna także przy zwykłej wysokiej wodzie. Kończy się jednak przy bramie ujęcia, a do Krzaków od tej strony przejazdu nie ma. Studnie mają lepszy dojazd niż mieszkańcy.
 
 Rowerem latem można dojechać do Krzaków trasą po lewym brzegu, od Kładki Zimorodków w Radowicach.
 
 ## Jak System jest tu obecny
 System jest tu słabiej obecny niż w reszcie Miasta. Nie dlatego, że Krzaków nie zauważył, tylko dlatego, że uznał je za mało ważne. Z jednym wyjątkiem. Jedni to sobie chwalą, inni wręcz przeciwnie.
 - **Ujęcie wody.** Całe Miasto pije wodę z pola studni na łąkach obok Krzaków. Ujęcie jest ogrodzone, ma kamery, czujniki i patrole. Pięćset metrów dalej, na osiedlu, jest kilka kamer przy szkole i przy moście, a na dzikiej plaży prawie nic. Kamery patrzą na płot, a nie na ulice. (szkic)
-- **Szlaban na drodze technicznej.** Kamera czyta tablice. Za przejazd przychodzi mandat i punkty w [Kredo](../frakcje/kredo.md). Szlaban czasem stoi otwarty, a po Krzakach krąży plotka, kiedy i dlaczego. (szkic)
 - **Dostawy przez most.** Roboty [Servo](../frakcje/servo.md) stoją w tym samym korku co samochody. Dostawa do Krzaków trwa dłużej i kosztuje więcej. Część firm w ogóle tu nie dowozi. (szkic)
 - **„Optymalizacja”.** [Civitas](../frakcje/civitas-systems.md) planuje usługi według danych, a z Krzaków danych jest mniej. Autobus jeździ rzadziej, a latarnie gasną wcześniej. Mieszkańcy, którzy narzekają, słyszą, że to „optymalizacja na podstawie danych”. Wiedzą, że całe Miasto pije ich wodę. (szkic)
 

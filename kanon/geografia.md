@@ -13,6 +13,7 @@ Schematyczna mapa: [mapa.svg](mapa.svg). Kształty dzielnic i punkty postaci są
 - Stolica leży na południe od Miasta, morze na północ. (szkic)
 - Na wschód od Miasta biegnie z północy na południe autostrada. Nie zaczyna się w Mieście, tylko je mija. Na południe prowadzi do Stolicy, na północ nad morze. (szkic)
 - Przez Miasto przechodzi ze wschodu na zachód droga krajowa. Ze wschodu dochodzi do autostrady na Węźle Kowale Północ, dalej biegnie wschodnią obwodnicą, potem obwodnicą południową pod Radowicami, przez rzekę Mostem Wierzbickim i dalej na zachód. (szkic)
+- Droga krajowa ze wschodu za Węzłem Kowale Północ biegnie dalej prosto na zachód. Przed Miastem jest rozjazd: główny strumień i numer drogi skręcają łukiem na południe, w obwodnicę wschodnią, a na wprost zjazd przechodzi w Aleję Wojska Polskiego. Na granicy Miasta stoi rondo („rondo przy Wojska Polskiego”). Na znaku przed rozjazdem obwodnica ma numer drogi i napis „Stolica”, na wprost jest „Centrum”. (szkic)
 - Dawniej droga krajowa szła przez środek Miasta: Alejami Kościuszki, przez dawną przeprawę w Śródmieściu i dalej na zachód drogą na nasypie. Ta droga jest dziś lokalna: prowadzi do wsi na wysoczyźnie, ruch na niej jest niewielki. (szkic)
 - Wschodnia obwodnica Miasta to dwujezdniowa droga miejska, dziś część drogi krajowej. Z autostradą łączy ją dodatkowo krótki łącznik: przy obwodnicy duże rondo, przy autostradzie węzeł typu „trąbka”, ze ślimakiem – Węzeł Kowale Południe. Łącznik prowadzi do Continuum i do Miasta. (szkic)
 - Tuż za Miastem, niedaleko Węzła Kowale Południe, stoi największy magazyn [Continuum](../frakcje/continuum.md). Wjeżdża się do niego z łącznika. W szczycie na rondzie przy obwodnicy stoją w korku ciężarówki, mieszkańcy i tranzyt. (szkic)
@@ -65,12 +66,12 @@ Przez rzekę nie prowadzi żaden most kolejowy.
 - **Oś północ–południe**: Słowackiego (Skarpa), Mickiewicza (Śródmieście, obok ratusza), Radowicka (Radowice, do obwodnicy południowej).
 - **Kilińskiego** – oś Kowali: od targowiska przez Kowale Południe, obok Politechniki i Dworca Fabrycznego, do centrów Continuum.
 - **Przewoźna** – przez Skarpę do mostu do Krzaków.
-- **Aleja Wojska Polskiego** – północnym skrajem Miasta, od skrzyżowania obwodnicy z drogą krajową, między Kowalami Północ a polami, do Olszyn i Słowackiego.
+- **Aleja Wojska Polskiego** – na wprost drogi krajowej, od ronda na granicy Miasta, północnym skrajem Miasta, między Kowalami Północ a polami, do Olszyn i Słowackiego. Zbudowana, gdy rosły Nowe Sady, jako „odciążenie centrum”. Dla jadących ze wschodu jest naturalnym przedłużeniem drogi krajowej, więc ruchu jest na niej więcej, niż zakładał projekt. Gdy obwodnica stoi w korku, nawigacje kierują tranzyt na wprost, jako trasę alternatywną. Ciężarówki mają zakaz wjazdu, pilnowany kamerami Civitas; osobowe jeżdżą dalej.
 - **Aleja Wiśniowa** – w Olszynach, dojazd do Nowych Sadów.
 - **Aleja Solidarności** – szeroka aleja przez Radowice, z pasem zieleni.
 - **Bulwar Flisaków** – na wale w Śródmieściu.
 
-Wjazdy z obwodnicy do centrum: główny – z ronda przy Węźle Kowale Południe Reymonta i Alejami Kościuszki; północny – Aleją Wojska Polskiego do Olszyn i na Skarpę; południowy – z obwodnicy południowej Radowicką. (szkic)
+Wjazdy z obwodnicy do centrum: główny – z ronda przy Węźle Kowale Południe Reymonta i Alejami Kościuszki; północny – z rozjazdu drogi krajowej na wprost Aleją Wojska Polskiego do Olszyn i na Skarpę; południowy – z obwodnicy południowej Radowicką. (szkic)
 
 ## Dzielnice w szczegółach
 ### Kowale Północ
@@ -96,7 +97,7 @@ Wjazdy z obwodnicy do centrum: główny – z ronda przy Węźle Kowale Południ
 
 ### [Krzaki](../miasto/krzaki.md) (szkic)
 - Kępa na wydmie, kilka metrów nad doliną; z trzech stron rozlewisko, od strony rzeki łacha z dziką plażą.
-- Trzy wyjazdy: most do Krzaków (jedyny oficjalny i jedyny przy powodzi), droga techniczna wodociągów na zachód (ze szlabanem), drogi polne (latem).
+- Dwa wyjazdy: most do Krzaków (jedyny przy powodzi) i drogi polne (latem). Droga techniczna wodociągów prowadzi z wysoczyzny tylko do ujęcia wody; od strony Krzaków przejazdu nie ma.
 - Teren niepewny (piasek wydmy, wysokie wody gruntowe) i strefa ochronna ujęcia wody: trudno o duże nowe osiedla.
 - Domy wielorodzinne różnej wielkości, trochę bloków, stare wille i pensjonaty. Duma dzielnicy: dzika plaża.
 - System jest tu słabiej obecny – z wyjątkiem ujęcia wody.

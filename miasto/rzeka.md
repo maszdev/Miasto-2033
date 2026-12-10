@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../miasto/krzaki.md, ../miasto/skarpa.md, ../miasto/srodmiescie.md, ../miasto/radowice.md, ../instytucje/uniwersytet-przyrodniczy.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/lumen.md, ../frakcje/kredo.md]
+powiazania: [../miasto/krzaki.md, ../miasto/skarpa.md, ../miasto/srodmiescie.md, ../miasto/radowice.md, ../instytucje/uniwersytet-przyrodniczy.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/lumen.md]
 ---
 
 # Rzeka
@@ -54,11 +54,10 @@ W piaszczystych osadach doliny są świetne warunki do studni, które czerpią w
 
 Ujęcie było jednym z powodów, dla których Miasto włączyło Krzaki w swoje granice. Wokół studni obowiązuje strefa ochronna, która ogranicza zabudowę.
 
-Do ujęcia prowadzi droga techniczna wodociągów: od pola studni na zachód, przez rozlewisko i łąki, na niskim nasypie, aż na wysoczyznę do drogi lokalnej w stronę Wierzbicy. Nasyp jest wyżej niż zwykłe wezbrania, ale niżej niż wielka powódź.
+Do ujęcia prowadzi droga techniczna wodociągów: od pola studni na zachód, przez rozlewisko i łąki, na niskim nasypie, aż na wysoczyznę do drogi lokalnej w stronę Wierzbicy. Nasyp jest wyżej niż zwykłe wezbrania, ale niżej niż wielka powódź. Droga kończy się przy bramie ujęcia. Od strony Krzaków przejazdu nie ma, bo drogę od dzielnicy odgradza płot ujęcia. Ujęcie ma więc własną drogę na wysoczyznę, a dzielnica obok – nie.
 
 ## Jak System jest tu obecny
 - **Ujęcie wody pod pełnym nadzorem.** Ogrodzenie, kamery, czujniki i patrole, wszystko skierowane na studnie i rurociąg. Kamery patrzą na płot, a nie na ulice Krzaków.
-- **Szlaban na drodze technicznej.** Na początku drogi stoi szlaban, tabliczka „Droga techniczna. Wjazd tylko dla pojazdów służbowych” i kamera, która czyta tablice rejestracyjne. Za przejazd przychodzi mandat i punkty w [Kredo](../frakcje/kredo.md).
 - **Czujniki w Moście Flisaków.** Konstrukcja stale mierzy drgania, obciążenie i temperaturę. Most „wie”, ile osób, rowerów i robotów przez niego przechodzi. Dane trafiają do Civitas.
 - **Wodowskazy i prognozy.** Poziom wody, ostrzeżenia powodziowe i zamknięcia dróg przychodzą do mieszkańców jako powiadomienia na Lumenie. Gdy drogę zachodnią zamyka powódź, aplikacja Civitas wyświetla „objazd niedostępny”, bo objazdu nie ma.
 - **„Błękitno-zielona infrastruktura”.** Miasto chwali się projektami, które „oddają rzece miejsce”: odsuwaniem wałów i polderami, które przy wezbraniu celowo się napełnia. Na Lumenie zbiera za nie nagrody. Rolnicy, którzy tracą przez to pola, mówią o tym inaczej.
@@ -79,7 +78,6 @@ Przy wysokiej wodzie ludzie przychodzą na Most Flisaków patrzeć na rzekę i n
 ## Szczeliny
 - **Drogi polne.** Mokre wiosną, przejezdne latem. Mieszkańcy Krzaków znają letni skrót przez pola do drogi zachodniej, którym omijają korek na moście. Aplikacja nawigacyjna go nie pokazuje, bo oficjalnie to droga polna, nieprzejezdna.
 - **Łęgi.** Gęste zarośla wierzb i topoli między rzeką a łąkami, bez kamer i bez zasięgu w niektórych miejscach. Wędkarze, spacerowicze, ktoś, kto nie chce być widziany.
-- **Otwarty szlaban.** Szlaban na drodze technicznej czasem stoi otwarty, przy remoncie albo awarii. Wiadomość rozchodzi się szybko i zanim ktoś go zamknie, na drodze technicznej stoi kolejka samochodów z Krzaków.
 
 ## Postacie i historie
 - (jeszcze nikt)
