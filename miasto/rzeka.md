@@ -47,7 +47,7 @@ Projekt nowego mostu zakładał chodniki po obu stronach. Przy cięciu kosztów 
 
 Most szybko stał się symbolem Miasta: jest w kampaniach promocyjnych i na każdym widoku Miasta na Lumenie. Na pocztówkach wyparł ratusz.
 
-Za mostem biegnie na zachód dawna droga krajowa, na nasypie przez dolinę, do wsi na wysoczyźnie. Ruch jest na niej niewielki. Przy dużej powodzi woda podchodzi pod nasyp i drogę się zamyka.
+Most Flisaków od początku był mostem miejskim: numer drogi krajowej przeniesiono wcześniej na obwodnicę południową i Most Wierzbicki. Za mostem biegnie na zachód dawna droga krajowa, na nasypie przez dolinę, do wsi na wysoczyźnie. Ruch jest na niej niewielki. Przy dużej powodzi woda podchodzi pod nasyp i drogę się zamyka.
 
 ## Ujęcie wody
 W piaszczystych osadach doliny są świetne warunki do studni, które czerpią wodę przefiltrowaną przez piasek. Na łąkach w rozlewisku, kilkaset metrów od zabudowy Krzaków, stoi pole studni – ujęcie wody dla całego Miasta. Studnie mają obudowy podniesione ponad poziom powodzi. Woda płynie do Miasta rurociągiem w przewiercie pod rzeką, na stronę Skarpy.
