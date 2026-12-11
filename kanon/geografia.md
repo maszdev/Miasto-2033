@@ -118,7 +118,15 @@ Wjazdy z obwodnicy do centrum: główny – z ronda przy Węźle Kowale Południ
 | Postać | Miejsce pracy | Położenie |
 |--------|---------------|-----------|
 | [Ida Jarosz](../postacie/ida-jarosz.md) | Wydział Kontaktu z Mieszkańcami | do ustalenia |
-| [Adam Korecki](../postacie/adam-korecki.md) | [Uniwersytet](../instytucje/uniwersytet.md) | Śródmieście (gmach główny) albo instytut na Skarpie – do ustalenia |
+| [Adam Korecki](../postacie/adam-korecki.md) | [Uniwersytet](../instytucje/uniwersytet.md) | Śródmieście, gmach główny |
 | [Adrianna Zawadzka](../postacie/adrianna-zawadzka.md) | [Continuum](../frakcje/continuum.md) | do ustalenia |
 | [Robert Zawadzki](../postacie/robert-zawadzki.md) | sklepy z alkoholem | Kowale Południe; dwie Żabki – do ustalenia |
 | [Klaudia Mróz](../postacie/klaudia-mroz.md) | centrum wsparcia zdalnego [Servo](../frakcje/servo.md) | Kowale Południe, dawna hala (szkic) |
+| [Grzegorz Pietrzak](../postacie/grzegorz-pietrzak.md) | hydraulik i drobne naprawy | Kowale Północ i okolica; garaż w podwórku kamienicy |
+| [Monika Sikora](../postacie/monika-sikora.md) | liceum (uczennica) | do ustalenia |
+
+### Inne osoby związane z postaciami
+- Ojciec [Moniki Sikory](../postacie/monika-sikora.md) – sprzedawca w salonie samochodowym przy obwodnicy.
+- Ewa Korecka, żona [Adama Koreckiego](../postacie/adam-korecki.md) – księgowa w [Continuum](../frakcje/continuum.md) (według strony [Adrianny Zawadzkiej](../postacie/adrianna-zawadzka.md)).
+- Córki Koreckich i Zawadzkich – ta sama szkoła, do ustalenia.
+- Młodszy brat [Klaudii Mróz](../postacie/klaudia-mroz.md) – liceum, do ustalenia.
