@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md, ../miasto/srodmiescie.md]
+powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md, ../miasto/srodmiescie.md, ../artefakty/ida-jarosz/zgloszenie-latarnie.md, ../frakcje/civitas-systems.md]
 ---
 
 # Kowale Północ
@@ -15,6 +15,7 @@ Sercem dzielnicy jest duże targowisko. Z czasem postawiono przy nim hale. Targo
 
 ## Jak System jest tu obecny
 - **Systemy zarządzania budynkami.** Nawet stare kamienice mają czujniki temperatury w mieszkaniach i w węzłach cieplnych, a zarządca widzi je w aplikacji jako zielone kropki na schemacie. Schematy obejmują tylko to, co ma czujniki. Starsze instalacje, zawory i przeróbki sprzed lat w nich nie istnieją. Zob. [Pół obrotu w lewo](../historie/epizody/pol-obrotu-w-lewo.md).
+- **Latarnie według harmonogramu.** Zimą na części ulic latarnie gasną o 22, a czasem wcześniej, bo harmonogram [Civitas](../frakcje/civitas-systems.md) uznaje, że później ruch jest za mały. Przy nowych blokach na sąsiedniej ulicy świecą całą noc. Kto wraca z późnej zmiany, idzie od przystanku po ciemku. Skargi trafiają do urzędu przez czat Lumenu. ([artefakt](../artefakty/ida-jarosz/zgloszenie-latarnie.md))
 
 ## Kto tu żyje / bywa
 - [Ida Jarosz](../postacie/ida-jarosz.md) – mieszka z rodzicami.
@@ -30,3 +31,6 @@ Sercem dzielnicy jest duże targowisko. Z czasem postawiono przy nim hale. Targo
 - [Grzegorz Pietrzak](../postacie/grzegorz-pietrzak.md)
 - [Leon Kubacki](../postacie/leon-kubacki.md)
 - Epizod: [Pół obrotu w lewo](../historie/epizody/pol-obrotu-w-lewo.md)
+
+## Artefakty
+- [Zgłoszenie 0047-KP-2033: latarnie](../artefakty/ida-jarosz/zgloszenie-latarnie.md) – skarga mieszkanki na latarnie i odpowiedź urzędu (szkic)

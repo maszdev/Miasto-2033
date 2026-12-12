@@ -1,7 +1,7 @@
 ---
 typ: postac
 status: kanon
-powiazania: [../miasto/kowale-polnoc.md, ../instytucje/uniwersytet.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/krok-wstecz.md, ../swiat/czynnik-ludzki.md]
+powiazania: [../miasto/kowale-polnoc.md, ../instytucje/uniwersytet.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/krok-wstecz.md, ../swiat/czynnik-ludzki.md, ../artefakty/ida-jarosz/zgloszenie-latarnie.md]
 ---
 
 # Ida Jarosz
@@ -21,7 +21,7 @@ Ubiera się porządnie, ale bez wyrazu. Mówi cicho i pełnymi zdaniami, a kiedy
 ## Historia
 Wychowała się jeszcze na papierowych książkach, choć w jej szkole już ich ubywało. Na studiach socjologicznych na [Uniwersytecie](../instytucje/uniwersytet.md) pisała pracę o tym, jak mieszkańcy opisują swoje dzielnice w komentarzach na Lumenie. Promotor chwalił temat, a ona sama do dziś nie wie, czy praca była o ludziach, czy o algorytmie, który decydował, które komentarze widać.
 
-Do urzędu trafiła, bo to była bezpieczna posada z dobrym wpływem na wynik w [Kredo](../frakcje/kredo.md). Większość spraw mieszkańców obsługuje asystent na czacie [Lumenu](../frakcje/lumen.md). Ida czyta te odpowiedzi, które system oznaczył jako „wymagające weryfikacji”, i zatwierdza je albo poprawia. Poprawia za często. W raportach widać, że jej średni czas obsługi jest dłuższy niż u innych. Zwykle chodzi o drobiazgi: źle odmienione nazwisko, zdanie, które formalnie jest uprzejme, a w istocie zbywa, albo odpowiedź, która nie odpowiada na pytanie.
+Do urzędu trafiła, bo to była bezpieczna posada z dobrym wpływem na wynik w [Kredo](../frakcje/kredo.md). Większość spraw mieszkańców obsługuje asystent na czacie [Lumenu](../frakcje/lumen.md). Ida czyta te odpowiedzi, które system oznaczył jako „wymagające weryfikacji”, i zatwierdza je albo poprawia. Poprawia za często. W raportach widać, że jej średni czas obsługi jest dłuższy niż u innych. Zwykle chodzi o drobiazgi: źle odmienione nazwisko, zdanie, które formalnie jest uprzejme, a w istocie zbywa, albo odpowiedź, która nie odpowiada na pytanie. System ocenia każdą odpowiedź według „Standardu Komunikacji Przyjaznej”: krótkie zdania, emotikony, podpowiedzi funkcji aplikacji, podpis działu zamiast nazwiska. Poprawki Idy obniżają ten wynik, a czas jej weryfikacji system porównuje ze średnią wydziału.
 
 W domu gromadzi stare gazety z antykwariatów i od znajomych, wycina z nich zdania, które ją zatrzymały, i podkreśla je ołówkiem. Na półce ma słowniki i dwie niepełne encyklopedie. Gramatyka ją uspokaja: ma reguły, które ktoś kiedyś spisał i które można sprawdzić.
 
@@ -49,3 +49,6 @@ Po cichu przeszła też dwa spotkania [Kroku Wstecz](../frakcje/krok-wstecz.md).
 
 ## Występuje w
 - (jeszcze nigdzie)
+
+## Artefakty
+- [Zgłoszenie 0047-KP-2033: latarnie](../artefakty/ida-jarosz/zgloszenie-latarnie.md) – odpowiedź asystenta urzędu na skargę mieszkanki Kowali Północ i wersja poprawiona przez Idę (szkic)

@@ -10,6 +10,7 @@ status: kanon
 | 1995 | Publikacja manifestu Teda Kaczyńskiego | [Świat](../README.md) | kanon |
 | 2033 | Teraźniejszość świata | [Świat](../README.md) | kanon |
 | 2033-01 | Awaria ogrzewania w kamienicy w Kowalach Północ: aplikacja zarządcy pokazuje, że wszystko działa; naprawa dzięki zaworowi, którego nie ma w żadnym systemie | [Pół obrotu w lewo](../historie/epizody/pol-obrotu-w-lewo.md) | szkic |
+| 2033-01 | Mieszkanka Kowali Północ skarży się na czacie urzędu, że latarnie gasną o 22; asystent odsyła ją do funkcji Lumenu, Ida Jarosz poprawia odpowiedź (zgłoszenie 0047-KP-2033) | [Zgłoszenie 0047-KP-2033](../artefakty/ida-jarosz/zgloszenie-latarnie.md) | szkic |
 | 2033-02 | Asystent Jakości Kształcenia wysyła prowadzącym podsumowania sesji zimowej 2032/2033 (średnia zdawalność 94%) | [Podsumowanie sesji zimowej](../artefakty/witold-rymkiewicz/podsumowanie-sesji-zimowej.md), [Uniwersytet](../instytucje/uniwersytet.md) | szkic |
 | 2033-04 | Konsultacje na Lumenie w sprawie zakazu nocnej sprzedaży alkoholu w Kowalach Południe; kampania „głosów mieszkańców” Pakiet Sąsiedzki | [Pakiet Sąsiedzki](../artefakty/robert-zawadzki/pakiet-sasiedzki.md), [Kowale Południe](../miasto/kowale-poludnie.md) | szkic |
 

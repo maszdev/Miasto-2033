@@ -19,7 +19,8 @@ Centrala i zespoły inżynierskie są poza Miastem. Lokalne biuro jest niewielki
 ## Metody działania
 - Personalizowany *feed*, który podsuwa treści łatwe, emocjonalne i krótkie, bo te najlepiej utrzymują uwagę.
 - Konto weryfikowane tożsamością. Bez niego nie da się umówić wizyty w urzędzie, odebrać przesyłki ani zapisać dziecka do szkoły.
-- Kontakt z urzędami i firmami przez czat w aplikacji. Inne kanały formalnie istnieją, ale są wolne i niewygodne.
+- Kontakt z urzędami i firmami przez czat w aplikacji. Inne kanały formalnie istnieją, ale są wolne i niewygodne. Po każdej rozmowie z urzędem przychodzi ankieta satysfakcji.
+- Funkcje „troski”: „Bezpieczny powrót” (bliscy widzą, że użytkownik dotarł do domu), trasy z lepszym oświetleniem, zakładka „Moja okolica” do zgłaszania usterek. Asystent urzędu chętnie je poleca zamiast odpowiedzi na skargę.
 - Konsultacje społeczne Miasta odbywają się na Lumenie: ogłoszenie, komentarze, głosowanie. Regulamin wymaga oznaczania treści „wspartych przez AI”, ale oznaczenie jest zapisane tylko w metadanych i użytkownik go nie widzi. Z tej luki korzystają firmy sprzedające „głosy społeczności”, np. Echo ([przykład](../artefakty/robert-zawadzki/pakiet-sasiedzki.md)).
 - Konsekwencje: blokada konta oznacza odcięcie od urzędów, części płatności i znajomych. Odwołanie rozpatruje najpierw automat, a człowiek widzi tylko to, co automat mu przekaże (zob. [czynnik ludzki](../swiat/czynnik-ludzki.md)).
 
