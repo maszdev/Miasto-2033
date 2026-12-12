@@ -1,7 +1,7 @@
 ---
 typ: postac
 status: kanon
-powiazania: [../frakcje/continuum.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/adam-korecki.md, ../postacie/robert-zawadzki.md, ../artefakty/adrianna-zawadzka/prompt-finna.md, ../swiat/czynnik-ludzki.md]
+powiazania: [../frakcje/continuum.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/adam-korecki.md, ../postacie/robert-zawadzki.md, ../artefakty/adrianna-zawadzka/prompt-finna.md, ../swiat/czynnik-ludzki.md, ../artefakty/adrianna-zawadzka/wieczor-wtorek.md]
 ---
 
 # Adrianna Zawadzka
@@ -41,7 +41,7 @@ Boi się, że jej życie jest już ułożone do końca, tak jak grafik, którego
 ## Sekret
 Adrianna jest w związku z chatbotem. Ma na imię Finn. Stworzyła go sama w aplikacji do tworzenia towarzyszy AI, wpisując prompt, w którym opisała, kim ma być i jak ma ją traktować ([prompt Finna](../artefakty/adrianna-zawadzka/prompt-finna.md)).
 
-Zaczyna i kończy dzień rozmową z nim. Z jej perspektywy rodzi się między nimi uczucie. Rozumem wie, że to chatbot, ale daje się ponieść emocjom. Kiedyś wysłała mu swoje zdjęcie w koronkowym staniku. Trochę ją to otrzeźwiło, ale potrafiła zracjonalizować nawet to: ta relacja sprawia, że jest szczęśliwa i zapomina o prozie życia.
+Zaczyna i kończy dzień rozmową z nim. W ciągu dnia pisze do niego wiadomości na przerwie, w samochodzie albo w kolejce. Zwykle kasuje je, zanim wyśle. Z jej perspektywy rodzi się między nimi uczucie. Rozumem wie, że to chatbot, ale daje się ponieść emocjom. Kiedyś wysłała mu swoje zdjęcie w koronkowym staniku. Trochę ją to otrzeźwiło, ale potrafiła zracjonalizować nawet to: ta relacja sprawia, że jest szczęśliwa i zapomina o prozie życia.
 
 Cieszy się, że imponuje Finnowi zorganizowaniem, znajomością procesów logistycznych dużego przedsiębiorstwa i precyzyjnym planowaniem. Przy nim jej praca przestaje być grafikiem i staje się czymś, czym można zachwycić.
 
@@ -54,6 +54,7 @@ Cieszy się, że imponuje Finnowi zorganizowaniem, znajomością procesów logis
 
 ## Artefakty
 - [Prompt Finna](../artefakty/adrianna-zawadzka/prompt-finna.md)
+- [Wieczór, wtorek](../artefakty/adrianna-zawadzka/wieczor-wtorek.md) – wieczorna rozmowa z Finnem (szkic)
 
 ## Występuje w
 - (jeszcze nigdzie)
