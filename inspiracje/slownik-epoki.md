@@ -59,6 +59,30 @@ To słownik naszych czasów, z których wyrasta świat 2033. Słownik samego św
 - **W Mieście:** [Uniwersytet](../instytucje/uniwersytet.md), na którym AI „generuje dowody”, a liczba publikacji rośnie szybciej niż liczba ludzi, którzy je rozumieją. Kontrapunktem jest *Trust the process* na [Politechnice](../instytucje/politechnika.md). Ta sama pętla co w sądzie ze [scenariusza](../scenariusze/ai-orzeka.md): AI pisze, AI ocenia, człowiek podpisuje.
 - **Źródła:** Andrzej Porębski, LinkedIn: [część 1 (27.10.2026)](https://www.linkedin.com/posts/poreand_rozrost-vibe-nauki-trwa-i-czyni-przyrost-share-7520690387074826240-gRT6/), [część 2 (3.12.2026)](https://www.linkedin.com/feed/update/urn:li:activity:7534165029827371009/), [Vibe Research – AI Econ Wiki](https://velikov-mihail.github.io/ai-econ-wiki/concepts/vibe-research), [arXiv 2604.00945](https://arxiv.org/abs/2604.00945), [IEEE Spectrum](https://spectrum.ieee.org/ai-generated-scientific-papers), [Times Higher Education – ICLR 2027](https://www.timeshighereducation.com/node/745948)
 
+### maxxing (Dictionary.com – słowo roku)
+- **Status:** oficjalne słowo roku
+- **Ogłoszone:** 26.10.2026
+- **Sens:** dążenie do maksimum w jakiejś dziedzinie albo optymalizowanie wybranego aspektu życia; zwykle jako końcówka (*looksmaxxing*, *cozymaxxing*), coraz częściej samodzielnie. Od *maximum*, *maximize*, *max* i growego *min-maxing*.
+- **Kontekst:** użycie w mediach społecznościowych wzrosło o prawie 700% w pierwszych siedmiu miesiącach 2026 roku. Słownik zauważa, że słowo może chwalić samodoskonalenie, kpić z presji optymalizowania wszystkiego albo jedno i drugie naraz. Na krótkiej liście m.in. *affordability*, *data center*, *unc*.
+- **W Mieście:** życie jako wskaźnik do podbicia: seria dni w [Mentorze](../frakcje/mentora.md), wynik w [Kredo](../frakcje/kredo.md), obserwujący na [Lumenie](../frakcje/lumen.md). Optymalizuje się to, co aplikacja mierzy.
+- **Źródła:** [Axios](https://axios.com/2026/10/26/maxxing-dictionary-2026-word-of-the-year), [Scripps News](https://www.scrippsnews.com/us-news/are-you-maxxing-dictionary-com-names-its-2026-word-of-the-year)
+
+### touch grass (Merriam-Webster – krótka lista)
+- **Status:** krótka lista słowa roku (Merriam-Webster wybrał *doomscrolling*)
+- **Ogłoszone:** 8.12.2026
+- **Sens:** „dotknij trawy”: wyjdź z sieci, spędź czas w zwykłym życiu offline. Zwykle rzucane jako drwina pod adresem kogoś, kto za długo siedzi w internecie.
+- **Kontekst:** słownik zestawił je z *doomscrolling* jako jego przeciwieństwo.
+- **W Mieście:** rada, którą łatwo sprzedać: weekendy „bez ekranu”, dzika plaża w [Krzakach](../miasto/krzaki.md) w filmikach influencerów o życiu off-grid, wychodzenie z uzależnienia jako produkt.
+- **Źródła:** [Euronews](https://euronews.com/2026/12/08/merriam-webster-announces-its-depressing-word-of-the-year-for-2026)
+
+### kukiriniarz (Młodzieżowe Słowo Roku PWN)
+- **Status:** Młodzieżowe Słowo Roku 2026 (wybór internautów); drugie miejsce: *płakał*
+- **Ogłoszone:** 8.12.2026
+- **Sens:** użytkownik hulajnogi elektrycznej, zwłaszcza marki KuKirin, który jeździ brawurowo i często niezgodnie z przepisami.
+- **Kontekst:** w finale były też m.in. *brokuł*, *unc*, *slop*, *tuff*. Zwycięzca z 2025 roku: *szponcić*.
+- **W Mieście:** hulajnogi na wąskim ciągu pieszo-rowerowym [Mostu Flisaków](../miasto/rzeka.md), między pieszymi a robotami Servo.
+- **Źródła:** [Spider's Web](https://rozrywka.spidersweb.pl/mlodziezowe-slowo-roku-2026-wyniki-pwn-co-to-kukiriniarz), [TVP Info](https://www.tvp.info/96935330/mlodziezowe-slowo-roku-2026-plebiscyt-pwn-co-oznacza-kukiriniarz)
+
 ## 2025
 
 ### vibe coding (Collins Dictionary – słowo roku)
@@ -121,11 +145,11 @@ To słownik naszych czasów, z których wyrasta świat 2033. Słownik samego św
 ## 2020
 
 ### doomscrolling
-- **Status:** symbol epoki; wybór komisji Macquarie Dictionary (2020); w Merriam-Webster od września 2023
+- **Status:** symbol epoki; wybór komisji Macquarie Dictionary (2020); w Merriam-Webster od września 2023; **słowo roku Merriam-Webster 2026** (8.12.2026)
 - **Sens:** kompulsywne przewijanie złych wiadomości.
-- **Kontekst:** rozpowszechniło się w 2020 roku, w czasie pandemii. Pochodzenie niejasne – źródła podają 2016, 2018 albo 2020. Merriam-Webster obserwował słowo przez trzy lata, zanim dodał je do słownika.
+- **Kontekst:** rozpowszechniło się w 2020 roku, w czasie pandemii. Pochodzenie niejasne – źródła podają 2016, 2018 albo 2020. Merriam-Webster obserwował słowo przez trzy lata, zanim dodał je do słownika. W 2026 wybrał je słowem roku, bo „przeszło ze slangu do codziennej mowy”; definicja: spędzanie nadmiernej ilości czasu na przewijaniu treści (zwłaszcza wiadomości), po których człowiek czuje się smutny, niespokojny albo zły. Na krótkiej liście: *gerrymander*, *performative* i *touch grass*.
 - **W Mieście:** wieczorny rytuał wielu mieszkańców i paliwo dla feedu Lumenu, który podsuwa treści emocjonalne, bo najlepiej trzymają uwagę.
-- **Źródła:** [Merriam-Webster](https://www.merriam-webster.com/dictionary/doomscrolling), [Wikipedia](https://en.wikipedia.org/wiki/Doomscrolling)
+- **Źródła:** [Merriam-Webster](https://www.merriam-webster.com/dictionary/doomscrolling), [Wikipedia](https://en.wikipedia.org/wiki/Doomscrolling), [Euronews – słowo roku 2026](https://euronews.com/2026/12/08/merriam-webster-announces-its-depressing-word-of-the-year-for-2026)
 
 ## 2019
 
