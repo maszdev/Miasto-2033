@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: kanon
-powiazania: [../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../frakcje/krok-wstecz.md, ../frakcje/zgromadzenie-ciszy.md, ../swiat/czynnik-ludzki.md, ../artefakty/robert-zawadzki/pakiet-sasiedzki.md]
+powiazania: [../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../frakcje/krok-wstecz.md, ../frakcje/zgromadzenie-ciszy.md, ../swiat/czynnik-ludzki.md, ../artefakty/robert-zawadzki/pakiet-sasiedzki.md, ../historie/znaki-czasu/szesnascie-godzin.md]
 rodzaj: korporacja
 legalnosc: legalna
 ---
@@ -18,7 +18,7 @@ Centrala i zespoły inżynierskie są poza Miastem. Lokalne biuro jest niewielki
 
 ## Metody działania
 - Personalizowany *feed*, który podsuwa treści łatwe, emocjonalne i krótkie, bo te najlepiej utrzymują uwagę.
-- Konto weryfikowane tożsamością. Bez niego nie da się umówić wizyty w urzędzie, odebrać przesyłki ani zapisać dziecka do szkoły.
+- Konto weryfikowane tożsamością. Bez niego nie da się umówić wizyty w urzędzie, odebrać przesyłki ani zapisać dziecka do szkoły. Lumen nie zastąpił państwowej aplikacji z dowodem: od 2030 roku do usług urzędowych można się zalogować także przez nią, ale sprawy i tak toczą się na czacie Lumenu.
 - Kontakt z urzędami i firmami przez czat w aplikacji. Inne kanały formalnie istnieją, ale są wolne i niewygodne. Po każdej rozmowie z urzędem przychodzi ankieta satysfakcji.
 - Funkcje „troski”: „Bezpieczny powrót” (bliscy widzą, że użytkownik dotarł do domu), trasy z lepszym oświetleniem, zakładka „Moja okolica” do zgłaszania usterek. Asystent urzędu chętnie je poleca zamiast odpowiedzi na skargę.
 - Konsultacje społeczne Miasta odbywają się na Lumenie: ogłoszenie, komentarze, głosowanie. Regulamin wymaga oznaczania treści „wspartych przez AI”, ale oznaczenie jest zapisane tylko w metadanych i użytkownik go nie widzi. Z tej luki korzystają firmy sprzedające „głosy społeczności”, np. Echo ([przykład](../artefakty/robert-zawadzki/pakiet-sasiedzki.md)).
@@ -36,4 +36,4 @@ Centrala i zespoły inżynierskie są poza Miastem. Lokalne biuro jest niewielki
 - (brak – do uzupełnienia)
 
 ## Historia frakcji
-Lumen zaczynał jako jedna z wielu aplikacji. Urzędy dodawały do niego kolejne usługi, bo tak było taniej niż utrzymywać własne systemy. Firmy dołączały, bo tam byli klienci. Nikt nie ogłosił, że konto Lumen jest obowiązkowe; po prostu z roku na rok coraz mniej dało się bez niego załatwić.
+Lumen zaczynał jako jedna z wielu aplikacji. Urzędy dodawały do niego kolejne usługi, bo tak było taniej niż utrzymywać własne systemy. Firmy dołączały, bo tam byli klienci. Nikt nie ogłosił, że konto Lumen jest obowiązkowe; po prostu z roku na rok coraz mniej dało się bez niego załatwić. Ile, okazało się w listopadzie 2030, kiedy po nieudanej aktualizacji Lumen nie działał przez szesnaście godzin i Miasto stanęło ([„czarny wtorek”](../historie/znaki-czasu/szesnascie-godzin.md)).

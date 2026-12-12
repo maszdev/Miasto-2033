@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/kredo.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../miasto/kowale-polnoc.md, ../postacie/adam-korecki.md, ../postacie/adrianna-zawadzka.md, ../postacie/robert-zawadzki.md, ../miasto/skarpa.md]
+powiazania: [../frakcje/civitas-systems.md, ../frakcje/servo.md, ../frakcje/kredo.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../miasto/kowale-polnoc.md, ../postacie/adam-korecki.md, ../postacie/adrianna-zawadzka.md, ../postacie/robert-zawadzki.md, ../miasto/skarpa.md, ../historie/znaki-czasu/szesnascie-godzin.md]
 ---
 
 # Olszyny
@@ -24,6 +24,7 @@ Mieszka tu aspirująca klasa średnia: ludzie zarabiający powyżej średniej, z
 - **Próg [Kredo](../frakcje/kredo.md).** Żeby kupić albo wynająć mieszkanie, trzeba mieć wystarczająco wysoki wynik. Mieszkańcy pilnują go nerwowo, bo od niego zależy, czy tu zostaną.
 - **Szkoły z „lepszą licencją” [Mentory](../frakcje/mentora.md).** Prywatne szkoły osiedla reklamują się droższym pakietem, w którym AI-tutor „rozwija potencjał”, a nie tylko go prognozuje.
 - **Roboty dostawcze z ukrytym człowiekiem.** Roboty Servo jeżdżą po Nowych Sadach same, dopóki coś ich nie zatrzyma. Wtedy sterowanie przejmuje zdalnie operator z centrum w [Kowalach Południe](../miasto/kowale-poludnie.md), np. [Klaudia Mróz](../postacie/klaudia-mroz.md). Mieszkańcy o tym nie wiedzą. (szkic)
+- **Bramy na aplikację.** Bramy części zamkniętych zespołów otwierają się przez aplikację. W [„czarny wtorek”](../historie/znaki-czasu/szesnascie-godzin.md) 2030 roku, kiedy nie działał Lumen, przed jedną z nich stało do południa jedenaście robotów dostawczych, a mieszkańcy wychodzili do nich w kapciach.
 
 ## Kto tu żyje / bywa
 - Aspirujące rodziny i młodzi specjaliści, dla których adres na Nowych Sadach jest dowodem sukcesu.
@@ -49,6 +50,7 @@ Olszyny to wizytówka kontroli, więc szczelin jest tu niewiele. Te, które są,
 **Wiśnie po sezonie.** Przez tydzień w roku przy wiśniach stoją kolejki do zdjęć. Potem drzewa przekwitają i nikt już na nie nie patrzy. Wieczorami na ławkach pod nimi siadają starsi ludzie: dawni mieszkańcy Olszyn i ci nieliczni emeryci z osiedla, którzy przyszli tu za dziećmi. Rozmawiają bez telefonów o tym, gdzie stały sady, czyja była która działka i jak się kiedyś robiło nalewkę. To jedyne miejsce, gdzie stara wieś i nowe osiedle siedzą obok siebie.
 
 ## Postacie i historie
+- Znak czasu: [Szesnaście godzin](../historie/znaki-czasu/szesnascie-godzin.md)
 - [Adam Korecki](../postacie/adam-korecki.md)
 - [Adrianna Zawadzka](../postacie/adrianna-zawadzka.md)
 - [Robert Zawadzki](../postacie/robert-zawadzki.md)

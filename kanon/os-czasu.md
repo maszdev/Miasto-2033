@@ -8,6 +8,7 @@ status: kanon
 | Rok | Wydarzenie | Strona | Status |
 |-----|------------|--------|--------|
 | 1995 | Publikacja manifestu Teda Kaczyńskiego | [Świat](../README.md) | kanon |
+| 2030-11 | „Czarny wtorek”: po nieudanej aktualizacji Lumen nie działa przez szesnaście godzin; w Mieście stają urzędy, przychodnie, szkoły i dostawy. Po awarii Miasto dodaje logowanie do usług urzędowych przez państwową aplikację z dowodem | [Szesnaście godzin](../historie/znaki-czasu/szesnascie-godzin.md) | szkic |
 | 2033 | Teraźniejszość świata | [Świat](../README.md) | kanon |
 | 2033-01 | Awaria ogrzewania w kamienicy w Kowalach Północ: aplikacja zarządcy pokazuje, że wszystko działa; naprawa dzięki zaworowi, którego nie ma w żadnym systemie | [Pół obrotu w lewo](../historie/epizody/pol-obrotu-w-lewo.md) | szkic |
 | 2033-01 | Mieszkanka Kowali Północ skarży się na czacie urzędu, że latarnie gasną o 22; asystent odsyła ją do funkcji Lumenu, Ida Jarosz poprawia odpowiedź (zgłoszenie 0047-KP-2033) | [Zgłoszenie 0047-KP-2033](../artefakty/ida-jarosz/zgloszenie-latarnie.md) | szkic |
