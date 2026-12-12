@@ -10,6 +10,7 @@ status: kanon
 - **Aleja Wojska Polskiego** – trasa północnym skrajem Miasta, na wprost drogi krajowej, od ronda na granicy Miasta do Olszyn i na Skarpę. → [Geografia](geografia.md)
 - **Aleje Kościuszki** – reprezentacyjna oś Śródmieścia, od wiaduktu nad torami do Mostu Flisaków; dawna droga krajowa. → [Śródmieście](../miasto/srodmiescie.md)
 - **Asystent Jakości Kształcenia** – system dydaktyki Uniwersytetu; po sesji wysyła prowadzącym podsumowania wskaźników i rekomendacje. (szkic) → [Uniwersytet](../instytucje/uniwersytet.md)
+- **Bezpieczna Skarpa** – moduł aplikacji Civitas: czujniki przy krawędzi skarpy i miesięczne raporty stabilności dla mieszkańców. → [Raport stabilności](../artefakty/skarpa/raport-stabilnosci.md), [Skarpa](../miasto/skarpa.md)
 - **Bulwar Flisaków** – promenada na wale przeciwpowodziowym w Śródmieściu. → [Śródmieście](../miasto/srodmiescie.md)
 - **Civitas Systems** – operator miejskiej AI; na mocy kontraktu z ratuszem zarządza kamerami, czujnikami, ruchem i energią w Mieście. → [Civitas Systems](../frakcje/civitas-systems.md)
 - **Continuum** – operator logistyczny („Zawsze w ruchu”); dzięki niemu w Mieście nic nie przestaje płynąć, więc nikt nie trzyma zapasów. (szkic) → [Continuum](../frakcje/continuum.md)
