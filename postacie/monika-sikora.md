@@ -1,7 +1,7 @@
 ---
 typ: postac
 status: szkic
-powiazania: [../miasto/kowale-poludnie.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../artefakty/monika-sikora/notatka.md]
+powiazania: [../miasto/kowale-poludnie.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../artefakty/monika-sikora/notatka.md, ../artefakty/monika-sikora/twoj-tydzien.md]
 ---
 
 # Monika Sikora
@@ -38,7 +38,7 @@ Nie ma poczucia sensu. Właściwie nie ma wiary w nic: w przyszłość, w siebie
 
 ## Słabości
 - Wie o świecie, o innych, a nawet o sobie głównie to, co powiedział jej Lumen.
-- Myli zmęczenie ze smutkiem, a smutek z nudą. Na wszystkie trzy ma to samo lekarstwo: przewijanie.
+- Myli zmęczenie ze smutkiem, a smutek z nudą. Na wszystkie trzy ma to samo lekarstwo: przewijanie, często do drugiej w nocy. Lumen co tydzień liczy jej to w godzinach i kilometrach, a zasięg jej postów i tak spada.
 - Uważa, że szczęście innych jest prawdziwe, a jej własne życie tylko „surowym materiałem”.
 
 ## Sekret
@@ -53,6 +53,7 @@ Ma też w telefonie [notatkę „nic”](../artefakty/monika-sikora/notatka.md),
 
 ## Artefakty
 - [Notatka „nic”](../artefakty/monika-sikora/notatka.md) – nocne wpisy w telefonie, luty–marzec 2033
+- [Twój tydzień](../artefakty/monika-sikora/twoj-tydzien.md) – cotygodniowe podsumowanie Lumenu, marzec 2033 (szkic)
 
 ## Występuje w
 - (jeszcze nigdzie)

@@ -72,7 +72,7 @@ To słownik naszych czasów, z których wyrasta świat 2033. Słownik samego św
 - **Ogłoszone:** 8.12.2026
 - **Sens:** „dotknij trawy”: wyjdź z sieci, spędź czas w zwykłym życiu offline. Zwykle rzucane jako drwina pod adresem kogoś, kto za długo siedzi w internecie.
 - **Kontekst:** słownik zestawił je z *doomscrolling* jako jego przeciwieństwo.
-- **W Mieście:** rada, którą łatwo sprzedać: weekendy „bez ekranu”, dzika plaża w [Krzakach](../miasto/krzaki.md) w filmikach influencerów o życiu off-grid, wychodzenie z uzależnienia jako produkt.
+- **W Mieście:** rada, którą łatwo sprzedać: weekendy „bez ekranu”, dzika plaża w [Krzakach](../miasto/krzaki.md) w filmikach influencerów o życiu off-grid, wychodzenie z uzależnienia jako produkt. Kampania Lumenu „Dotknij trawy 🌿” w cotygodniowym raporcie, tuż nad listą nowych rolek ([Twój tydzień](../artefakty/monika-sikora/twoj-tydzien.md)).
 - **Źródła:** [Euronews](https://euronews.com/2026/12/08/merriam-webster-announces-its-depressing-word-of-the-year-for-2026)
 
 ### kukiriniarz (Młodzieżowe Słowo Roku PWN)

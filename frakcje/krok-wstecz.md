@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: kanon
-powiazania: [../frakcje/zgromadzenie-ciszy.md, ../frakcje/lumen.md, ../frakcje/kredo.md]
+powiazania: [../frakcje/zgromadzenie-ciszy.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../miasto/kowale-poludnie.md]
 rodzaj: stowarzyszenie
 legalnosc: legalna
 ---
@@ -17,7 +17,7 @@ Krok Wstecz traktuje nałogowe korzystanie z mediów społecznościowych jak ka�
 - Lokalne grupy spotykają się co tydzień w wynajętych salach, domach kultury i świetlicach.
 - Każdy nowy członek ma opiekuna, czyli kogoś z dłuższym stażem.
 - Program opiera się na kolejnych krokach, od przyznania się do problemu po pomoc innym.
-- Członkowie to przekrój Miasta: zmęczeni rodzice, nastolatki przysłane przez szkołę, pracownicy biurowi po wypaleniu. Część naprawdę wychodzi z nałogu, część wraca do grupy po każdym nawrocie.
+- Członkowie to przekrój Miasta: zmęczeni rodzice, nastolatki przysłane przez szkołę, pracownicy biurowi po wypaleniu. Są osobne grupy dla nastolatków, np. w [Kowalach Południe](../miasto/kowale-poludnie.md), w czwartki; zapisuje się na nie jednym kliknięciem z raportu Lumenu. Część naprawdę wychodzi z nałogu, część wraca do grupy po każdym nawrocie.
 
 ## Metody działania
 - Spotkania bez telefonów, rozmowa, dzielenie się historiami.

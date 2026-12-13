@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../miasto/kowale-polnoc.md, ../frakcje/continuum.md, ../postacie/robert-zawadzki.md, ../artefakty/robert-zawadzki/pakiet-sasiedzki.md, ../postacie/monika-sikora.md, ../miasto/radowice.md, ../miasto/srodmiescie.md, ../instytucje/politechnika.md]
+powiazania: [../miasto/kowale-polnoc.md, ../frakcje/continuum.md, ../postacie/robert-zawadzki.md, ../artefakty/robert-zawadzki/pakiet-sasiedzki.md, ../postacie/monika-sikora.md, ../miasto/radowice.md, ../miasto/srodmiescie.md, ../instytucje/politechnika.md, ../frakcje/krok-wstecz.md]
 ---
 
 # Kowale Południe
@@ -21,6 +21,8 @@ Dzielnica jest przez to niejednorodna. Kawiarnie, pracownie i sklepy z rowerami 
 - **Pociąg pracowniczy.** Na Dworzec Fabryczny i na przystanek przy magazynie Continuum przyjeżdża kilka par pociągów w godzinach zmian. Pociąg pracowniczy jest z roku na rok krótszy, bo w magazynie pracuje coraz mniej ludzi.
 - **Lofty z „inteligentnym” wnętrzem.** W surowych, ceglanych murach dawnych hal montuje się czujniki, sterowane oświetlenie i urządzenia [Servo](../frakcje/servo.md). Wygląd jest postindustrialny, a wyposażenie takie samo jak w nowych osiedlach.
 - **Konsultacje na Lumenie.** Wiosną 2033 Miasto konsultuje zakaz nocnej sprzedaży alkoholu (22:00–6:00) w dzielnicy. Część głosów pod ogłoszeniem pochodzi z kampanii zamówionych w firmach takich jak Echo, które sprzedają „głosy społeczności” generowane przez AI i publikowane z kont prawdziwych mieszkańców. ([artefakt](../artefakty/robert-zawadzki/pakiet-sasiedzki.md), [skrawek](../historie/skrawki/piwo-po-pracy.md)) (szkic)
+
+- **Grupa nastolatków [Kroku Wstecz](../frakcje/krok-wstecz.md).** Spotyka się w czwartki o 17:30. Zapisy jednym kliknięciem z cotygodniowego raportu Lumenu.
 
 ## Kto tu żyje / bywa
 - Rodzina Zawadzkich – właściciele sieci sklepów z alkoholem; znają dzielnicę, jej klimat i lokalnych urzędników. Tu są u siebie.
