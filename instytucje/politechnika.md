@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../instytucje/uniwersytet.md, ../instytucje/uniwersytet-przyrodniczy.md, ../frakcje/continuum.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../swiat/czynnik-ludzki.md, ../miasto/kowale-poludnie.md]
+powiazania: [../instytucje/uniwersytet.md, ../instytucje/uniwersytet-przyrodniczy.md, ../frakcje/continuum.md, ../frakcje/civitas-systems.md, ../frakcje/servo.md, ../swiat/czynnik-ludzki.md, ../miasto/kowale-poludnie.md, ../historie/epizody/siedem-wierzcholkow.md]
 rodzaj: uczelnia
 wlasnosc: publiczna
 ---
@@ -51,7 +51,7 @@ Paradoks polega na tym, że biznes, który chwali twarde umiejętności absolwen
 W przebudowanych dawnych halach w [Kowalach Południe](../miasto/kowale-poludnie.md), przy ulicy Kilińskiego, niedaleko Dworca Fabrycznego i centrów [Continuum](../frakcje/continuum.md).
 
 ## Znane postacie
-- (jeszcze nikt)
+- Dr Teresa Wilk – matematyczka z Wydziału Fizyki Technicznej, Informatyki i Matematyki Stosowanej, 51 lat; recenzuje „po staremu”, z blokiem w kratkę i ołówkiem (szkic; [Siedem wierzchołków](../historie/epizody/siedem-wierzcholkow.md))
 
 ## Historia
 Politechnika jest starsza niż korporacje, z którymi dziś współpracuje. Przez dekady uczyła inżynierów tak samo: matematyka, fizyka, projekt, egzamin. Narzędzia AI weszły do dydaktyki stopniowo, najpierw jako pomoc, potem jako coś, bez czego studenci nie umieli już zacząć zadania. Powrót do twardych umiejętności nie był decyzją rektora, tylko odpowiedzią kadry na absolwentów, których pracodawcy zaczęli odsyłać.

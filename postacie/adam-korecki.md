@@ -1,7 +1,7 @@
 ---
 typ: postac
 status: kanon
-powiazania: [../miasto/olszyny.md, ../instytucje/uniwersytet.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../frakcje/kredo.md]
+powiazania: [../miasto/olszyny.md, ../instytucje/uniwersytet.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../historie/epizody/siedem-wierzcholkow.md]
 ---
 
 # Adam Korecki
@@ -23,7 +23,7 @@ Karierę zaczynał od klasycznej kombinatoryki ekstremalnej: ile krawędzi może
 
 Przyszło co innego. Kilkanaście lat temu odkrył, że jego narzędzia przydają się w praktyce. Wykrywanie społeczności w wielkich grafach, przepływy w sieciach i podziały grafu na spójne części okazały się dokładnie tym, czego potrzebują firmy. Dziś jego zespół współpracuje z [Civitas Systems](../frakcje/civitas-systems.md) przy modelach przepływu ruchu w sieci ulic i z [Lumenem](../frakcje/lumen.md) przy analizie grafu znajomości użytkowników. Adam mówi o tym z dumą: czysta matematyka wreszcie komuś służy.
 
-Od kilku lat publikuje głównie prace pisane z systemami AI, które proponują hipotezy, szukają kontrprzykładów i generują formalne dowody. Adam wybiera problemy, nadzoruje i podpisuje. Uważa, że to przyszłość matematyki i mówi to na każdym wydziałowym zebraniu.
+Od kilku lat publikuje głównie prace pisane z systemami AI, które proponują hipotezy, szukają kontrprzykładów i generują formalne dowody. Adam wybiera problemy, nadzoruje i podpisuje. Prace zespołu prowadzą doktoranci; Adam jest ostatnim autorem i patrzy „głównie na kierunek” oraz na to, czy wyniki przydadzą się partnerowi, a dowodów nie sprawdza. Wśród tych prac są artykuły dla Civitas o pokryciu miejskiej sieci czujników. Uważa, że to przyszłość matematyki i mówi to na każdym wydziałowym zebraniu.
 
 Na wydziale odpowiada za współpracę z biznesem: staże, granty, wspólne projekty. Dla wielu studentów to najcenniejszy człowiek na uczelni, bo po jego seminarium łatwiej o pracę. Część studentów uważa jednak jego entuzjazm za żenujący, a jego samego za szkodnika: kogoś, kto sprzedaje uczelnię i studentów firmom, które według nich już i tak rządzą światem.
 
@@ -47,4 +47,4 @@ Adam nic jej nie powiedział. Tłumaczy sobie, że to tylko rozmowy, że niepotr
 - Córka – chodzi do szkoły razem z córką [Adrianny Zawadzkiej](../postacie/adrianna-zawadzka.md)
 
 ## Występuje w
-- (jeszcze nigdzie)
+- [Siedem wierzchołków](../historie/epizody/siedem-wierzcholkow.md) – epizod (2033-02)

@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md, ../miasto/srodmiescie.md, ../miasto/skarpa.md]
+powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md, ../miasto/srodmiescie.md, ../miasto/skarpa.md, ../historie/epizody/siedem-wierzcholkow.md]
 rodzaj: uczelnia
 wlasnosc: publiczna
 ---
@@ -54,6 +54,9 @@ Gmach główny i większość wydziałów są w [Śródmieściu](../miasto/srodm
 - [Adam Korecki](../postacie/adam-korecki.md) – profesor matematyki, pełnomocnik wydziału do spraw współpracy z biznesem
 - [Ida Jarosz](../postacie/ida-jarosz.md) – absolwentka socjologii; pracę dyplomową pisała o komentarzach mieszkańców na Lumenie
 - Witold Rymkiewicz – profesor logiki w Instytucie Filozofii; egzaminuje ustnie, ma najniższą zdawalność na wydziale (szkic; strona postaci do zrobienia)
+
+## Historie
+- [Siedem wierzchołków](../historie/epizody/siedem-wierzcholkow.md) – recenzentka z Politechniki obala lemat z pracy zespołu Adama Koreckiego (2033-02)
 
 ## Artefakty
 - [Podsumowanie sesji zimowej – rekomendacje](../artefakty/witold-rymkiewicz/podsumowanie-sesji-zimowej.md) – automatyczny mail z Asystenta Jakości Kształcenia do prof. Rymkiewicza (2033-02)

@@ -130,3 +130,4 @@ Wjazdy z obwodnicy do centrum: główny – z ronda przy Węźle Kowale Południ
 - Ewa Korecka, żona [Adama Koreckiego](../postacie/adam-korecki.md) – księgowa w [Continuum](../frakcje/continuum.md) (według strony [Adrianny Zawadzkiej](../postacie/adrianna-zawadzka.md)).
 - Córki Koreckich i Zawadzkich – ta sama szkoła, do ustalenia.
 - Młodszy brat [Klaudii Mróz](../postacie/klaudia-mroz.md) – liceum, do ustalenia.
+- Dr Teresa Wilk ([Siedem wierzchołków](../historie/epizody/siedem-wierzcholkow.md)) – [Politechnika](../instytucje/politechnika.md). (szkic)

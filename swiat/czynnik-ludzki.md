@@ -1,7 +1,7 @@
 ---
 typ: zjawisko
 status: szkic
-powiazania: [../frakcje/continuum.md, ../frakcje/lumen.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../postacie/adrianna-zawadzka.md, ../postacie/ida-jarosz.md, ../postacie/klaudia-mroz.md, ../instytucje/uniwersytet.md, ../instytucje/politechnika.md]
+powiazania: [../frakcje/continuum.md, ../frakcje/lumen.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../postacie/adrianna-zawadzka.md, ../postacie/ida-jarosz.md, ../postacie/klaudia-mroz.md, ../instytucje/uniwersytet.md, ../instytucje/politechnika.md, ../historie/epizody/siedem-wierzcholkow.md]
 ---
 
 # Czynnik ludzki
@@ -43,7 +43,7 @@ Ten sam bezpiecznik działa jednak tylko wtedy, gdy człowiek ma czas, wiedzę i
 - Księgowość Continuum – Ewa Korecka nadzoruje systemy AI, a jej dział pilotuje pełną automatyzację. Tam czynnik ludzki może po prostu zniknąć.
 - Szkoły – dawni nauczyciele jako „opiekunowie grup”, a treści i oceny od tutora Mentory, nadzorowane wyrywkowo.
 - [Servo](../frakcje/servo.md) – operatorzy wsparcia zdalnego, którzy przejmują roboty tylko wtedy, gdy te same o to poproszą.
-- Uczelnie – na [Uniwersytecie](../instytucje/uniwersytet.md) AI pisze teksty i proponuje dowody, a podpisuje je człowiek. [Politechnika](../instytucje/politechnika.md) z hasłem *Trust the process* próbuje kształcić ludzi, którzy będą umieli powiedzieć „nie”.
+- Uczelnie – na [Uniwersytecie](../instytucje/uniwersytet.md) AI pisze teksty i proponuje dowody, a podpisuje je człowiek. [Politechnika](../instytucje/politechnika.md) z hasłem *Trust the process* próbuje kształcić ludzi, którzy będą umieli powiedzieć „nie”. W czasopismach naukowych recenzje porównuje Asystent Redakcyjny, a recenzent, który sprawdza dowód na kartce, nie nadąża za poprawkami pisanymi przez AI ([Siedem wierzchołków](../historie/epizody/siedem-wierzcholkow.md)).
 
 ## Zob. też
 - [Scenariusz „Co jeśli AI orzeka w prostych sprawach”](../scenariusze/ai-orzeka.md) – ten sam mechanizm w sądzie (poza kanonem).
