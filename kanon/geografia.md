@@ -90,6 +90,7 @@ Wjazdy z obwodnicy do centrum: główny – z ronda przy Węźle Kowale Południ
 
 ### [Śródmieście](../miasto/srodmiescie.md)
 - Zabytkowe budynki i kamienice, ratusz, główne urzędy, Uniwersytet, centrum biznesowe. Najwyższe ceny mieszkań za metr kwadratowy.
+- [Kolegium Jezuitów](../instytucje/kolegium-jezuitow.md) – stary gmach przy kościele jezuitów, kilka ulic od ratusza. (szkic)
 
 ### [Skarpa](../miasto/skarpa.md)
 - Dzielnica z tradycjami: stare, ale eleganckie bloki, osiedla willowe, dużo zieleni, instytuty Uniwersytetu.

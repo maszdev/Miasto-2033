@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: kanon
-powiazania: [../miasto/rzeka.md, ../miasto/radowice.md, ../miasto/skarpa.md, ../miasto/kowale-polnoc.md, ../miasto/kowale-poludnie.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../instytucje/uniwersytet.md]
+powiazania: [../miasto/rzeka.md, ../miasto/radowice.md, ../miasto/skarpa.md, ../miasto/kowale-polnoc.md, ../miasto/kowale-poludnie.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../instytucje/uniwersytet.md, ../instytucje/kolegium-jezuitow.md]
 ---
 
 # Śródmieście
@@ -24,6 +24,7 @@ Na końcu Alei Kościuszki stoi Most Flisaków, potocznie „Nowy Most”: podwi
 ## Jak System jest tu obecny
 - **Ratusz.** Zleceniodawca [Civitas](../frakcje/civitas-systems.md): formalnie decyduje o Mieście, faktycznie zależy od danych i wiedzy firmy. Sprawy urzędowe załatwia się na czacie w [Lumenie](../frakcje/lumen.md), więc wielka sala obsługi mieszkańców stoi w większości pusta. Okienek czynnych jest kilka. Przychodzą do nich głównie starsi ludzie i ci, którym automat odmówił.
 - **Centrum biznesowe.** Biurowce, w których korporacje mają lokalne biura. Pracuje w nich mniej ludzi, niż wskazywałaby liczba pięter.
+- **Kolegium Jezuitów.** W starym gmachu przy kościele jezuitów, kilka ulic od ratusza, działa [Kolegium Jezuitów](../instytucje/kolegium-jezuitow.md): szkoła bez AI-tutorów, z łaciną i jawnym rankingiem, na którą czeka kolejka chętnych.
 - **Kamienice.** Najgęstsza sieć kamer w Mieście. Część zamontowano dyskretnie, w latarniach i na dachach, żeby nie psuć widoku zabytków.
 
 ## Kto tu żyje / bywa

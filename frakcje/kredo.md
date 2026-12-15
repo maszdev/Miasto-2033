@@ -17,7 +17,7 @@ Kredo przedstawia się jako narzędzie zaufania: „żeby uczciwi ludzie nie pł
 Niewielka, dobrze opłacana kadra analityków i prawników. Model oceny jest tajemnicą handlową. Nikt spoza firmy, a według plotek także nikt w firmie, nie potrafi dokładnie wyjaśnić, dlaczego konkretna osoba ma taki, a nie inny wynik.
 
 ## Metody działania
-- Łączenie danych z wielu źródeł: aktywności w mediach społecznościowych, płatności, przemieszczania się, wyników edukacyjnych, użytkowania urządzeń domowych.
+- Łączenie danych z wielu źródeł: aktywności w mediach społecznościowych, płatności, przemieszczania się, wyników edukacyjnych, użytkowania urządzeń domowych. Wyniki edukacyjne to dane z [Mentory](../frakcje/mentora.md), ale także wyniki niezależnych testów, np. międzynarodowych badań w rodzaju PISA.
 - Wynik widoczny w aplikacji jako jedna liczba, z poradami „jak poprawić swój wynik”.
 - Konsekwencje: niski wynik oznacza wyższe raty, odmowę najmu, odrzucone podania o pracę. Ludzie zaczynają zachowywać się tak, jak według nich chce algorytm, choć nikt im tego nie kazał.
 - Poza tym nic nie jest pewne. Ludzie spekulują: że z niskim wynikiem dłużej czeka się na lekarza, że kamery częściej „zauważają”, że wizy i loty jakoś się komplikują. Kredo zaprzecza, a dowodów brak, bo każdy przypadek da się wyjaśnić inaczej. Właśnie ta niepewność dyscyplinuje skuteczniej niż jawna kara.

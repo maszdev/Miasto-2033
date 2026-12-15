@@ -29,6 +29,7 @@ status: kanon
 - **Instytut Filozofii** – instytut Uniwersytetu w starej willi na Skarpie. → [Uniwersytet](../instytucje/uniwersytet.md), [Skarpa](../miasto/skarpa.md)
 - **Kilińskiego** – oś obu Kowali: od targowiska przez Kowale Południe, obok Politechniki i Dworca Fabrycznego, do centrów Continuum. → [Geografia](geografia.md)
 - **Kładka Zimorodków** – kładka pieszo-rowerowa z Radowic, na wysokości stadionu, na łąki lewego brzegu; nazwę zaproponowały dzieci w szkolnym konkursie. → [Rzeka](../miasto/rzeka.md)
+- **Kolegium Jezuitów im. św. Stanisława Kostki** – katolicka szkoła podstawowa i liceum w Śródmieściu; uczy bez Mentory, z łaciną, dysputą i jawnym rankingiem. (szkic) → [Kolegium Jezuitów](../instytucje/kolegium-jezuitow.md)
 - **Kowale Południe** – dawna dzielnica przemysłowa: czynne fabryki, lofty w starych halach, nowe osiedla i bloki z wielkiej płyty. (szkic) → [Kowale Południe](../miasto/kowale-poludnie.md)
 - **Kowale Północ** – stara robotnicza dzielnica poza centrum: kamienice z szopami na podwórkach, niskie bloki z XX wieku i duże targowisko z halami. → [Kowale Północ](../miasto/kowale-polnoc.md)
 - **Kredo** – prywatna firma *social scoringu*; jej wynik decyduje o dostępie do kredytu, mieszkania i pracy. → [Kredo](../frakcje/kredo.md)
