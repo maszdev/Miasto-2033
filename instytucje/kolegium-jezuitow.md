@@ -18,8 +18,7 @@ W praktyce oznacza to łacinę od piątej klasy, retorykę i comiesięczne dyspu
 Szkoła nie korzysta z [Mentory](../frakcje/mentora.md). Uczą i oceniają nauczyciele.
 
 ## Struktura i ludzie
-**Kadra.** Jezuitów jest w szkole trzech: dyrektor, ojciec duchowny i jeden z łacinników. Resztę grona tworzą świeccy. Wielu z nich uczyło kiedyś w szkołach publicznych i odeszło, kiedy ich etaty zamieniono na licencje Mentory. Kolegium płaci im mniej niż daje możliwość udzielania korepetycji w Olszynach, ale dostają coś, czego korepetycje nie dają: poczucie sensu, kontakt ze zdyscyplinowaną, skoncentrowaną i 
-ciężko pracującą klasą. 
+**Kadra.** Jezuitów jest w szkole trzech: dyrektor, ojciec duchowny i jeden z łacinników. Resztę grona tworzą świeccy. Wielu z nich uczyło kiedyś w szkołach publicznych i odeszło, kiedy ich etaty zamieniono na licencje Mentory. Kolegium płaci im mniej, niż zarobiliby na korepetycjach w Olszynach, ale dostają coś, czego korepetycje nie dają: poczucie sensu i zdyscyplinowaną, skoncentrowaną, ciężko pracującą klasę.
 
 **Rodzice.** Część wybiera Kolegium z przekonania, religijnego albo pedagogicznego. Część dlatego, że to najlepsza szkoła w Mieście i taki adres dobrze wygląda w życiorysie dziecka. Na dniu otwartym trudno odróżnić jednych od drugich.
 
