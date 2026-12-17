@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../miasto/srodmiescie.md, ../frakcje/mentora.md, ../frakcje/kredo.md, ../frakcje/lumen.md, ../instytucje/politechnika.md, ../artefakty/kolegium-jezuitow/statut.md]
+powiazania: [../miasto/srodmiescie.md, ../frakcje/mentora.md, ../frakcje/kredo.md, ../frakcje/lumen.md, ../instytucje/politechnika.md, ../artefakty/kolegium-jezuitow/statut.md, ../postacie/bartlomiej-konarski.md, ../postacie/marta-lisowska.md]
 rodzaj: szkoła
 wlasnosc: prywatna
 ---
@@ -13,16 +13,17 @@ wlasnosc: prywatna
 ## Czym jest i czemu służy
 Kolegium to zespół szkół prowadzony przez zakon jezuitów: szkoła podstawowa i liceum ogólnokształcące. Realizuje państwową podstawę programową i własny program, który odwołuje się do *Ratio Studiorum*, jezuickiego porządku nauczania z 1599 roku. Statut ([artefakt](../artefakty/kolegium-jezuitow/statut.md)) streszcza go jednym zdaniem: najpierw formować umysł, potem dawać mu narzędzia.
 
-W praktyce oznacza to łacinę od czwartej klasy, retorykę i comiesięczne dysputy w liceum, teatr szkolny, sprawdziany pisane odręcznie w klasie i egzamin wstępny, na który nie wolno wnieść żadnego urządzenia. Do pierwszej klasy liceum uczniowie uczą się bez AI. W starszych klasach AI pojawia się jako przedmiot: uczniowie sprawdzają jej odpowiedzi i szukają w nich błędów. Dzień kończy się krótkim rachunkiem sumienia (*examen*). Telefony uczniowie oddają przy wejściu.
+W praktyce oznacza to łacinę od piątej klasy, retorykę i comiesięczne dysputy w liceum, teatr szkolny, sprawdziany pisane odręcznie w klasie i egzamin wstępny, na który nie wolno wnieść żadnego urządzenia. Do pierwszej klasy liceum uczniowie uczą się bez AI. W starszych klasach AI pojawia się jako przedmiot: uczniowie sprawdzają jej odpowiedzi i szukają w nich błędów. Dzień kończy się krótkim rachunkiem sumienia (*examen*). Telefony uczniowie oddają przy wejściu.
 
 Szkoła nie korzysta z [Mentory](../frakcje/mentora.md). Uczą i oceniają nauczyciele.
 
 ## Struktura i ludzie
-**Kadra.** Jezuitów jest w szkole trzech: dyrektor, ojciec duchowny i jeden z łacinników. Resztę grona tworzą świeccy. Wielu z nich uczyło kiedyś w szkołach publicznych i odeszło, kiedy ich etaty zamieniono na licencje Mentory. Kolegium płaci im mniej niż korepetycje w Olszynach, ale daje im to, czego korepetycje nie dają: całą klasę i kilka lat z tymi samymi uczniami.
+**Kadra.** Jezuitów jest w szkole trzech: dyrektor, ojciec duchowny i jeden z łacinników. Resztę grona tworzą świeccy. Wielu z nich uczyło kiedyś w szkołach publicznych i odeszło, kiedy ich etaty zamieniono na licencje Mentory. Kolegium płaci im mniej niż daje możliwość udzielania korepetycji w Olszynach, ale dostają coś, czego korepetycje nie dają: poczucie sensu, kontakt ze zdyscyplinowaną, skoncentrowaną i 
+ciężko pracującą klasą. 
 
 **Rodzice.** Część wybiera Kolegium z przekonania, religijnego albo pedagogicznego. Część dlatego, że to najlepsza szkoła w Mieście i taki adres dobrze wygląda w życiorysie dziecka. Na dniu otwartym trudno odróżnić jednych od drugich.
 
-**Uczniowie.** Większość płaci czesne. Kilkunastu w każdym roczniku ma stypendium, które dostali za egzamin wstępny i rozmowę. Stypendyści przyjeżdżają z całego Miasta, także z Kowali i Radowic. Pierwszego dnia w szkole dowiadują się, że ranking jest jawny.
+**Uczniowie.** Większość płaci czesne. Kilkunastu w każdym roczniku ma stypendium, które dostali za egzamin wstępny i rozmowę. Stypendyści przyjeżdżają z całego Miasta, także z Kowali i Radowic. Większość z nich trafia do licealnej grupy łaciny „od podstaw”. Żeby nie startowali w rankingu ze stratą, ich oceny z łaciny w pierwszej klasie się nie liczą. Na tablicy w holu w rubryce „łacina” mają przy nazwisku kreskę. Wszyscy wiedzą, co ona znaczy.
 
 ## Jak System jest tu obecny
 - **Kredo.** Uczniowie Kolegium nie mają „profilu potencjału”, bo nie mają Mentory. [Kredo](../frakcje/kredo.md) widzi za to wyniki niezależnych testów, a w nich szkoła wypada wysoko. Szkoła, która odrzuca ocenianie przez algorytm, wychowuje absolwentów cenionych przez algorytm.
@@ -43,10 +44,11 @@ W gronie trwa cichy spór o to, ile AI wpuścić do starszych klas i czy szkoła
 - [Śródmieście](../miasto/srodmiescie.md), w starym gmachu kolegium przy kościele jezuitów, kilka ulic od ratusza.
 
 ## Znane postacie
-- (do uzupełnienia: dyrektor-jezuita, świecka nauczycielka)
+- [o. Bartłomiej Konarski SJ](../postacie/bartlomiej-konarski.md) – dyrektor, były programista; uczy logiki
+- [Marta Lisowska](../postacie/marta-lisowska.md) – nauczycielka matematyki, niewierząca; przyszła ze szkoły publicznej, w której etaty zastąpiła Mentora
 
 ## Artefakty
 - [Statut (fragmenty)](../artefakty/kolegium-jezuitow/statut.md) – tekst jednolity z września 2032 (szkic)
 
 ## Historia
-Kolegium istnieje od dziesięcioleci, długo jako jedna z kilku zwykłych szkół katolickich w Mieście. Zmieniało się stopniowo. Najpierw zrezygnowało z Mentory, kiedy inne szkoły kupowały pełne licencje, bo jezuici mieli jeszcze nauczycieli i nie chcieli ich zwalniać. Potem przywróciło łacinę jako przedmiot obowiązkowy, zakazało telefonów na lekcjach i wróciło do sprawdzianów pisanych odręcznie. Każdą z tych zmian rodzice przyjmowali z niepokojem, a kilka lat później chwalili. Na początku lat 30. jezuici zaczęli budować wokół takich szkół sieć i nazywać ich program nawiązaniem do *Ratio Studiorum*. W Kolegium to, co sieć zapisała, od dawna było codziennością.
+Kolegium istnieje od dziesięcioleci, długo jako jedna z kilku zwykłych szkół katolickich w Mieście. Zmieniało się stopniowo. Najpierw zrezygnowało z Mentory, kiedy inne szkoły kupowały pełne licencje, bo jezuici mieli jeszcze nauczycieli i nie chcieli ich zwalniać. Potem przywróciło łacinę jako przedmiot obowiązkowy, zakazało telefonów na lekcjach i wróciło do sprawdzianów pisanych odręcznie. Każdą z tych zmian rodzice przyjmowali z niepokojem, a kilka lat później chwalili. Na początku lat 30. jezuici zaczęli budować sieć takich szkół i nazywać ich program nawiązaniem do *Ratio Studiorum*. W Kolegium to, co sieć zapisała, od dawna było codziennością.

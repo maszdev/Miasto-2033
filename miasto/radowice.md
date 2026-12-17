@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: kanon
-powiazania: [../miasto/rzeka.md, ../miasto/kowale-poludnie.md, ../miasto/srodmiescie.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../instytucje/uniwersytet-przyrodniczy.md]
+powiazania: [../miasto/rzeka.md, ../miasto/kowale-poludnie.md, ../miasto/srodmiescie.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../instytucje/uniwersytet-przyrodniczy.md, ../postacie/marta-lisowska.md]
 ---
 
 # Radowice
@@ -32,6 +32,7 @@ Są tu też miejsca, do których przyjeżdża całe Miasto: stadion miejski, zoo
 
 ## Kto tu żyje / bywa
 - Mieszkańcy dużych osiedli: wszyscy po trochu, bez wyraźnego profilu. Starsi w blokach z płyty, młode rodziny w nowych budynkach na południu.
+- [Marta Lisowska](../postacie/marta-lisowska.md) – nauczycielka matematyki w Kolegium Jezuitów; mieszka z synem w bloku z płyty przy Alei Solidarności.
 - Kibice w dni meczów, rodziny z dziećmi w weekendy w zoo, biegacze i rowerzyści przy stadionie i na kładce, podróżni na Dworcu Głównym.
 
 ## Szczeliny

@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: kanon
-powiazania: [../miasto/rzeka.md, ../miasto/radowice.md, ../miasto/skarpa.md, ../miasto/kowale-polnoc.md, ../miasto/kowale-poludnie.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../instytucje/uniwersytet.md, ../instytucje/kolegium-jezuitow.md]
+powiazania: [../miasto/rzeka.md, ../miasto/radowice.md, ../miasto/skarpa.md, ../miasto/kowale-polnoc.md, ../miasto/kowale-poludnie.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../instytucje/uniwersytet.md, ../instytucje/kolegium-jezuitow.md, ../postacie/bartlomiej-konarski.md]
 ---
 
 # Śródmieście
@@ -31,6 +31,7 @@ Na końcu Alei Kościuszki stoi Most Flisaków, potocznie „Nowy Most”: podwi
 - Zamożni mieszkańcy kamienic i ich krótkoterminowi sąsiedzi.
 - Urzędnicy, pracownicy biurowców, studenci i pracownicy Uniwersytetu, turyści.
 - Mieszkańcy Kowali, którzy przechodzą Tunelem do pracy albo do pociągu.
+- [o. Bartłomiej Konarski](../postacie/bartlomiej-konarski.md) – dyrektor Kolegium Jezuitów; mieszka w domu zakonnym przy kościele.
 
 ## Szczeliny
 (do uzupełnienia)

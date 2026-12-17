@@ -44,9 +44,11 @@ Kolegium przywiązuje szczególną wagę do:
 **Rozdział III. Organizacja nauczania**
 
 § 7.
-1. Łacina jest przedmiotem obowiązkowym od klasy czwartej szkoły podstawowej do końca liceum.
-2. Retoryka jest przedmiotem obowiązkowym w liceum. Raz w miesiącu odbywa się dysputa, w której uczniowie bronią wylosowanego stanowiska.
-3. Każdy uczeń bierze udział w co najmniej jednym przedstawieniu teatru szkolnego w ciągu cyklu kształcenia.
+1. Łacina jest przedmiotem obowiązkowym od klasy piątej szkoły podstawowej do końca liceum.
+2. Uczniowie przyjęci do szkoły podstawowej w trakcie nauki uczestniczą w kursie wyrównawczym z łaciny.
+3. W liceum łacina jest nauczana w dwóch grupach: kontynuacji oraz od podstaw. Grupa od podstaw ma w klasie pierwszej zwiększony wymiar godzin.
+4. Retoryka jest przedmiotem obowiązkowym w liceum. Raz w miesiącu odbywa się dysputa, w której uczniowie bronią wylosowanego stanowiska.
+5. Każdy uczeń bierze udział w co najmniej jednym przedstawieniu teatru szkolnego w ciągu cyklu kształcenia.
 
 § 8. *Narzędzia*
 1. Narzędzia sztucznej inteligencji wprowadza się do nauczania stopniowo i dopiero wtedy, gdy uczeń opanował podstawy, których te narzędzia dotyczą.
@@ -71,7 +73,8 @@ Kolegium przywiązuje szczególną wagę do:
 § 17.
 1. Kolegium uznaje zdrową rywalizację w nauce i w sporcie (*aemulatio*), połączoną z docenianiem wysiłku i wytrwałości w dążeniu do celu, za ważny element formowania charakteru.
 2. Na koniec każdego semestru Kolegium ogłasza ranking uczniów w każdej klasie. Ranking obejmuje wyniki w nauce i ocenę z zachowania.
-3. Ranking ogłasza się na tablicy w holu głównym. Kolegium nie publikuje go w mediach społecznościowych.
+3. W klasie pierwszej liceum oceny z łaciny uczniów grupy od podstaw nie są uwzględniane w rankingu.
+4. Ranking ogłasza się na tablicy w holu głównym. Kolegium nie publikuje go w mediach społecznościowych.
 
 **Rozdział VIII. Uczniowie**
 
