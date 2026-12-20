@@ -142,6 +142,16 @@ To słownik naszych czasów, z których wyrasta świat 2033. Słownik samego św
 - **W Mieście:** codzienne ryzyko, którego nikt już nie zauważa – i powód, dla którego Ida weryfikuje odpowiedzi chatbota urzędu.
 - **Źródła:** [Cambridge English](https://www.cambridgeenglish.org/news/view/hallucinate-is-cambridge-dictionarys-word-of-the-year-2023), [University of Cambridge](https://www.cam.ac.uk/research/news/cambridge-dictionary-names-hallucinate-word-of-the-year-2023)
 
+## 2022
+
+### goblin mode (Oxford – słowo roku)
+- **Status:** oficjalne słowo roku, po raz pierwszy wybrane w głosowaniu publicznym (ok. 93% z ponad 300 tys. głosów)
+- **Ogłoszone:** 5.12.2022
+- **Definicja Oxfordu:** zachowanie bezwstydnie wygodne, leniwe, niechlujne albo zachłanne, zwykle w sposób odrzucający normy i oczekiwania społeczne.
+- **Kontekst:** rozpowszechniło się po pandemii, jako odmowa powrotu do „produktywnej” normalności. Pokrewne: *brain rot* używane z autoironią, *bed rotting* (dzień w łóżku z telefonem, pokazywany w sieci bez wstydu).
+- **W Mieście:** duma z tego, co krytycy nazywają upadkiem. Bezpośredni przodek trendu [„Strumień łatwych nagród”](../historie/znaki-czasu/strumien-latwych-nagrod.md) (2032): „Tak. I co z tego?”.
+- **Źródła:** [Oxford Languages](https://languages.oup.com/word-of-the-year/2022/)
+
 ## 2020
 
 ### doomscrolling

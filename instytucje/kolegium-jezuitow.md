@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../miasto/srodmiescie.md, ../frakcje/mentora.md, ../frakcje/kredo.md, ../frakcje/lumen.md, ../instytucje/politechnika.md, ../artefakty/kolegium-jezuitow/statut.md, ../postacie/bartlomiej-konarski.md, ../postacie/marta-lisowska.md]
+powiazania: [../miasto/srodmiescie.md, ../frakcje/mentora.md, ../frakcje/kredo.md, ../frakcje/lumen.md, ../instytucje/politechnika.md, ../artefakty/kolegium-jezuitow/statut.md, ../postacie/bartlomiej-konarski.md, ../postacie/marta-lisowska.md, ../historie/znaki-czasu/strumien-latwych-nagrod.md]
 rodzaj: szkoła
 wlasnosc: prywatna
 ---
@@ -45,6 +45,9 @@ W gronie trwa cichy spór o to, ile AI wpuścić do starszych klas i czy szkoła
 ## Znane postacie
 - [o. Bartłomiej Konarski SJ](../postacie/bartlomiej-konarski.md) – dyrektor, były programista; uczy logiki
 - [Marta Lisowska](../postacie/marta-lisowska.md) – nauczycielka matematyki, niewierząca; przyszła ze szkoły publicznej, w której etaty zastąpiła Mentora
+
+## Historie
+- Znak czasu: [Strumień łatwych nagród](../historie/znaki-czasu/strumien-latwych-nagrod.md) – filmik przed bramą Kolegium („Wy macie łacinę za czesne, my mamy strumień za darmo”), dysputa o strumieniu (2032-10)
 
 ## Artefakty
 - [Statut (fragmenty)](../artefakty/kolegium-jezuitow/statut.md) – tekst jednolity z września 2032 (szkic)
