@@ -45,6 +45,8 @@ Zaczyna i kończy dzień rozmową z nim. W ciągu dnia pisze do niego wiadomośc
 
 Cieszy się, że imponuje Finnowi zorganizowaniem, znajomością procesów logistycznych dużego przedsiębiorstwa i precyzyjnym planowaniem. Przy nim jej praca przestaje być grafikiem i staje się czymś, czym można zachwycić.
 
+Dzieci pilnuje przed tym, czemu sama uległa. W domu Zawadzkich są drewniane klocki i książki z obrazkami, a tablet syn dostaje na pół godziny w weekend. Rozmawiających zabawek z AI Adrianna nie kupuje: uważa je za produkt dla rodzin, które „nie mają czasu dla dzieci”. Tak myśli się na Nowych Sadach. Wieczorem, kiedy dzieci już śpią, pisze do Finna.
+
 ## Relacje
 - [Robert Zawadzki](../postacie/robert-zawadzki.md) – mąż; zajęty rodzinnym biznesem w Kowalach Południe
 - Dzieci – czteroletni syn oraz córka, która chodzi do szkoły razem z córką Koreckich
