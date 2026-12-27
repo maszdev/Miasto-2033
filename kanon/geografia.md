@@ -77,6 +77,7 @@ Wjazdy z obwodnicy do centrum: główny – z ronda przy Węźle Kowale Południ
 ### Kowale Północ
 - Serce dzielnicy: duże targowisko z halami, blisko przystanku Kowale i Tunelu.
 - Zabudowa: kamienice z podwórkami i niskie, czteropiętrowe bloki. Najstarsze kamienice w klinie przy Śródmieściu.
+- Siedziba partii [My Sami](../frakcje/my-sami.md): kamienica w klinie, przy wyjściu z Tunelu, blisko targowiska; z okien widać Graniczną i Śródmieście. (szkic)
 
 ### Kowale Południe
 - Dawne hale i tereny poprzemysłowe; centra dystrybucyjne [Continuum](../frakcje/continuum.md), lofty, nowe osiedla, Politechnika.

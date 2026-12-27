@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md, ../miasto/srodmiescie.md, ../artefakty/ida-jarosz/zgloszenie-latarnie.md, ../frakcje/civitas-systems.md, ../historie/znaki-czasu/szesnascie-godzin.md]
+powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md, ../miasto/srodmiescie.md, ../artefakty/ida-jarosz/zgloszenie-latarnie.md, ../frakcje/civitas-systems.md, ../historie/znaki-czasu/szesnascie-godzin.md, ../frakcje/my-sami.md]
 ---
 
 # Kowale Północ
@@ -18,6 +18,7 @@ Sercem dzielnicy jest duże targowisko. Z czasem postawiono przy nim hale. Targo
 - **Latarnie według harmonogramu.** Zimą na części ulic latarnie gasną o 22, a czasem wcześniej, bo harmonogram [Civitas](../frakcje/civitas-systems.md) uznaje, że później ruch jest za mały. Przy nowych blokach na sąsiedniej ulicy świecą całą noc. Kto wraca z późnej zmiany, idzie od przystanku po ciemku. Skargi trafiają do urzędu przez czat Lumenu. ([artefakt](../artefakty/ida-jarosz/zgloszenie-latarnie.md))
 
 ## Kto tu żyje / bywa
+- Partia [My Sami](../frakcje/my-sami.md) – siedziba w kamienicy w klinie, przy wyjściu z Tunelu; wieczorne kursy „bez aplikacji”.
 - [Ida Jarosz](../postacie/ida-jarosz.md) – mieszka z rodzicami.
 - [Grzegorz Pietrzak](../postacie/grzegorz-pietrzak.md) – hydraulik, mieszka w kamienicy po rodzicach, majsterkuje w garażu w podwórku.
 - [Leon Kubacki](../postacie/leon-kubacki.md) – emerytowany dyspozytor sieci ciepłowniczej, mieszka sam w kamienicy; codziennie chodzi na targowisko.

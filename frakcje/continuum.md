@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: szkic
-powiazania: [../frakcje/servo.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../miasto/kowale-poludnie.md, ../postacie/adrianna-zawadzka.md, ../postacie/adam-korecki.md, ../swiat/czynnik-ludzki.md]
+powiazania: [../frakcje/servo.md, ../frakcje/civitas-systems.md, ../frakcje/lumen.md, ../miasto/kowale-poludnie.md, ../postacie/adrianna-zawadzka.md, ../postacie/adam-korecki.md, ../swiat/czynnik-ludzki.md, ../frakcje/my-sami.md]
 rodzaj: korporacja
 legalnosc: legalna
 ---

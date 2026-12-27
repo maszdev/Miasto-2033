@@ -8,7 +8,9 @@ status: kanon
 | Rok | Wydarzenie | Strona | Status |
 |-----|------------|--------|--------|
 | 1995 | Publikacja manifestu Teda Kaczyńskiego | [Świat](../README.md) | kanon |
+| 2029 | Komitet obywatelski „My Sami”, wyrosły z seminarium Szkoły Skarpy, wprowadza do rady Miasta jedną radną, Bożenę Rataj | [My Sami](../frakcje/my-sami.md) | szkic |
 | 2030-11 | „Czarny wtorek”: po nieudanej aktualizacji Lumen nie działa przez szesnaście godzin; w Mieście stają urzędy, przychodnie, szkoły i dostawy. Po awarii Miasto dodaje logowanie do usług urzędowych przez państwową aplikację z dowodem | [Szesnaście godzin](../historie/znaki-czasu/szesnascie-godzin.md) | szkic |
+| 2031 | My Sami rejestrują się jako partia i przystępują do międzynarodowego parasola PAUH; na murach w Mieście pojawia się pierwszy podpis „Ludd” | [My Sami](../frakcje/my-sami.md) | szkic |
 | 2032-10 | „Strumień łatwych nagród”: zagraniczny influencer Nate Easy odpowiada krytykom „Tak. I co z tego?”; trend #strumień obiega sieć, także w Mieście | [Strumień łatwych nagród](../historie/znaki-czasu/strumien-latwych-nagrod.md) | szkic |
 | 2033 | Teraźniejszość świata | [Świat](../README.md) | kanon |
 | 2033-01 | Awaria ogrzewania w kamienicy w Kowalach Północ: aplikacja zarządcy pokazuje, że wszystko działa; naprawa dzięki zaworowi, którego nie ma w żadnym systemie | [Pół obrotu w lewo](../historie/epizody/pol-obrotu-w-lewo.md) | szkic |

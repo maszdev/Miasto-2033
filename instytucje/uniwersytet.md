@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md, ../miasto/srodmiescie.md, ../miasto/skarpa.md, ../historie/epizody/siedem-wierzcholkow.md]
+powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md, ../miasto/srodmiescie.md, ../miasto/skarpa.md, ../historie/epizody/siedem-wierzcholkow.md, ../swiat/szkola-skarpy.md, ../frakcje/my-sami.md]
 rodzaj: uczelnia
 wlasnosc: publiczna
 ---
@@ -41,7 +41,7 @@ Partnerzy z biznesu są obecni na całym Uniwersytecie. Zespół [Adama Koreckie
 ## Napięcia i opór
 Uniwersytet jest polem walki idei i różnych stronnictw:
 - **biznes:** partnerzy, granty, staże, obietnica dobrej pracy po studiach,
-- **rebelianci:** studenci i część kadry, dla których uczelnia jest ostatnim miejscem, gdzie można jeszcze myśleć wbrew Systemowi,
+- **rebelianci:** studenci i część kadry, dla których uczelnia jest ostatnim miejscem, gdzie można jeszcze myśleć wbrew Systemowi; najsilniejszym ich nurtem jest [Szkoła Skarpy](../swiat/szkola-skarpy.md), czwartkowe seminarium w Instytucie Filozofii, z którego wyrosła partia [My Sami](../frakcje/my-sami.md),
 - **tradycjonaliści:** obrońcy dawnego modelu uniwersytetu, z wykładem, seminarium i egzaminem ustnym,
 - **urzędnicy:** jedni są na pasku korporacji, inni mają własne motywacje ideologiczne, jeszcze inni są po prostu państwowcami, dla których liczy się instytucja, a nie to, kto za nią płaci.
 

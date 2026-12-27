@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../miasto/srodmiescie.md, ../frakcje/mentora.md, ../frakcje/kredo.md, ../frakcje/lumen.md, ../instytucje/politechnika.md, ../artefakty/kolegium-jezuitow/statut.md, ../postacie/bartlomiej-konarski.md, ../postacie/marta-lisowska.md, ../historie/znaki-czasu/strumien-latwych-nagrod.md]
+powiazania: [../miasto/srodmiescie.md, ../frakcje/mentora.md, ../frakcje/kredo.md, ../frakcje/lumen.md, ../instytucje/politechnika.md, ../artefakty/kolegium-jezuitow/statut.md, ../postacie/bartlomiej-konarski.md, ../postacie/marta-lisowska.md, ../historie/znaki-czasu/strumien-latwych-nagrod.md, ../swiat/szkola-skarpy.md]
 rodzaj: szkoła
 wlasnosc: prywatna
 ---

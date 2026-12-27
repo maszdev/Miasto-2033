@@ -1,7 +1,7 @@
 ---
 typ: zjawisko
 status: szkic
-powiazania: [../frakcje/continuum.md, ../frakcje/lumen.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../postacie/adrianna-zawadzka.md, ../postacie/ida-jarosz.md, ../postacie/klaudia-mroz.md, ../instytucje/uniwersytet.md, ../instytucje/politechnika.md, ../historie/epizody/siedem-wierzcholkow.md]
+powiazania: [../frakcje/continuum.md, ../frakcje/lumen.md, ../frakcje/mentora.md, ../frakcje/servo.md, ../postacie/adrianna-zawadzka.md, ../postacie/ida-jarosz.md, ../postacie/klaudia-mroz.md, ../instytucje/uniwersytet.md, ../instytucje/politechnika.md, ../historie/epizody/siedem-wierzcholkow.md, ../frakcje/my-sami.md, ../swiat/szkola-skarpy.md]
 ---
 
 # Czynnik ludzki
@@ -46,4 +46,5 @@ Ten sam bezpiecznik działa jednak tylko wtedy, gdy człowiek ma czas, wiedzę i
 - Uczelnie – na [Uniwersytecie](../instytucje/uniwersytet.md) AI pisze teksty i proponuje dowody, a podpisuje je człowiek. [Politechnika](../instytucje/politechnika.md) z hasłem *Trust the process* próbuje kształcić ludzi, którzy będą umieli powiedzieć „nie”. W czasopismach naukowych recenzje porównuje Asystent Redakcyjny, a recenzent, który sprawdza dowód na kartce, nie nadąża za poprawkami pisanymi przez AI ([Siedem wierzchołków](../historie/epizody/siedem-wierzcholkow.md)).
 
 ## Zob. też
+- [My Sami](../frakcje/my-sami.md) – partia, która chce rozszerzyć przepisy o czynniku ludzkim na kolejne branże; [Szkoła Skarpy](../swiat/szkola-skarpy.md) opisuje je jako „ekonomię moralną”, która przegrywa.
 - [Scenariusz „Co jeśli AI orzeka w prostych sprawach”](../scenariusze/ai-orzeka.md) – ten sam mechanizm w sądzie (poza kanonem).
