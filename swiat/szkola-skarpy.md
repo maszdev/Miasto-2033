@@ -1,7 +1,7 @@
 ---
 typ: zjawisko
 status: szkic
-powiazania: [../instytucje/uniwersytet.md, ../miasto/skarpa.md, ../frakcje/my-sami.md, ../frakcje/lumen.md, ../frakcje/zgromadzenie-ciszy.md, ../swiat/czynnik-ludzki.md, ../instytucje/kolegium-jezuitow.md]
+powiazania: [../instytucje/uniwersytet.md, ../miasto/skarpa.md, ../frakcje/my-sami.md, ../frakcje/lumen.md, ../frakcje/zgromadzenie-ciszy.md, ../swiat/czynnik-ludzki.md, ../instytucje/kolegium-jezuitow.md, ../historie/znaki-czasu/nieludzie-do-domu.md]
 ---
 
 # Szkoła Skarpy
@@ -49,4 +49,5 @@ Ta sama szkoła żyje z tego, co krytykuje. Seminarium ma grant, rozliczany prze
 - [Kolegium Jezuitów](../instytucje/kolegium-jezuitow.md) – na dysputach uczniowie bronią tez ze Skarpy albo je atakują.
 
 ## Zob. też
+- Znak czasu: [Nieludzie do domu](../historie/znaki-czasu/nieludzie-do-domu.md) – seminarium poświęciło hasłu dwa czwartki (2032)
 - [Czynnik ludzki](../swiat/czynnik-ludzki.md)

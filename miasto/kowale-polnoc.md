@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md, ../miasto/srodmiescie.md, ../artefakty/ida-jarosz/zgloszenie-latarnie.md, ../frakcje/civitas-systems.md, ../historie/znaki-czasu/szesnascie-godzin.md, ../frakcje/my-sami.md]
+powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md, ../miasto/srodmiescie.md, ../artefakty/ida-jarosz/zgloszenie-latarnie.md, ../frakcje/civitas-systems.md, ../historie/znaki-czasu/szesnascie-godzin.md, ../frakcje/my-sami.md, ../historie/znaki-czasu/nieludzie-do-domu.md]
 ---
 
 # Kowale Północ
@@ -25,7 +25,7 @@ Sercem dzielnicy jest duże targowisko. Z czasem postawiono przy nim hale. Targo
 - [Klaudia Mróz](../postacie/klaudia-mroz.md) – operatorka wsparcia zdalnego robotów Servo, mieszka z matką i młodszym bratem; matka handluje na targowisku.
 
 ## Szczeliny
-(do uzupełnienia)
+- **Tu sprzedaje człowiek.** Od 2032 roku na części straganów przy targowisku wiszą odręczne kartki „Tu sprzedaje człowiek”, odmiana hasła [„Nieludzie do domu”](../historie/znaki-czasu/nieludzie-do-domu.md). Napisy w Tunelu i na podwórkach wiszą tygodniami, bo zgłoszenia Civitas z Kowali trafiają na koniec kolejki.
 
 ## Postacie i historie
 - [Ida Jarosz](../postacie/ida-jarosz.md)
@@ -33,6 +33,7 @@ Sercem dzielnicy jest duże targowisko. Z czasem postawiono przy nim hale. Targo
 - [Leon Kubacki](../postacie/leon-kubacki.md)
 - Epizod: [Pół obrotu w lewo](../historie/epizody/pol-obrotu-w-lewo.md)
 - Znak czasu: [Szesnaście godzin](../historie/znaki-czasu/szesnascie-godzin.md)
+- Znak czasu: [Nieludzie do domu](../historie/znaki-czasu/nieludzie-do-domu.md) – napisy w Tunelu i na podwórkach, kartki „Tu sprzedaje człowiek” na targowisku (2032)
 
 ## Artefakty
 - [Zgłoszenie 0047-KP-2033: latarnie](../artefakty/ida-jarosz/zgloszenie-latarnie.md) – skarga mieszkanki na latarnie i odpowiedź urzędu (szkic)

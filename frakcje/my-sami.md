@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: szkic
-powiazania: [../swiat/szkola-skarpy.md, ../instytucje/uniwersytet.md, ../miasto/kowale-polnoc.md, ../miasto/srodmiescie.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/continuum.md, ../frakcje/krok-wstecz.md, ../frakcje/zgromadzenie-ciszy.md, ../swiat/czynnik-ludzki.md]
+powiazania: [../swiat/szkola-skarpy.md, ../instytucje/uniwersytet.md, ../miasto/kowale-polnoc.md, ../miasto/srodmiescie.md, ../frakcje/lumen.md, ../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../frakcje/continuum.md, ../frakcje/krok-wstecz.md, ../frakcje/zgromadzenie-ciszy.md, ../swiat/czynnik-ludzki.md, ../historie/znaki-czasu/nieludzie-do-domu.md]
 rodzaj: inne (partia polityczna)
 legalnosc: legalna
 ---
@@ -63,4 +63,4 @@ Kamienica w klinie [Kowali Północ](../miasto/kowale-polnoc.md), przy wyjściu 
 - Bożena Rataj – przewodnicząca koła miejskiego, radna Miasta (szkic; strona postaci do zrobienia)
 
 ## Historia frakcji
-Zaczęło się od seminarium Szkoły Skarpy, na które w drugiej połowie lat 20. zaczęli przychodzić ludzie spoza Uniwersytetu: związkowcy, nauczyciele, kilku zwolnionych dyspozytorów. Seminarium przeniosło się z willi na Skarpie do sali parafialnej w Kowalach, potem do wynajętego lokalu. W 2029 roku jego bywalcy wystawili w wyborach samorządowych komitet obywatelski „My Sami” i wprowadzili do rady jedną radną. Po [czarnym wtorku](../historie/znaki-czasu/szesnascie-godzin.md) w 2030 roku przybyło członków; media pisały wtedy o „przebudzeniu”, ale po kilku miesiącach połowa nowych odeszła. W 2031 roku komitet zarejestrował się jako partia i przystąpił do PAUH. W tym samym roku na murach w Mieście pojawił się pierwszy podpis „Ludd”.
+Zaczęło się od seminarium Szkoły Skarpy, na które w drugiej połowie lat 20. zaczęli przychodzić ludzie spoza Uniwersytetu: związkowcy, nauczyciele, kilku zwolnionych dyspozytorów. Seminarium przeniosło się z willi na Skarpie do sali parafialnej w Kowalach, potem do wynajętego lokalu. W 2029 roku jego bywalcy wystawili w wyborach samorządowych komitet obywatelski „My Sami” i wprowadzili do rady jedną radną. Po [czarnym wtorku](../historie/znaki-czasu/szesnascie-godzin.md) w 2030 roku przybyło członków; media pisały wtedy o „przebudzeniu”, ale po kilku miesiącach połowa nowych odeszła. W 2031 roku komitet zarejestrował się jako partia i przystąpił do PAUH. W tym samym roku na murach w Mieście pojawił się pierwszy podpis „Ludd”. Rok później mury zapełniło hasło [„Nieludzie do domu”](../historie/znaki-czasu/nieludzie-do-domu.md); partia się pod nim nie podpisała, ale jej członkowie chętnie nosili je na koszulkach.

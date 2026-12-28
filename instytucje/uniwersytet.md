@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md, ../miasto/srodmiescie.md, ../miasto/skarpa.md, ../historie/epizody/siedem-wierzcholkow.md, ../swiat/szkola-skarpy.md, ../frakcje/my-sami.md]
+powiazania: [../postacie/adam-korecki.md, ../postacie/ida-jarosz.md, ../instytucje/uniwersytet-przyrodniczy.md, ../instytucje/politechnika.md, ../frakcje/mentora.md, ../frakcje/lumen.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md, ../miasto/srodmiescie.md, ../miasto/skarpa.md, ../historie/epizody/siedem-wierzcholkow.md, ../swiat/szkola-skarpy.md, ../frakcje/my-sami.md, ../historie/znaki-czasu/nieludzie-do-domu.md]
 rodzaj: uczelnia
 wlasnosc: publiczna
 ---
@@ -57,6 +57,7 @@ Gmach główny i większość wydziałów są w [Śródmieściu](../miasto/srodm
 
 ## Historie
 - [Siedem wierzchołków](../historie/epizody/siedem-wierzcholkow.md) – recenzentka z Politechniki obala lemat z pracy zespołu Adama Koreckiego (2033-02)
+- Znak czasu: [Nieludzie do domu](../historie/znaki-czasu/nieludzie-do-domu.md) – seminarium Szkoły Skarpy spiera się o hasło; doktorantka z socjologii pisze o nim rozdział pracy, a promotor radzi „zebrać korpus” narzędziem do analizy postów z Lumenu (2032)
 
 ## Artefakty
 - [Podsumowanie sesji zimowej – rekomendacje](../artefakty/witold-rymkiewicz/podsumowanie-sesji-zimowej.md) – automatyczny mail z Asystenta Jakości Kształcenia do prof. Rymkiewicza (2033-02)

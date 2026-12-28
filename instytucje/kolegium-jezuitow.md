@@ -1,7 +1,7 @@
 ---
 typ: instytucja
 status: szkic
-powiazania: [../miasto/srodmiescie.md, ../frakcje/mentora.md, ../frakcje/kredo.md, ../frakcje/lumen.md, ../instytucje/politechnika.md, ../artefakty/kolegium-jezuitow/statut.md, ../postacie/bartlomiej-konarski.md, ../postacie/marta-lisowska.md, ../historie/znaki-czasu/strumien-latwych-nagrod.md, ../swiat/szkola-skarpy.md]
+powiazania: [../miasto/srodmiescie.md, ../frakcje/mentora.md, ../frakcje/kredo.md, ../frakcje/lumen.md, ../instytucje/politechnika.md, ../artefakty/kolegium-jezuitow/statut.md, ../postacie/bartlomiej-konarski.md, ../postacie/marta-lisowska.md, ../historie/znaki-czasu/strumien-latwych-nagrod.md, ../swiat/szkola-skarpy.md, ../historie/znaki-czasu/nieludzie-do-domu.md]
 rodzaj: szkoła
 wlasnosc: prywatna
 ---
@@ -48,6 +48,7 @@ W gronie trwa cichy spór o to, ile AI wpuścić do starszych klas i czy szkoła
 
 ## Historie
 - Znak czasu: [Strumień łatwych nagród](../historie/znaki-czasu/strumien-latwych-nagrod.md) – filmik przed bramą Kolegium („Wy macie łacinę za czesne, my mamy strumień za darmo”), dysputa o strumieniu (2032-10)
+- Znak czasu: [Nieludzie do domu](../historie/znaki-czasu/nieludzie-do-domu.md) – uczniowie poprawiają łacinę napisu na murze: „Inhumani, ite domum” (2032)
 
 ## Artefakty
 - [Statut (fragmenty)](../artefakty/kolegium-jezuitow/statut.md) – tekst jednolity z września 2032 (szkic)

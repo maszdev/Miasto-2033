@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: kanon
-powiazania: [../frakcje/lumen.md, ../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md]
+powiazania: [../frakcje/lumen.md, ../frakcje/kredo.md, ../frakcje/civitas-systems.md, ../swiat/czynnik-ludzki.md, ../historie/znaki-czasu/nieludzie-do-domu.md]
 rodzaj: korporacja
 legalnosc: legalna
 ---
@@ -26,6 +26,7 @@ Roboty dostawcze nie są w pełni autonomiczne, choć tak je nazywa reklama. Kie
 - Aktualizacje oprogramowania zmieniają zachowanie robota bez pytania o zgodę.
 - Urządzenia rejestrują życie domowe, by „lepiej dopasować usługę”.
 - Konsekwencje: po kilku latach abonamentu wiele osób nie potrafi już ugotować obiadu ani wymienić uszczelki. Rezygnacja z usługi jest formalnie prosta, w praktyce oznacza konieczność nauczenia się wszystkiego od nowa. Im dłużej trwa abonament, tym drożej kosztuje odejście: nie w pieniądzach, tylko w umiejętnościach.
+- Reklama chętnie korzysta z buntu przeciw maszynom. W listopadzie 2032 Servo reklamowało robota sprzątającego hasłem z murów Miasta: „Nieludzie do domu. Do Twojego” (zob. [Nieludzie do domu](../historie/znaki-czasu/nieludzie-do-domu.md)). Kampania zebrała więcej wyświetleń niż jakikolwiek mural.
 - Pakiety różnią się możliwościami: najtańszy obejmuje robota sprzątającego i przypomnienia o lekach, droższe dokładają automatyczną kuchnię, serwis bez zgłaszania i asystenta, z którym można porozmawiać. Kogo nie stać na abonament, robi wszystko sam i uchodzi za staroświeckiego, choć często umie więcej niż sąsiedzi z Servo.
 
 ## Stosunek do Systemu i innych frakcji

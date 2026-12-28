@@ -1,7 +1,7 @@
 ---
 typ: frakcja
 status: kanon
-powiazania: [../frakcje/lumen.md, ../frakcje/kredo.md, ../frakcje/servo.md]
+powiazania: [../frakcje/lumen.md, ../frakcje/kredo.md, ../frakcje/servo.md, ../historie/znaki-czasu/nieludzie-do-domu.md]
 rodzaj: korporacja
 legalnosc: legalna
 ---
@@ -19,6 +19,7 @@ Centrum operacyjne zatrudnia zaskakująco mało ludzi. Są to głównie nadzorcy
 ## Metody działania
 - Sterowanie światłami, transportem, oświetleniem i siecią energetyczną na podstawie prognoz.
 - Analiza obrazu z kamer i danych z czujników; wskazywanie „miejsc podwyższonego ryzyka” służbom porządkowym.
+- Kamery wykrywają świeżą farbę na elewacjach i automatycznie zgłaszają ją służbom oczyszczania. W Śródmieściu napis znika do rana, w Kowalach Północ zgłoszenie trafia na koniec kolejki i napis wisi tygodniami (zob. [Nieludzie do domu](../historie/znaki-czasu/nieludzie-do-domu.md)).
 - Drobne zachęty zamiast zakazów: zmiana tras, dłuższe czekanie na przejściach w jednych miejscach, krótsze w innych.
 - Konsekwencje: mieszkańcy niektórych dzielnic są przekonani, że ich ulice są gorzej oświetlone, rzadziej sprzątane, a autobusy jeżdżą tam rzadziej. Civitas tłumaczy różnice „optymalizacją na podstawie danych”, a dowodów celowego działania brak.
 
