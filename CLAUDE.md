@@ -66,6 +66,7 @@ kanon/
   mapa.svg       – schematyczna mapa Miasta; aktualizuj tylko na prośbę Autora
 szablony/        – szablony stron (nie edytuj bez prośby)
 robocze/         – notatki robocze Autora, poza gitem (.gitignore); czytaj tylko na wyraźną prośbę
+  wzorce/        – karty postaci wzorowanych na prawdziwych ludziach (pierwowzór, cechy stylu, źródła, tabela tekstów); pierwowzoru nie wymieniamy w repozytorium; teksty postaci to transpozycja motywu, tezy lub konstrukcji pierwowzoru, pisana nowymi zdaniami, nie kopia
 ```
 
 ### Artefakty
