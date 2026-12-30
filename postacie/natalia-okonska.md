@@ -1,7 +1,7 @@
 ---
 typ: postac
 status: szkic
-powiazania: [../frakcje/lumen.md, ../swiat/szkola-skarpy.md]
+powiazania: [../frakcje/lumen.md, ../swiat/szkola-skarpy.md, ../frakcje/servo.md, ../artefakty/natalia-okonska/jesli-urzadzenie-nie-dziala.md]
 ---
 
 # Natalia Okońska
@@ -67,4 +67,4 @@ Raz to zauważyła. Pisała felieton o nowym słowie i chciała sprawdzić, kied
 - (jeszcze nigdzie)
 
 ## Artefakty
-- (felietony z rubryki „Ślady użytkowania” – w przygotowaniu)
+- [Jeśli urządzenie nie działa](../artefakty/natalia-okonska/jesli-urzadzenie-nie-dziala.md) – felieton o papierowych instrukcjach obsługi, marzec 2033 (szkic)

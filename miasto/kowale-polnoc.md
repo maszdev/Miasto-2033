@@ -1,7 +1,7 @@
 ---
 typ: miejsce
 status: szkic
-powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md, ../miasto/srodmiescie.md, ../artefakty/ida-jarosz/zgloszenie-latarnie.md, ../frakcje/civitas-systems.md, ../historie/znaki-czasu/szesnascie-godzin.md, ../frakcje/my-sami.md, ../historie/znaki-czasu/nieludzie-do-domu.md]
+powiazania: [../postacie/ida-jarosz.md, ../postacie/grzegorz-pietrzak.md, ../miasto/olszyny.md, ../miasto/kowale-poludnie.md, ../postacie/leon-kubacki.md, ../miasto/srodmiescie.md, ../artefakty/ida-jarosz/zgloszenie-latarnie.md, ../frakcje/civitas-systems.md, ../historie/znaki-czasu/szesnascie-godzin.md, ../frakcje/my-sami.md, ../historie/znaki-czasu/nieludzie-do-domu.md, ../artefakty/natalia-okonska/jesli-urzadzenie-nie-dziala.md]
 ---
 
 # Kowale Północ
@@ -37,3 +37,4 @@ Sercem dzielnicy jest duże targowisko. Z czasem postawiono przy nim hale. Targo
 
 ## Artefakty
 - [Zgłoszenie 0047-KP-2033: latarnie](../artefakty/ida-jarosz/zgloszenie-latarnie.md) – skarga mieszkanki na latarnie i odpowiedź urzędu (szkic)
+- [Jeśli urządzenie nie działa](../artefakty/natalia-okonska/jesli-urzadzenie-nie-dziala.md) – felieton Natalii Okońskiej, który zaczyna się od instrukcji kupionej na niedzielnym pchlim targu przy targowisku (szkic)
