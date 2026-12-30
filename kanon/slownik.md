@@ -77,7 +77,7 @@ status: kanon
 - **Trendy dla Ciebie** – zakładka Lumenu z tematami, słowami i estetykami podsuwanymi użytkownikowi. (szkic) → [Natalia Okońska](../postacie/natalia-okonska.md)
 - **Tunel** – przejście pod torami z przystanku Kowale do targowiska w Kowalach Północ. → [Śródmieście](../miasto/srodmiescie.md)
 - **Twój tydzień** – cotygodniowe podsumowanie Lumenu wysyłane w niedzielę wieczorem. (szkic) → [Lumen](../frakcje/lumen.md), [Twój tydzień](../artefakty/monika-sikora/twoj-tydzien.md)
-- **Tygodnik** – tygodnik opinii, w którym pisze Natalia Okońska. (szkic) → [Natalia Okońska](../postacie/natalia-okonska.md)
+- **Tygodnik** – tygodnik opinii, w którym pisze Natalia Okońska; wychodzi na papierze i ma stronę na Lumenie. (szkic) → [Natalia Okońska](../postacie/natalia-okonska.md)
 - **Uniwersytet** – uniwersytet Miasta, bez dodatkowej nazwy; na nim pracuje Adam Korecki. Uczelnie publiczne mają nazwy opisowe pisane wielką literą (Uniwersytet, Uniwersytet Przyrodniczy, Politechnika), bez „w Mieście” i bez patronów. → [Uniwersytet](../instytucje/uniwersytet.md)
 - **Uniwersytet Przyrodniczy** – dawna Akademia Rolnicza; rolnictwo, zootechnika, leśnictwo. Współpracuje z przemysłem, a zarazem uczy, jak się od niego uniezależnić. (szkic) → [Uniwersytet Przyrodniczy](../instytucje/uniwersytet-przyrodniczy.md)
 - **Węzeł Kowale Południe** – węzeł autostrady typu „trąbka” przy największym magazynie Continuum; łącznikiem z rondem prowadzi do Miasta. → [Geografia](geografia.md)

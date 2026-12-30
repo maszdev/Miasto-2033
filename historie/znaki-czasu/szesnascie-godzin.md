@@ -39,4 +39,5 @@ Lumen przeprosił komunikatem wyświetlanym każdemu po zalogowaniu i przyznał 
 - [Lumen](../../frakcje/lumen.md) – historia frakcji
 - [Kowale Północ](../../miasto/kowale-polnoc.md) – targowisko
 - [Olszyny](../../miasto/olszyny.md) – roboty dostawcze przed bramą na Nowych Sadach
+- [Jeśli urządzenie nie działa](../../artefakty/natalia-okonska/jesli-urzadzenie-nie-dziala.md) – felieton Natalii Okońskiej: sąsiad, który nie umie ręcznie włączyć ogrzewania podłogowego
 - Możliwe skrawki: zdjęcie robotów przed bramą; kartka z numerkami z przychodni; komunikat Lumenu z przeprosinami

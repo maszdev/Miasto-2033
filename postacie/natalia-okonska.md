@@ -1,7 +1,7 @@
 ---
 typ: postac
 status: szkic
-powiazania: [../frakcje/lumen.md, ../swiat/szkola-skarpy.md, ../frakcje/servo.md, ../artefakty/natalia-okonska/jesli-urzadzenie-nie-dziala.md]
+powiazania: [../frakcje/lumen.md, ../swiat/szkola-skarpy.md, ../frakcje/servo.md, ../miasto/kowale-polnoc.md, ../historie/znaki-czasu/szesnascie-godzin.md, ../artefakty/natalia-okonska/jesli-urzadzenie-nie-dziala.md]
 ---
 
 # Natalia Okońska
@@ -32,7 +32,7 @@ Pisze z ciekawością, a nie z wyższością. Nie wyśmiewa ludzi, którzy żyj�
 Najchętniej wraca do przeszłości, która „nie chce odejść”: do lat 90., do PRL-owskiej zaradności, do rzeczy robionych samemu z tego, co było pod ręką. W 2033 roku jej czytelnicy coraz częściej traktują te teksty jak opis obcego kraju.
 
 ## Historia
-Urodziła się w Mieście w 1984 roku, w rodzinie, w której czytało się dużo, ale niczego nie wyrzucało. Ojciec trzymał w piwnicy pudła z instrukcjami obsługi wszystkich sprzętów, jakie kiedykolwiek mieli w domu. Matka prowadziła zeszyt z przepisami wycinanymi z gazet.
+Urodziła się w Mieście w 1984 roku, w rodzinie, w której czytało się dużo, ale niczego nie wyrzucało. Ojciec trzymał w piwnicy pudła z instrukcjami obsługi wszystkich sprzętów, jakie kiedykolwiek mieli w domu. Matka prowadziła zeszyt z przepisami wycinanymi z gazet. Kiedy coś się psuło, ojciec kładł instrukcję na kolanach i czytał ją na głos, a gdy to nie pomagało, dzwonił do pana Henia, złotej rączki z sąsiedztwa, który przychodził z torbą narzędzi i opowiadał o swoich chorobach.
 
 Po maturze wyjechała na studia do innego miasta: antropologia kulturowa, potem studia doktoranckie. Doktoratu nie skończyła. Rozprawa o szyldach małych zakładów usługowych urosła do trzystu stron notatek i dwóch tysięcy zdjęć, a potem utknęła na rozdziale metodologicznym. Okońska mówi, że rozprawa „nadal jest w toku”. Znajomi z tamtych lat od dawna o nią nie pytają.
 
@@ -44,7 +44,9 @@ Do Miasta wróciła w 2028 roku, kiedy po babci zostało mieszkanie, a czynsz w 
 
 „Ślady użytkowania” to dla niej prestiż i niewielkie pieniądze. Utrzymuje się z tego, co zawsze: z moderowania spotkań, tekstów do katalogów, warsztatów pisania dla dorosłych w domu kultury i jurorowania w konkursach, w których nikt inny nie chciał zasiadać. Felieton wysyła zwykle w niedzielę późnym wieczorem, kilka godzin przed zamknięciem numeru. Redaktorka prowadząca nazywa ją „ostatnią minutą”, ale nigdy jej nie upomina, bo listy od czytelników przychodzą głównie do niej.
 
-Jej felietony bywają leniwe. Pisze o kolejce na poczcie, o zapachu nowej galerii handlowej, o tym, że sąsiadka przestała wywieszać pranie na balkonie. Krytycy nazywają je „felietonami o pogodzie”. Czytelnicy, którzy ją lubią, mówią, że to jedyne miejsce w gazecie, gdzie nic nie wybucha. W 2033 roku zbiera instrukcje obsługi z pchlich targów, bo, jak mówi, „to ostatnie dokumenty z czasów, kiedy zakładano, że człowiek sam sobie poradzi”.
+Jej felietony bywają leniwe. Pisze o kolejce na poczcie, o zapachu nowej galerii handlowej, o tym, że sąsiadka przestała wywieszać pranie na balkonie. Krytycy nazywają je „felietonami o pogodzie”. Czytelnicy, którzy ją lubią, mówią, że to jedyne miejsce w gazecie, gdzie nic nie wybucha. W 2033 roku zbiera instrukcje obsługi z pchlich targów, bo, jak mówi, „to ostatnie dokumenty z czasów, kiedy zakładano, że człowiek sam sobie poradzi”. Ma ich już dwie szuflady, m.in. do pralki z jej rocznika, telefonu z klapką, miksera i odkurzacza. Kupuje je na niedzielnym pchlim targu w [Kowalach Północ](../miasto/kowale-polnoc.md). Sama ma w abonamencie robota sprzątającego [Servo](../frakcje/servo.md), którego instrukcja to jeden ekran w aplikacji.
+
+W [czarny wtorek](../historie/znaki-czasu/szesnascie-godzin.md) 2030 roku sąsiad z trzeciego piętra przyszedł do niej z pytaniem, jak ręcznie włączyć ogrzewanie podłogowe sterowane z aplikacji. Czytali razem na klatce schodowej instrukcję do cudzego pieca. Nie pomogła.
 
 ## Czego chce, czego się boi
 Chce zauważać pierwsza. Chce skończyć drugą książkę, zanim wydawca przestanie się o nią upominać. Chce, żeby jej felietony czytano za dwadzieścia lat tak, jak ona czyta stare instrukcje obsługi: jako ślad po tym, jak ludzie wtedy żyli.
